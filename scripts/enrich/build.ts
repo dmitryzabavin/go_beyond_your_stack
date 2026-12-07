@@ -12,6 +12,7 @@ import {
   CuratedNodesSchema,
   EnrichedGraphSchema,
   NewNodesSchema,
+  NodeContentSchema,
   RoleSchema,
   type Edge,
   type EnrichedGraph,
@@ -49,7 +50,7 @@ const SOURCES: Source[] = [
     name: "DeepSeek (deepseek-chat), validated and human-reviewed drafts",
     url: "https://api-docs.deepseek.com/",
     license: "generated content",
-    provides: "categories, aliases, prerequisite (requires) edges",
+    provides: "categories, aliases, prerequisite (requires) edges, learning content (links verified over HTTP)",
   },
   {
     id: "curated",
@@ -81,6 +82,8 @@ for (const id of Object.keys(roleAliases)) {
   if (!roles.some((r) => r.id === id)) throw new Error(`roles.aliases.json: unknown role ${id}`);
 }
 
+const content = z.record(z.string(), NodeContentSchema).parse(await readJson("content.json"));
+
 const curatedById = new Map(curated.map((c) => [c.id, c]));
 const nodes: EnrichedNode[] = [
   ...base.map((b) => {
@@ -90,7 +93,12 @@ const nodes: EnrichedNode[] = [
     return { id: b.id, name: b.name, category: c.category, aliases, origin: "base" as const };
   }),
   ...fresh.map((n) => ({ id: n.id, name: n.name, category: n.category, aliases: n.aliases, origin: "curated" as const })),
-].sort((a, b) => a.id - b.id);
+]
+  .map((n) => {
+    const c = content[n.id];
+    return c ? { ...n, content: c } : n;
+  })
+  .sort((a, b) => a.id - b.id);
 
 const edges: Edge[] = [
   ...base
@@ -127,6 +135,6 @@ await writeFile(ENRICHED_GRAPH_PATH, `${JSON.stringify(graph, null, 2)}\n`);
 
 const count = (t: Edge["type"]) => edges.filter((e) => e.type === t).length;
 console.log(
-  `nodes ${nodes.length} (new ${fresh.length}); edges: taxonomy ${count("taxonomy")}, requires ${count("requires")}, ` +
+  `nodes ${nodes.length} (new ${fresh.length}, with content ${nodes.filter((n) => "content" in n).length}); edges: taxonomy ${count("taxonomy")}, requires ${count("requires")}, ` +
     `related ${count("related")}; roles ${roles.length} -> ${ENRICHED_GRAPH_PATH}`,
 );

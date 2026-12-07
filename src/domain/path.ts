@@ -34,12 +34,14 @@ export function buildPath(
   // only if the required grade went up, so it starts over; "in progress" is kept.
   const open: Step[] = sorted.order.map((skillId) => {
     const gap = gapById.get(skillId)!;
+    const prev = prevById.get(skillId);
     return {
       skillId,
       targetGrade: gap.requiredGrade,
-      status: prevById.get(skillId)?.status === "in_progress" ? "in_progress" : "todo",
+      status: prev?.status === "in_progress" ? "in_progress" : "todo",
       reasons: gap.reasons,
       prerequisites: graph.directPrerequisites(skillId).filter((p) => gapIds.has(p)),
+      ...(prev?.quiz ? { quiz: prev.quiz } : {}),
     };
   });
 

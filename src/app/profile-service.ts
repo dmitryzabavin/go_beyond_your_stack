@@ -6,7 +6,8 @@
 import { randomUUID } from "node:crypto";
 import { analyzeGaps, type GapItem } from "../domain/gap.ts";
 import type { GapOverrides, Goal, GoalChange, PathChange, Profile, ProfileInput, Step, StepStatus } from "../domain/profile.ts";
-import { nextStep, replan, setStepStatus } from "../domain/progress.ts";
+import { nextStep, replan, setStepStatus, StepNotFoundError } from "../domain/progress.ts";
+import { scoreQuiz, type QuizResult } from "../domain/quiz.ts";
 import type { SkillGraph } from "../domain/skill-graph.ts";
 import type { ProfileRepository } from "../storage/profile-repository.ts";
 import { DomainValidationError, NotFoundError } from "./errors.ts";
@@ -98,6 +99,20 @@ export class ProfileService {
   async setStepStatus(id: string, skillId: number, status: StepStatus): Promise<ProfileView> {
     const updated = setStepStatus(await this.#get(id), skillId, status);
     return this.#replanAndSave(updated, `${this.#graph.name(skillId)} marked ${status.replace("_", " ")}`);
+  }
+
+  /** Optional self-check: score the quiz of a path step and remember the result on the step. */
+  async submitQuiz(id: string, skillId: number, answers: (number | null)[]): Promise<{ result: QuizResult; view: ProfileView }> {
+    const profile = await this.#get(id);
+    const path = profile.path;
+    if (!path?.steps.some((s) => s.skillId === skillId)) throw new StepNotFoundError(`skill ${skillId} is not a step of the path`);
+    const content = this.#graph.node(skillId).content;
+    if (!content) throw new NotFoundError(`no quiz for ${this.#graph.name(skillId)}`);
+    const result = scoreQuiz(content, answers);
+    const quiz = { score: result.score, total: result.total, at: this.#now().toISOString() };
+    const updated: Profile = { ...profile, path: { ...path, steps: path.steps.map((s) => (s.skillId === skillId ? { ...s, quiz } : s)) } };
+    await this.#repo.save(updated);
+    return { result, view: this.#view(updated, null) };
   }
 
   /** Persist an agent's explanation on a recorded change. */

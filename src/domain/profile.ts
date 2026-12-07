@@ -55,6 +55,8 @@ export const StepSchema = z.object({
   prerequisites: z.array(SkillId),
   /** done earlier, but no longer needed for the current goal */
   obsolete: z.boolean().optional(),
+  /** last optional self-check quiz result */
+  quiz: z.object({ score: z.number().int().min(0), total: z.number().int().positive(), at: z.iso.datetime() }).optional(),
 });
 export type Step = z.infer<typeof StepSchema>;
 

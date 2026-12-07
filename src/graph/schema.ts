@@ -40,12 +40,47 @@ export const NewNodeSchema = z.object({
 export const NewNodesSchema = z.array(NewNodeSchema);
 export type NewNode = z.infer<typeof NewNodeSchema>;
 
+export const ResourceKindSchema = z.enum(["docs", "tutorial", "spec", "course", "book"]);
+
+export const ResourceSchema = z.object({
+  title: z.string().min(1),
+  url: z.url({ protocol: /^https$/ }),
+  kind: ResourceKindSchema,
+});
+export type Resource = z.infer<typeof ResourceSchema>;
+
+export const QuizItemSchema = z
+  .object({
+    question: z.string().min(1),
+    options: z.array(z.string().min(1)).min(3).max(4),
+    /** index into `options` */
+    answer: z.number().int().min(0),
+    why: z.string().min(1),
+  })
+  .refine((q) => q.answer < q.options.length, { message: "answer index out of range", path: ["answer"] });
+export type QuizItem = z.infer<typeof QuizItemSchema>;
+
+/** Learning material attached to a node (stage 4: LLM draft, links verified). */
+export const NodeContentSchema = z.object({
+  summary: z.string().min(1),
+  /** only links that answered an HTTP check at build time */
+  resources: z.array(ResourceSchema),
+  /** one short practical task per grade */
+  tasks: z.object({ junior: z.string().min(1), middle: z.string().min(1), senior: z.string().min(1) }),
+  /** open self-check questions */
+  questions: z.array(z.string().min(1)).length(3),
+  /** optional multiple-choice self-check */
+  quiz: z.array(QuizItemSchema).min(2).max(3),
+});
+export type NodeContent = z.infer<typeof NodeContentSchema>;
+
 export const EnrichedNodeSchema = z.object({
   id: z.number().int().positive(),
   name: z.string().min(1),
   category: CategorySchema,
   aliases: z.array(z.string().min(1)),
   origin: NodeOriginSchema,
+  content: NodeContentSchema.optional(),
 });
 export type EnrichedNode = z.infer<typeof EnrichedNodeSchema>;
 

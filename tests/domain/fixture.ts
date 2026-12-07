@@ -1,4 +1,4 @@
-import type { EnrichedGraph } from "../../src/graph/schema.ts";
+import type { EnrichedGraph, NodeContent } from "../../src/graph/schema.ts";
 import type { Profile } from "../../src/domain/profile.ts";
 import { SkillGraph } from "../../src/domain/skill-graph.ts";
 
@@ -8,6 +8,17 @@ export const TS = 26;
 export const SQL = 92;
 export const NEXT = 113;
 export const GIT = 233;
+
+export const REACT_CONTENT: NodeContent = {
+  summary: "React is a UI library.",
+  resources: [{ title: "React docs", url: "https://react.dev/learn", kind: "docs" }],
+  tasks: { junior: "Build a counter.", middle: "Build a todo app with routing.", senior: "Design a component library." },
+  questions: ["What is JSX?", "What are hooks?", "When does React re-render?"],
+  quiz: [
+    { question: "Hooks run in…", options: ["any order", "the same order every render", "classes only"], answer: 1, why: "Rules of hooks." },
+    { question: "JSX compiles to…", options: ["HTML", "function calls", "CSS"], answer: 1, why: "createElement / jsx()." },
+  ],
+};
 
 /** Tiny graph: Next.js -> React -> JavaScript, TypeScript -> JavaScript. */
 export const fixtureGraph = (): SkillGraph => {
@@ -19,7 +30,7 @@ export const fixtureGraph = (): SkillGraph => {
     sources: [{ id: "test", name: "test", license: "test", provides: "test" }],
     nodes: [
       node(JS, "JavaScript", ["JS"]),
-      node(REACT, "React.js", ["React"]),
+      { ...node(REACT, "React.js", ["React"]), content: REACT_CONTENT },
       node(TS, "TypeScript", ["TS"]),
       node(SQL, "SQL"),
       node(NEXT, "Next.js"),

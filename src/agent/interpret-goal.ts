@@ -41,7 +41,7 @@ export async function interpretWithLlm(llm: LlmClient, graph: SkillGraph, text: 
 """${text}"""
 
 Decide what the person wants to become or learn (not what they are now):
-- kind "role" if the goal is to become one of the ROLES (use its exact roleId); put any specific technologies the text also asks for into skillIds;
+- kind "role" if the goal is to become one of the ROLES (use its exact roleId); put into skillIds only skills the text explicitly names as something to learn (none if it names none; do not add skills the role already implies);
 - kind "stack" if the goal is to learn specific technologies;
 - kind "project" if the goal is to build something (pick the catalog skills the project needs, 3-8).
 skillIds must be ids from the CATALOG. targetGrade: one of ${GRADES.slice(1).join(", ")} (default middle).

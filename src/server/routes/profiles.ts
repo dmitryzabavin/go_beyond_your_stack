@@ -37,6 +37,12 @@ export const profileRoutes: FastifyPluginAsyncZod<{ profiles: ProfileService }> 
 
   app.post("/profiles/:id/path", { schema: { params: IdParams } }, async (req) => profiles.rebuildPath(req.params.id));
 
+  app.post(
+    "/profiles/:id/path/steps/:skillId/quiz",
+    { schema: { params: StepParams, body: z.object({ answers: z.array(z.number().int().min(0).nullable()).max(10) }) } },
+    async (req) => profiles.submitQuiz(req.params.id, req.params.skillId, req.body.answers),
+  );
+
   app.patch(
     "/profiles/:id/path/steps/:skillId",
     { schema: { params: StepParams, body: z.object({ status: StepStatusSchema }) } },

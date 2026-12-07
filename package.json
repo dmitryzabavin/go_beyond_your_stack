@@ -19,6 +19,7 @@
     "enrich:onet": "node scripts/enrich/onet.ts",
     "enrich:roles": "node scripts/enrich/roles.ts",
     "enrich:requires": "node scripts/enrich/requires.ts",
+    "enrich:content": "node scripts/enrich/content.ts",
     "enrich:build": "node scripts/enrich/build.ts"
   },
   "dependencies": {

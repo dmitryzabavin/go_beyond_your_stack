@@ -42,11 +42,16 @@ One persona, one goal change. This keeps the video short and shows replanning.
 - **Reproducible without a key.** The whole enrichment reruns from the committed LLM cache with identical output.
 - **Live numbers (day 4 check):** interpret goal ~1.4 s, coach ~2.6 s, explain ~0.9 s with DeepSeek; fallbacks are instant. The coach used what the persona already knows ("you already work with REST APIs and SQL…").
 - **Grounding the LLM:** the change explainer first invented the next step; giving it the real next step from the plan fixed it. Every LLM answer is constrained to ids from our graph.
+- **LLM ⇄ Fallback switch (D11).** Same sentence in both modes: "I'm a senior backend developer (Python, Docker) and want to move into systems analysis at middle level, also Tableau". LLM (~1.8 s) and fallback (~17 ms) both give *Systems analyst, middle, + Tableau*; the fallback explains which words matched which graph nodes and that "backend developer" is the *current* role, not the goal.
+- **The LLM over-reached once:** it added Business Process Modeling as an "extra" skill nobody asked for; tightening the prompt fixed it. Extras are always filtered against the role's own skills.
+- **Learning content you can trust (D12).** Every step has links, a task for the target grade, questions and a quiz. All 320 links were requested over HTTP; 14 dead ones were dropped (show one 404 in `docs/reports/content-review.md`). The LLM coach never writes links: they come only from the verified graph content.
+- **LLM bias caught in data:** the model put the right quiz answer second 71% of the time; answers are re-positioned deterministically. Nice 5-second "we check the LLM's output statistically" moment.
+- **Quiz is optional.** A self-check score is stored on the step; it never blocks "Mark done".
 - **Any LLM provider.** `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`: switch providers without code changes.
 
 ## To prepare before recording
 
-- [ ] A way to make the LLM fail on demand during the demo (e.g. a wrong key or a "simulate failure" switch) without restarting the app.
+- [x] A way to make the LLM fail on demand without restarting: `PUT /api/agent/mode {llm|fallback}`, UI toggle to come.
 - [ ] Seed data: the persona profile, so the recording doesn't spend time typing.
 - [ ] Badge in the UI showing `llm` / `fallback` per response.
 - [ ] Short provenance view (where a role profile or an edge came from).

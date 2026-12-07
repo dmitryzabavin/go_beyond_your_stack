@@ -70,3 +70,30 @@ describe("coach and explain", () => {
     expect(r.data).toContain("New steps: JavaScript, React.js and Next.js.");
   });
 });
+
+describe("coach grounded in node content", () => {
+  const p = replan(g, profile({ goal: { kind: "stack", label: "Next.js", skillIds: [NEXT], targetGrade: "middle" } }), "goal set").profile;
+  const react = p.path!.steps.find((s) => s.skillId === REACT)!;
+  const next = p.path!.steps.find((s) => s.skillId === NEXT)!;
+
+  it("fallback uses the task for the step's grade, the questions and the verified links", async () => {
+    const r = await new AgentService(g, timingOutLlm).coach(p, { ...react, targetGrade: "middle" });
+    expect(r.data.miniProject).toBe("Build a todo app with routing.");
+    expect(r.data.learn).toContain("Be ready to answer: What are hooks?");
+    expect(r.data.resources.map((x) => x.url)).toEqual(["https://react.dev/learn"]);
+  });
+
+  it("fallback still works for nodes without content", async () => {
+    const r = await new AgentService(g, timingOutLlm).coach(p, next);
+    expect(r.data.resources).toEqual([]);
+    expect(r.data.summary).toContain("Next.js");
+  });
+
+  it("LLM coach gets the content as grounding, and links come only from the graph", async () => {
+    const llm = new FakeLlm(() => ({ summary: "s", learn: ["a", "b"], miniProject: "m", checkQuestion: "q", resources: [{ title: "x", url: "https://invented.example", kind: "docs" }] }));
+    const r = await new AgentService(g, llm).coach(p, react);
+    expect(llm.calls[0]?.user).toContain("Build a");
+    expect(llm.calls[0]?.user).not.toContain("https://");
+    expect(r.data.resources.map((x) => x.url)).toEqual(["https://react.dev/learn"]);
+  });
+});

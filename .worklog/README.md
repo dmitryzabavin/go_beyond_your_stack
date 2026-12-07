@@ -153,6 +153,18 @@ git log --oneline -- .worklog/README.md
 - **Commits:** —
 - **Looking back:** —
 
+### D12. Learning content on graph nodes: LLM draft, verified links, optional quiz
+
+- **When:** day 4
+- **Area:** data, agent feature
+- **Context:** I asked to attach links, short tasks, questions and tests to graph nodes. The coach fallback was a generic template, and the LLM coach was told not to give links because models invent them.
+- **Options considered:** write content by hand (106 nodes, no time); generate live per request; LLM draft at build time with automatic link checks; quiz as a gate vs. as an optional self-check.
+- **Choice:** build-time stage 4 (`npm run enrich:content`): DeepSeek drafts summary, 2–4 links, a task per grade, 3 questions, a 3-question quiz; zod validates; every link is fetched and dead ones dropped (306 kept, 14 dropped). Content lives in the graph; the coach fallback is built from it, and the LLM coach gets it as grounding while links come only from the graph. The quiz is an optional self-check (my call): the score is stored on the step and never blocks "done"; answers stay on the server until submitted.
+- **Why:** the fallback becomes useful on its own, and no link shown to the user is invented or dead (as of the check date). Trade-off: content is LLM-written and spot-reviewed only on the demo path; links can rot after the check.
+- **Agent's role:** I proposed per-node content and chose the quiz and drafting options; the agent built the pipeline and link checker, and noticed the quiz answer bias (71% in position 2) and fixed it.
+- **Commits:** —
+- **Looking back:** —
+
 ## Anything else
 
 Optional: known limitations, shortcuts you took because of the five-day window, or what you'd build next.

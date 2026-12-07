@@ -118,6 +118,13 @@ One survey term can map to several nodes (`HTML/CSS` → HTML, CSS), and names d
 | `npm run enrich:requires` | `nodes.json`, LLM, `requires.overrides.json` | `data/curation/requires.json`, `docs/reports/requires-review.md` |
 | `npm run enrich:build` | all of the above | `data/graph.enriched.json` (validated by schema) |
 
+### Stage 4 method and results (D12)
+
+- `npm run enrich:content`: DeepSeek drafts, per node, a summary, 2–4 links (official docs and specs preferred), one practical task per grade (junior / middle / senior), 3 open self-check questions and a 3-question multiple-choice quiz. 18 batches of 6 nodes, cached; zod checks the shape (3 questions, quiz answer index in range).
+- **Every link is requested over HTTP** (HEAD, then GET; 8 s timeout). Results are stored in `data/curation/content.links.json`, so rebuilds are offline; `-- --check-links` re-checks. 320 links → 306 kept, 14 dropped (404 on guessed deep links, 403 from bot-blocking sites, timeouts); every node keeps at least one link. Report: [reports/content-review.md](reports/content-review.md).
+- The model put the correct quiz answer second in 226 of 318 questions; the script moves it to a hash-chosen position (71/88/78/81 after the fix), deterministic across rebuilds.
+- The content is merged into `graph.enriched.json` as `node.content`; the app serves it without quiz answers until the quiz is submitted.
+
 Checks on every build: all IDs exist, every edge has a `source`, `requires` has no cycles. If a cycle appears, the edge with the lowest confidence is dropped and the drop is reported.
 
 ## 7. Stages
@@ -129,6 +136,6 @@ Checks on every build: all IDs exist, every edge has a `source`, `requires` has 
 | 2 | SO survey: role profiles (developer + manager/analyst roles) and `related` edges | 2 h | [x] |
 | 2b | O\*NET: analyst and manager role profiles; new analyst nodes | 1–1.5 h | [x] |
 | 3 | `requires` edges + cycle check (LLM + review), including new nodes | 1–1.5 h | [x] |
-| 4 | Levels and hours (LLM, cached) | 1 h | [ ] |
+| 4 | Learning content per node: summary, verified links, tasks per grade, questions, quiz (LLM, cached) | 1.5 h | [x] |
 
-Stages 0–3 (with 2b) are the minimum. Stage 4 depends on time left after the app, the agent feature and the demo video.
+Stages 0–3 (with 2b) are the minimum. Stage 4 was re-scoped from "levels and hours" to learning content at the author's request (D12).

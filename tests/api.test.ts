@@ -125,3 +125,34 @@ describe("agent API", () => {
     expect(bad.statusCode).toBe(400);
   });
 });
+
+describe("learning content and the optional quiz", () => {
+  it("serves content without quiz answers", async () => {
+    const res = await app.inject({ method: "GET", url: `/api/skills/${REACT}/content` });
+    expect(res.statusCode).toBe(200);
+    expect(res.json().quiz[0]).toEqual({ question: "Hooks run in…", options: ["any order", "the same order every render", "classes only"] });
+    expect((await app.inject({ method: "GET", url: `/api/skills/${GIT}/content` })).statusCode).toBe(404);
+    const list = (await app.inject({ method: "GET", url: "/api/skills" })).json();
+    expect(list.find((s: { id: number }) => s.id === REACT)).toMatchObject({ hasContent: true });
+    expect(list.find((s: { id: number }) => s.id === REACT).content).toBeUndefined();
+  });
+
+  it("scores a quiz, stores the result on the step and keeps it through replans", async () => {
+    const { profile } = await create();
+    const res = await app.inject({
+      method: "POST",
+      url: `/api/profiles/${profile.id}/path/steps/${REACT}/quiz`,
+      payload: { answers: [1, 0] },
+    });
+    const body = res.json();
+    expect(body.result).toMatchObject({ score: 1, total: 2, items: [{ correct: true }, { correct: false, answer: 1 }] });
+    const step = (v: ProfileView) => v.profile.path?.steps.find((s) => s.skillId === REACT);
+    expect(step(body.view)?.quiz).toMatchObject({ score: 1, total: 2 });
+    expect(step(body.view)?.status).toBe("todo"); // the quiz never blocks or completes a step
+
+    const replanned: ProfileView = (
+      await app.inject({ method: "PUT", url: `/api/profiles/${profile.id}/gap-overrides`, payload: { add: [SQL], remove: [] } })
+    ).json();
+    expect(step(replanned)?.quiz).toMatchObject({ score: 1, total: 2 });
+  });
+});
