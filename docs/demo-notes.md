@@ -19,14 +19,17 @@ One persona, one goal change. This keeps the video short and shows replanning.
 | Time | Scene | Capability | What must be visible |
 |---|---|---|---|
 | 0:00–0:15 | Intro: what the service does, which stack | — | app title, stack |
-| 0:15–0:40 | Create profile: skills with levels, experience, goal | Skill profile | saved profile |
-| 0:40–1:05 | Gap list for the goal; add one skill, remove one | Gap analysis | gaps come from the graph + role profile, manual add/remove |
-| 1:05–1:30 | Ordered path; prerequisites first | Learning path | order follows `requires` edges |
-| 1:30–2:00 | Mark a step done → next step; change goal → path diff, done steps kept | Progress check | "done", "next", "what changed" |
-| 2:00–2:40 | Free-text goal → skills (LLM); then LLM off → fallback with a visible badge | Agent feature | `source: llm` vs `fallback` |
+| 0:15–0:35 | Seeded "Alex Rivera": skills with grade selectors, years; **Describe your goal** → *Interpret* → card "middle Systems analyst · AI · Also learn: Tableau" → *Apply goal* | Skill profile, Agent | profile, AI badge, extra skill |
+| 0:35–1:00 | **2 Gaps**: current → required grade, chips "goal · 0.90" (hover: sources), "needed for BPMN", "added by you"; ✕ one gap, add one via picker | Gap analysis | reasons + provenance, add/remove |
+| 1:00–1:25 | **3 Learning path**: Requirements Engineering *Next*, "after …" hints; open the step → task for middle, verified links, *Coach me* (AI badge, uses Python/REST) | Learning path, Agent | order, content, coach |
+| 1:25–1:55 | Quiz (optional) → score chip; *Done* → progress bar, grade rises in profile, Next moves; **Pick a role** → Business analyst → *Set goal* | Progress check | done, next |
+| 1:55–2:20 | **4 What changed**: − UML − JSON − API, "kept done", "order changed"; *Explain* → AI explanation naming the new next step | Progress check, Agent | path diff, explanation |
+| 2:20–2:40 | Header toggle **AI: LLM → Fallback**; same kind of request ("become an SRE, also Terraform") → instant answer with *Fallback · switched off*; coach/explain still work | Agent feature | fallback badge |
 | 2:40–3:00 | Data provenance and extensions | — | sources, ODbL attribution |
 
 ## Talking points collected so far
+
+- **Done steps survive goal changes.** After switching to Business analyst, a done UML step stays in the path greyed out as "no longer needed", with its quiz score. Progress is never lost.
 
 - **Starting point vs. enrichment.** The starter graph is a taxonomy: 100 nodes, 60 parent links, depth 2, no prerequisites, no roles. We kept it untouched and built an overlay where every edge says where it came from.
 - **Real data, not guesses.** Role profiles come from the Stack Overflow Developer Survey 2025 (49,191 respondents, ODbL), not from an LLM's opinion.
@@ -51,8 +54,9 @@ One persona, one goal change. This keeps the video short and shows replanning.
 
 ## To prepare before recording
 
-- [x] A way to make the LLM fail on demand without restarting: `PUT /api/agent/mode {llm|fallback}`, UI toggle to come.
-- [ ] Seed data: the persona profile, so the recording doesn't spend time typing.
-- [ ] Badge in the UI showing `llm` / `fallback` per response.
-- [ ] Short provenance view (where a role profile or an edge came from).
+- [x] A way to make the LLM fail on demand without restarting: header toggle **AI: LLM / Fallback**.
+- [x] Seed data: `npm run seed` (run it **before** `npm start`: the server caches profiles in memory and would overwrite a seed made while it runs).
+- [x] Badge in the UI showing `AI` / `Fallback · reason` per response.
+- [x] Short provenance view: hover a "goal · weight" chip in Gaps to see its sources (SO survey, O*NET, curated).
+- [ ] Record at 1366×860 or larger: three columns fit when a step is open.
 - [ ] Rehearse to fit 3:00; record at a readable zoom level.
