@@ -83,7 +83,7 @@ export function replan(graph: SkillGraph, profile: Profile, cause: string, now: 
   const analysis = analyzeGaps(graph, profile);
   const path = buildPath(graph, analysis, profile.path, now);
   const change = diffPaths(profile.path, path, cause, now);
-  const recorded = profile.path === null || !isEmptyChange(change);
+  const recorded = !isEmptyChange(change);
   return {
     profile: { ...profile, path, history: recorded ? [...profile.history, change] : profile.history },
     analysis,
