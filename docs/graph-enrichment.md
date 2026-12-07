@@ -30,7 +30,7 @@ What is missing:
 
 | Source | What it gives us | License / access | Use |
 |---|---|---|---|
-| Stack Overflow Developer Survey | Technologies people in each role (`DevType`) work with, and which technologies are used together | ODbL 1.0, CSV download | **Primary**: role profiles, `related` edges |
+| Stack Overflow Developer Survey 2025 ([CSV](https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2025/results.csv), 49,191 respondents) | Technologies people in each role (`DevType`) work with, and which technologies are used together | ODbL 1.0 (contents DbCL 1.0) | **Primary**: role profiles, `related` edges |
 | O\*NET Technology Skills | Technologies per occupation (US) | CC BY 4.0, download | Optional: cross-check role profiles |
 | Wikidata | Synonyms, short descriptions, type of thing | CC0, SPARQL / API | Optional: descriptions |
 | ESCO | EU taxonomy of occupations and skills | Free, large | Only if time is left. IT technologies are coarse there |
@@ -38,7 +38,13 @@ What is missing:
 | Job postings (HN "Who is hiring", Kaggle) | Skill frequency in live demand | Scraping cost, mixed licenses | Extension, if time is left |
 | DeepSeek (LLM) | Categories, synonyms, prerequisites, levels | Our own API key | Drafts that pass validation and human review |
 
-Raw downloads go to `data/raw/` (git-ignored). Only aggregated results are committed. Survey-derived data keeps ODbL attribution in `sources` and in the README.
+Raw downloads go to `data/raw/` (git-ignored). Only aggregated results are committed. Survey-derived files (`data/curation/so-vocab.json`, `*.survey.json`, `data/graph.enriched.json`) are adapted databases: they keep the ODbL attribution in `sources` and in the README, and are shared under ODbL 1.0.
+
+### Survey coverage (2025)
+
+The 2025 survey has no `ToolsTech`/`MiscTech` columns. We use `Language`, `Database`, `Platform`, `Webframe`, `DevEnvs`, `SOTags` and `OfficeStackAsync` `…HaveWorkedWith` columns. About half of our 100 nodes appear there. Not covered at all: Git, Linux, GraphQL, test tools (Jest, Cypress, Playwright, Selenium, Postman), Pandas/NumPy, Flutter, React Native, Figma, Scrum/Agile, BI tools, and concepts such as REST API or Microservices. Role profiles are therefore partial; gaps are filled by `requires` edges and, at request time, by the LLM.
+
+One survey term can map to several nodes (`HTML/CSS` → HTML, CSS), and names differ (`Go` → Golang). Stage 1 therefore records exact `surveyTerms` per node, separate from general `aliases`.
 
 ## 4. Enrichment layers
 
@@ -67,7 +73,8 @@ Raw downloads go to `data/raw/` (git-ignored). Only aggregated results are commi
 
 | Script | Input | Output (committed) |
 |---|---|---|
-| `npm run enrich:aliases` | `skills.json`, LLM | `data/curation/nodes.draft.json` → reviewed into `data/curation/nodes.json` |
+| `npm run enrich:vocab` | SO survey CSV | `data/curation/so-vocab.json` (every survey term with counts) |
+| `npm run enrich:aliases` | `skills.json`, `so-vocab.json`, LLM | `data/curation/nodes.draft.json` → reviewed into `data/curation/nodes.json` |
 | `npm run enrich:survey` | SO survey CSV, `nodes.json` | `data/curation/roles.survey.json`, `data/curation/related.survey.json` |
 | `npm run enrich:requires` | `nodes.json`, LLM, `requires.overrides.json` | `data/curation/requires.json`, `docs/reports/requires-review.md` |
 | `npm run enrich:build` | all of the above | `data/graph.enriched.json` (validated by schema) |
@@ -78,7 +85,7 @@ Checks on every build: all IDs exist, every edge has a `source`, `requires` has 
 
 | # | Stage | Estimate | Status |
 |---|---|---|---|
-| 0 | Project skeleton, graph loader, overlay schema, LLM client with cache | 1 h | [ ] |
+| 0 | Project skeleton, graph loader, overlay schema, LLM client with cache | 1 h | [x] |
 | 1 | Categories and aliases (LLM draft + review, matched to survey vocabulary) | 1 h | [ ] |
 | 2 | SO survey: role profiles and `related` edges | 2 h | [ ] |
 | 3 | `requires` edges + cycle check (LLM + review) | 1–1.5 h | [ ] |
