@@ -40,6 +40,8 @@ One persona, one goal change. This keeps the video short and shows replanning.
 - **A role the survey doesn't have.** Systems analyst is built from O\*NET + 6 new curated nodes (Requirements Engineering, UML, BPMN, …): a developer → systems analyst switch is a strong demo goal.
 - **LLM proposes, graph checks, human decides.** 180 prerequisite proposals → 96 edges. Show 2–3 caught mistakes (Mobile → Android *and* iOS; iOS → C#; Agile → Project Management) and the review report. Cycles are broken and shortcuts removed automatically.
 - **Reproducible without a key.** The whole enrichment reruns from the committed LLM cache with identical output.
+- **Live numbers (day 4 check):** interpret goal ~1.4 s, coach ~2.6 s, explain ~0.9 s with DeepSeek; fallbacks are instant. The coach used what the persona already knows ("you already work with REST APIs and SQL…").
+- **Grounding the LLM:** the change explainer first invented the next step; giving it the real next step from the plan fixed it. Every LLM answer is constrained to ids from our graph.
 - **Any LLM provider.** `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`: switch providers without code changes.
 
 ## To prepare before recording

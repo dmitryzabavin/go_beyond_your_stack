@@ -129,6 +129,18 @@ git log --oneline -- .worklog/README.md
 - **Commits:** —
 - **Looking back:** —
 
+### D10. Agent contract: every LLM feature has a labelled fallback and a demo outage switch
+
+- **When:** day 4
+- **Area:** agent feature
+- **Context:** three LLM features (goal interpreter, step coach, replan explainer); judges score how they behave when an LLM call fails.
+- **Options considered:** surface LLM errors to the user; retry until success; per-feature fallbacks with a shared result type.
+- **Choice:** one shared `LlmClient` (OpenAI-compatible, zod-validated JSON, failures mapped to `timeout | http_error | invalid_output | disabled | no_key`) and an `AgentService` whose every method returns `AgentResult<T> = { data, source: "llm" } | { data, source: "fallback", fallbackReason }`. Fallbacks are deterministic and built from the graph: keyword/alias matching for goals, a template plan for steps, a templated diff for changes. LLM answers are constrained to known ids; unknown ids are dropped and counted. A demo switch (`PUT /api/agent/mode`) simulates an outage without restarting. The build scripts reuse the same client with a file cache.
+- **Why:** the user always gets an answer and can see which kind; failures are logged, never thrown. Trade-off: fallbacks are less specific, by design.
+- **Agent's role:** the agent designed the contract and tests (fake and timing-out LLMs). In a live check the explainer invented the "next step", so the agent added the real next step to the prompt.
+- **Commits:** —
+- **Looking back:** —
+
 ## Anything else
 
 Optional: known limitations, shortcuts you took because of the five-day window, or what you'd build next.
