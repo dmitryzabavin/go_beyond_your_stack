@@ -100,7 +100,7 @@ LLM responses are cached in `data/cache/llm/`, so the whole enrichment rebuilds 
 ## Decisions, agent files, demo
 
 - Decision log: [.worklog/README.md](.worklog/README.md). Commits carry `Decision: Dn` trailers (`git log --grep "Decision: D11"`).
-- Agent instructions: [CLAUDE.md](CLAUDE.md). This project was built with Claude Code.
+- Agent files: [CLAUDE.md](CLAUDE.md) (rules the agent follows) and [agent-logs/](agent-logs/) (sanitized Claude Code session transcript and the agent's memory notes).
 - Demo script and talking points: [docs/demo-notes.md](docs/demo-notes.md).
 
 ## Data sources and licenses

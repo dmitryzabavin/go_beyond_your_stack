@@ -1,0 +1,2 @@
+- [Hackathon project](hackathon-project.md) — Proxify "Go beyond your stack", TS/Node.js, rules & deadline 2026-12-09 09:00 CET
+- [Demo notes practice](demo-notes-practice.md) — collect demo-video remarks in docs/demo-notes.md as we go
