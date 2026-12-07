@@ -105,6 +105,18 @@ git log --oneline -- .worklog/README.md
 - **Commits:** —
 - **Looking back:** —
 
+### D8. Prerequisite edges: LLM proposals, confidence filter, human review, DAG checks
+
+- **When:** day 4
+- **Area:** data, agent use
+- **Context:** learning paths need "learn X before Y" edges; the starter graph has none, and parent links are not prerequisites (Kotlin → Android).
+- **Options considered:** derive from parent links; write all by hand; ask the LLM per skill and accept; LLM proposals + filter + review + automatic graph checks.
+- **Choice:** the last one. DeepSeek proposes direct prerequisites with confidence; we keep ≥ 0.6, apply a reviewed overrides file (by skill name), break cycles by dropping the weakest edge, and remove transitive shortcuts. A review report lists every kept and dropped edge with its rationale.
+- **Why:** 106 skills are too many to write by hand in the time left, but LLM output had systematic mistakes (umbrella → members, "or" as "and", wrong facts). Review caught 22 bad edges out of 147. Graph checks make the result safe to topologically sort. Trade-off: the review reflects one person's judgment.
+- **Agent's role:** the agent wrote the pipeline, ran it, and proposed the review fixes with reasons; I approved them. The agent also added transitive reduction after seeing redundant edges.
+- **Commits:** —
+- **Looking back:** —
+
 ## Anything else
 
 Optional: known limitations, shortcuts you took because of the five-day window, or what you'd build next.

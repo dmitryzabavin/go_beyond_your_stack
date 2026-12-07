@@ -1,0 +1,1058 @@
+[
+  {
+    "from": 1,
+    "to": 21,
+    "confidence": 0.6,
+    "rationale": "PHP web work typically follows basic HTML knowledge",
+    "source": "llm:deepseek",
+    "names": [
+      "PHP",
+      "HTML"
+    ]
+  },
+  {
+    "from": 4,
+    "to": 1,
+    "confidence": 0.95,
+    "rationale": "Laravel is a PHP framework requiring PHP",
+    "source": "llm:deepseek",
+    "names": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "from": 4,
+    "to": 92,
+    "confidence": 0.6,
+    "rationale": "Laravel apps use SQL databases",
+    "source": "llm:deepseek",
+    "names": [
+      "Laravel",
+      "SQL"
+    ]
+  },
+  {
+    "from": 5,
+    "to": 92,
+    "confidence": 0.85,
+    "rationale": "MySQL taught as a SQL database implementation",
+    "source": "llm:deepseek",
+    "names": [
+      "MySQL",
+      "SQL"
+    ]
+  },
+  {
+    "from": 7,
+    "to": 21,
+    "confidence": 0.6,
+    "rationale": "JavaScript often introduced within HTML pages",
+    "source": "llm:deepseek",
+    "names": [
+      "JavaScript",
+      "HTML"
+    ]
+  },
+  {
+    "from": 9,
+    "to": 7,
+    "confidence": 0.95,
+    "rationale": "React is a JavaScript library requiring JS",
+    "source": "llm:deepseek",
+    "names": [
+      "React.js",
+      "JavaScript"
+    ]
+  },
+  {
+    "from": 9,
+    "to": 22,
+    "confidence": 0.6,
+    "rationale": "Component styling assumes CSS basics",
+    "source": "llm:deepseek",
+    "names": [
+      "React.js",
+      "CSS"
+    ]
+  },
+  {
+    "from": 10,
+    "to": 7,
+    "confidence": 0.95,
+    "rationale": "Vue is a JavaScript framework requiring JS",
+    "source": "llm:deepseek",
+    "names": [
+      "Vue.js",
+      "JavaScript"
+    ]
+  },
+  {
+    "from": 10,
+    "to": 22,
+    "confidence": 0.6,
+    "rationale": "Vue styling assumes CSS basics",
+    "source": "llm:deepseek",
+    "names": [
+      "Vue.js",
+      "CSS"
+    ]
+  },
+  {
+    "from": 12,
+    "to": 256,
+    "confidence": 0.7,
+    "rationale": "MongoDB documents are JSON-like structures",
+    "source": "llm:deepseek",
+    "names": [
+      "MongoDB",
+      "JSON"
+    ]
+  },
+  {
+    "from": 12,
+    "to": 505,
+    "confidence": 0.6,
+    "rationale": "MongoDB is a NoSQL database concept",
+    "source": "llm:deepseek",
+    "names": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "from": 13,
+    "to": 204,
+    "confidence": 0.75,
+    "rationale": "Docker commands and containers assume Linux fundamentals",
+    "source": "llm:deepseek",
+    "names": [
+      "Docker",
+      "Linux"
+    ]
+  },
+  {
+    "from": 14,
+    "to": 92,
+    "confidence": 0.85,
+    "rationale": "PostgreSQL taught as a SQL database implementation",
+    "source": "llm:deepseek",
+    "names": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "from": 22,
+    "to": 21,
+    "confidence": 0.8,
+    "rationale": "CSS is applied to HTML markup",
+    "source": "llm:deepseek",
+    "names": [
+      "CSS",
+      "HTML"
+    ]
+  },
+  {
+    "from": 23,
+    "to": 7,
+    "confidence": 0.95,
+    "rationale": "jQuery is a JavaScript library requiring JS",
+    "source": "llm:deepseek",
+    "names": [
+      "jQuery",
+      "JavaScript"
+    ]
+  },
+  {
+    "from": 24,
+    "to": 22,
+    "confidence": 0.9,
+    "rationale": "Bootstrap is a CSS framework requiring CSS",
+    "source": "llm:deepseek",
+    "names": [
+      "Bootstrap",
+      "CSS"
+    ]
+  },
+  {
+    "from": 26,
+    "to": 7,
+    "confidence": 0.95,
+    "rationale": "TypeScript is a typed superset of JavaScript.",
+    "source": "llm:deepseek",
+    "names": [
+      "TypeScript",
+      "JavaScript"
+    ]
+  },
+  {
+    "from": 33,
+    "to": 7,
+    "confidence": 0.95,
+    "rationale": "Node.js runs JavaScript on the server.",
+    "source": "llm:deepseek",
+    "names": [
+      "Node.js",
+      "JavaScript"
+    ]
+  },
+  {
+    "from": 41,
+    "to": 9,
+    "confidence": 0.9,
+    "rationale": "React Native builds on React concepts.",
+    "source": "llm:deepseek",
+    "names": [
+      "React Native",
+      "React.js"
+    ]
+  },
+  {
+    "from": 42,
+    "to": 186,
+    "confidence": 0.9,
+    "rationale": "Flutter apps are written in Dart.",
+    "source": "llm:deepseek",
+    "names": [
+      "Flutter",
+      "Dart"
+    ]
+  },
+  {
+    "from": 49,
+    "to": 33,
+    "confidence": 0.9,
+    "rationale": "Express runs on Node.js runtime.",
+    "source": "llm:deepseek",
+    "names": [
+      "Express.js",
+      "Node.js"
+    ]
+  },
+  {
+    "from": 53,
+    "to": 1,
+    "confidence": 0.85,
+    "rationale": "WordPress is built on PHP.",
+    "source": "llm:deepseek",
+    "names": [
+      "WordPress",
+      "PHP"
+    ]
+  },
+  {
+    "from": 53,
+    "to": 5,
+    "confidence": 0.6,
+    "rationale": "WordPress typically uses MySQL database.",
+    "source": "llm:deepseek",
+    "names": [
+      "WordPress",
+      "MySQL"
+    ]
+  },
+  {
+    "from": 57,
+    "to": 75,
+    "confidence": 0.95,
+    "rationale": "Django is a Python web framework.",
+    "source": "llm:deepseek",
+    "names": [
+      "Django",
+      "Python"
+    ]
+  },
+  {
+    "from": 57,
+    "to": 92,
+    "confidence": 0.6,
+    "rationale": "Django models require SQL knowledge.",
+    "source": "llm:deepseek",
+    "names": [
+      "Django",
+      "SQL"
+    ]
+  },
+  {
+    "from": 58,
+    "to": 75,
+    "confidence": 0.95,
+    "rationale": "Flask is a Python web framework.",
+    "source": "llm:deepseek",
+    "names": [
+      "Flask",
+      "Python"
+    ]
+  },
+  {
+    "from": 60,
+    "to": 231,
+    "confidence": 0.6,
+    "rationale": "Agile informs modern project management practice.",
+    "source": "llm:deepseek",
+    "names": [
+      "Project Management",
+      "Agile"
+    ]
+  },
+  {
+    "from": 68,
+    "to": 92,
+    "confidence": 0.9,
+    "rationale": "MSSQL is queried with SQL.",
+    "source": "llm:deepseek",
+    "names": [
+      "MSSQL",
+      "SQL"
+    ]
+  },
+  {
+    "from": 70,
+    "to": 221,
+    "confidence": 0.7,
+    "rationale": "GraphQL is an API query language.",
+    "source": "llm:deepseek",
+    "names": [
+      "GraphQL",
+      "API"
+    ]
+  },
+  {
+    "from": 71,
+    "to": 13,
+    "confidence": 0.6,
+    "rationale": "Microservices are commonly containerized with Docker.",
+    "source": "llm:deepseek",
+    "names": [
+      "Microservices",
+      "Docker"
+    ]
+  },
+  {
+    "from": 71,
+    "to": 377,
+    "confidence": 0.7,
+    "rationale": "Microservices communicate via REST APIs.",
+    "source": "llm:deepseek",
+    "names": [
+      "Microservices",
+      "REST API"
+    ]
+  },
+  {
+    "from": 72,
+    "to": 233,
+    "confidence": 0.6,
+    "rationale": "Jenkins pipelines pull code from Git.",
+    "source": "llm:deepseek",
+    "names": [
+      "Jenkins",
+      "Git"
+    ]
+  },
+  {
+    "from": 74,
+    "to": 377,
+    "confidence": 0.8,
+    "rationale": "REST API concepts needed to use Postman meaningfully.",
+    "source": "llm:deepseek",
+    "names": [
+      "Postman",
+      "REST API"
+    ]
+  },
+  {
+    "from": 80,
+    "to": 56,
+    "confidence": 0.95,
+    "rationale": "Spring Boot is a Java framework.",
+    "source": "llm:deepseek",
+    "names": [
+      "Spring Boot",
+      "Java"
+    ]
+  },
+  {
+    "from": 88,
+    "to": 13,
+    "confidence": 0.9,
+    "rationale": "Kubernetes orchestrates containers, so Docker comes first.",
+    "source": "llm:deepseek",
+    "names": [
+      "Kubernetes",
+      "Docker"
+    ]
+  },
+  {
+    "from": 93,
+    "to": 92,
+    "confidence": 0.9,
+    "rationale": "Oracle database work requires SQL knowledge.",
+    "source": "llm:deepseek",
+    "names": [
+      "Oracle",
+      "SQL"
+    ]
+  },
+  {
+    "from": 95,
+    "to": 17,
+    "confidence": 0.85,
+    "rationale": "AWS Lambda is an AWS cloud service.",
+    "source": "llm:deepseek",
+    "names": [
+      "AWS Lambda",
+      "AWS"
+    ]
+  },
+  {
+    "from": 96,
+    "to": 17,
+    "confidence": 0.85,
+    "rationale": "AWS S3 is an AWS cloud service.",
+    "source": "llm:deepseek",
+    "names": [
+      "AWS S3",
+      "AWS"
+    ]
+  },
+  {
+    "from": 97,
+    "to": 204,
+    "confidence": 0.85,
+    "rationale": "Bash scripting is taught in a Linux context.",
+    "source": "llm:deepseek",
+    "names": [
+      "Bash",
+      "Linux"
+    ]
+  },
+  {
+    "from": 104,
+    "to": 91,
+    "confidence": 0.9,
+    "rationale": ".NET framework development uses C#.",
+    "source": "llm:deepseek",
+    "names": [
+      ".NET",
+      "C#"
+    ]
+  },
+  {
+    "from": 110,
+    "to": 124,
+    "confidence": 0.7,
+    "rationale": "Android development commonly taught with Kotlin.",
+    "source": "llm:deepseek",
+    "names": [
+      "Android",
+      "Kotlin"
+    ]
+  },
+  {
+    "from": 113,
+    "to": 9,
+    "confidence": 0.95,
+    "rationale": "Next.js is a React framework",
+    "source": "llm:deepseek",
+    "names": [
+      "Next.js",
+      "React.js"
+    ]
+  },
+  {
+    "from": 118,
+    "to": 78,
+    "confidence": 0.85,
+    "rationale": "Design fundamentals precede Figma tooling",
+    "source": "llm:deepseek",
+    "names": [
+      "Figma",
+      "Design"
+    ]
+  },
+  {
+    "from": 129,
+    "to": 22,
+    "confidence": 0.95,
+    "rationale": "Tailwind is a CSS utility framework",
+    "source": "llm:deepseek",
+    "names": [
+      "Tailwind",
+      "CSS"
+    ]
+  },
+  {
+    "from": 130,
+    "to": 315,
+    "confidence": 0.6,
+    "rationale": "Analytics concepts precede BI tooling",
+    "source": "llm:deepseek",
+    "names": [
+      "Microsoft Power BI",
+      "Data Analytics"
+    ]
+  },
+  {
+    "from": 139,
+    "to": 7,
+    "confidence": 0.7,
+    "rationale": "Firebase SDKs used from JavaScript apps",
+    "source": "llm:deepseek",
+    "names": [
+      "Firebase",
+      "JavaScript"
+    ]
+  },
+  {
+    "from": 150,
+    "to": 414,
+    "confidence": 1,
+    "rationale": "Selenium is a test automation tool; language-agnostic",
+    "source": "curated",
+    "names": [
+      "Selenium",
+      "Automation Testing"
+    ]
+  },
+  {
+    "from": 152,
+    "to": 17,
+    "confidence": 0.6,
+    "rationale": "Terraform provisioning usually targets AWS",
+    "source": "llm:deepseek",
+    "names": [
+      "Terraform",
+      "AWS"
+    ]
+  },
+  {
+    "from": 156,
+    "to": 91,
+    "confidence": 0.9,
+    "rationale": ".NET Core is a C# runtime framework",
+    "source": "llm:deepseek",
+    "names": [
+      ".NET Core",
+      "C#"
+    ]
+  },
+  {
+    "from": 163,
+    "to": 26,
+    "confidence": 0.8,
+    "rationale": "Nest.js is TypeScript-first",
+    "source": "llm:deepseek",
+    "names": [
+      "Nest.js",
+      "TypeScript"
+    ]
+  },
+  {
+    "from": 163,
+    "to": 33,
+    "confidence": 0.9,
+    "rationale": "Nest.js runs on Node.js",
+    "source": "llm:deepseek",
+    "names": [
+      "Nest.js",
+      "Node.js"
+    ]
+  },
+  {
+    "from": 167,
+    "to": 75,
+    "confidence": 0.95,
+    "rationale": "NumPy is a Python library",
+    "source": "llm:deepseek",
+    "names": [
+      "NumPy",
+      "Python"
+    ]
+  },
+  {
+    "from": 173,
+    "to": 167,
+    "confidence": 0.7,
+    "rationale": "Pandas built atop NumPy arrays",
+    "source": "llm:deepseek",
+    "names": [
+      "Pandas",
+      "NumPy"
+    ]
+  },
+  {
+    "from": 177,
+    "to": 13,
+    "confidence": 0.7,
+    "rationale": "Containers are central to DevOps workflows",
+    "source": "llm:deepseek",
+    "names": [
+      "DevOps",
+      "Docker"
+    ]
+  },
+  {
+    "from": 177,
+    "to": 233,
+    "confidence": 0.8,
+    "rationale": "Version control is core to DevOps practice",
+    "source": "llm:deepseek",
+    "names": [
+      "DevOps",
+      "Git"
+    ]
+  },
+  {
+    "from": 179,
+    "to": 75,
+    "confidence": 0.85,
+    "rationale": "Python is the primary data engineering language",
+    "source": "llm:deepseek",
+    "names": [
+      "Data Engineering",
+      "Python"
+    ]
+  },
+  {
+    "from": 179,
+    "to": 92,
+    "confidence": 1,
+    "rationale": "SQL, not one specific DBMS, is the prerequisite",
+    "source": "curated",
+    "names": [
+      "Data Engineering",
+      "SQL"
+    ]
+  },
+  {
+    "from": 181,
+    "to": 26,
+    "confidence": 0.85,
+    "rationale": "Angular is written in TypeScript",
+    "source": "llm:deepseek",
+    "names": [
+      "Angular",
+      "TypeScript"
+    ]
+  },
+  {
+    "from": 221,
+    "to": 256,
+    "confidence": 0.7,
+    "rationale": "APIs commonly exchange JSON payloads",
+    "source": "llm:deepseek",
+    "names": [
+      "API",
+      "JSON"
+    ]
+  },
+  {
+    "from": 232,
+    "to": 231,
+    "confidence": 0.9,
+    "rationale": "Scrum is a framework within Agile",
+    "source": "llm:deepseek",
+    "names": [
+      "Scrum",
+      "Agile"
+    ]
+  },
+  {
+    "from": 277,
+    "to": 92,
+    "confidence": 0.9,
+    "rationale": "SQLite is queried with SQL",
+    "source": "llm:deepseek",
+    "names": [
+      "SQLite",
+      "SQL"
+    ]
+  },
+  {
+    "from": 315,
+    "to": 92,
+    "confidence": 0.85,
+    "rationale": "SQL is core to analytics querying",
+    "source": "llm:deepseek",
+    "names": [
+      "Data Analytics",
+      "SQL"
+    ]
+  },
+  {
+    "from": 377,
+    "to": 221,
+    "confidence": 0.8,
+    "rationale": "REST is a style of building APIs",
+    "source": "llm:deepseek",
+    "names": [
+      "REST API",
+      "API"
+    ]
+  },
+  {
+    "from": 378,
+    "to": 7,
+    "confidence": 0.95,
+    "rationale": "Cypress tests JavaScript web applications",
+    "source": "llm:deepseek",
+    "names": [
+      "Cypress",
+      "JavaScript"
+    ]
+  },
+  {
+    "from": 378,
+    "to": 414,
+    "confidence": 0.8,
+    "rationale": "Cypress is an automation testing framework",
+    "source": "llm:deepseek",
+    "names": [
+      "Cypress",
+      "Automation Testing"
+    ]
+  },
+  {
+    "from": 385,
+    "to": 173,
+    "confidence": 0.6,
+    "rationale": "Pandas used for data preparation in ML",
+    "source": "llm:deepseek",
+    "names": [
+      "Machine Learning",
+      "Pandas"
+    ]
+  },
+  {
+    "from": 414,
+    "to": 386,
+    "confidence": 0.85,
+    "rationale": "Automation testing builds on QA fundamentals",
+    "source": "llm:deepseek",
+    "names": [
+      "Automation Testing",
+      "QA"
+    ]
+  },
+  {
+    "from": 430,
+    "to": 75,
+    "confidence": 0.95,
+    "rationale": "FastAPI is a Python framework",
+    "source": "llm:deepseek",
+    "names": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "from": 430,
+    "to": 377,
+    "confidence": 0.7,
+    "rationale": "FastAPI builds REST APIs",
+    "source": "llm:deepseek",
+    "names": [
+      "FastAPI",
+      "REST API"
+    ]
+  },
+  {
+    "from": 452,
+    "to": 7,
+    "confidence": 0.95,
+    "rationale": "Jest is a JavaScript testing framework",
+    "source": "llm:deepseek",
+    "names": [
+      "Jest",
+      "JavaScript"
+    ]
+  },
+  {
+    "from": 454,
+    "to": 315,
+    "confidence": 0.8,
+    "rationale": "Tableau is a data analytics visualization tool",
+    "source": "llm:deepseek",
+    "names": [
+      "Tableau",
+      "Data Analytics"
+    ]
+  },
+  {
+    "from": 521,
+    "to": 7,
+    "confidence": 0.7,
+    "rationale": "Playwright scripts commonly written in JavaScript",
+    "source": "llm:deepseek",
+    "names": [
+      "Playwright",
+      "JavaScript"
+    ]
+  },
+  {
+    "from": 521,
+    "to": 414,
+    "confidence": 0.85,
+    "rationale": "Playwright is an automation testing framework",
+    "source": "llm:deepseek",
+    "names": [
+      "Playwright",
+      "Automation Testing"
+    ]
+  },
+  {
+    "from": 558,
+    "to": 75,
+    "confidence": 0.85,
+    "rationale": "OpenAI API typically used from Python",
+    "source": "llm:deepseek",
+    "names": [
+      "OpenAI API",
+      "Python"
+    ]
+  },
+  {
+    "from": 558,
+    "to": 377,
+    "confidence": 0.7,
+    "rationale": "OpenAI API is consumed as a REST API",
+    "source": "llm:deepseek",
+    "names": [
+      "OpenAI API",
+      "REST API"
+    ]
+  },
+  {
+    "from": 558,
+    "to": 559,
+    "confidence": 0.6,
+    "rationale": "Effective API use benefits from prompt engineering",
+    "source": "llm:deepseek",
+    "names": [
+      "OpenAI API",
+      "Prompt Engineering"
+    ]
+  },
+  {
+    "from": 612,
+    "to": 558,
+    "confidence": 0.8,
+    "rationale": "LangChain wraps LLM APIs like OpenAI",
+    "source": "llm:deepseek",
+    "names": [
+      "LangChain",
+      "OpenAI API"
+    ]
+  },
+  {
+    "from": 749,
+    "to": 743,
+    "confidence": 0.6,
+    "rationale": "Power Platform integrates with Microsoft 365",
+    "source": "llm:deepseek",
+    "names": [
+      "Microsoft Power Platform",
+      "MS 365"
+    ]
+  },
+  {
+    "from": 1159,
+    "to": 7,
+    "confidence": 0.9,
+    "rationale": "Vite is a JavaScript build tool",
+    "source": "llm:deepseek",
+    "names": [
+      "Vite",
+      "JavaScript"
+    ]
+  },
+  {
+    "from": 1183,
+    "to": 97,
+    "confidence": 0.6,
+    "rationale": "Workflow scripts use shell commands",
+    "source": "llm:deepseek",
+    "names": [
+      "GitHub Actions",
+      "Bash"
+    ]
+  },
+  {
+    "from": 1183,
+    "to": 233,
+    "confidence": 0.9,
+    "rationale": "CI workflows operate on Git repositories",
+    "source": "llm:deepseek",
+    "names": [
+      "GitHub Actions",
+      "Git"
+    ]
+  },
+  {
+    "from": 1203,
+    "to": 377,
+    "confidence": 0.7,
+    "rationale": "JWT commonly used in REST APIs",
+    "source": "llm:deepseek",
+    "names": [
+      "JWT",
+      "REST API"
+    ]
+  },
+  {
+    "from": 1226,
+    "to": 233,
+    "confidence": 0.8,
+    "rationale": "Copilot integrates with Git workflows",
+    "source": "llm:deepseek",
+    "names": [
+      "GitHub Copilot",
+      "Git"
+    ]
+  },
+  {
+    "from": 1285,
+    "to": 233,
+    "confidence": 0.9,
+    "rationale": "GitLab is built on Git concepts",
+    "source": "llm:deepseek",
+    "names": [
+      "GitLab",
+      "Git"
+    ]
+  },
+  {
+    "from": 1319,
+    "to": 558,
+    "confidence": 0.7,
+    "rationale": "RAG uses LLM APIs for generation",
+    "source": "llm:deepseek",
+    "names": [
+      "RAG",
+      "OpenAI API"
+    ]
+  },
+  {
+    "from": 1319,
+    "to": 1574,
+    "confidence": 1,
+    "rationale": "RAG is an AI engineering technique; no specific framework needed",
+    "source": "curated",
+    "names": [
+      "RAG",
+      "AI Engineering"
+    ]
+  },
+  {
+    "from": 1336,
+    "to": 75,
+    "confidence": 0.7,
+    "rationale": "AI work commonly uses Python",
+    "source": "llm:deepseek",
+    "names": [
+      "AI",
+      "Python"
+    ]
+  },
+  {
+    "from": 1491,
+    "to": 233,
+    "confidence": 0.8,
+    "rationale": "Azure DevOps manages Git repositories",
+    "source": "llm:deepseek",
+    "names": [
+      "Azure DevOps",
+      "Git"
+    ]
+  },
+  {
+    "from": 1574,
+    "to": 75,
+    "confidence": 0.8,
+    "rationale": "AI engineering typically uses Python",
+    "source": "llm:deepseek",
+    "names": [
+      "AI Engineering",
+      "Python"
+    ]
+  },
+  {
+    "from": 1574,
+    "to": 559,
+    "confidence": 1,
+    "rationale": "LLM apps start from prompting, not from training models",
+    "source": "curated",
+    "names": [
+      "AI Engineering",
+      "Prompt Engineering"
+    ]
+  },
+  {
+    "from": 1628,
+    "to": 233,
+    "confidence": 0.7,
+    "rationale": "Claude Code operates within code repositories",
+    "source": "llm:deepseek",
+    "names": [
+      "Claude Code",
+      "Git"
+    ]
+  },
+  {
+    "from": 1628,
+    "to": 559,
+    "confidence": 0.6,
+    "rationale": "Effective use requires prompt engineering",
+    "source": "llm:deepseek",
+    "names": [
+      "Claude Code",
+      "Prompt Engineering"
+    ]
+  },
+  {
+    "from": 100003,
+    "to": 100002,
+    "confidence": 0.8,
+    "rationale": "BPMN is a process modeling notation",
+    "source": "llm:deepseek",
+    "names": [
+      "BPMN",
+      "Business Process Modeling"
+    ]
+  },
+  {
+    "from": 100005,
+    "to": 100001,
+    "confidence": 0.7,
+    "rationale": "User stories express requirements",
+    "source": "llm:deepseek",
+    "names": [
+      "User Stories",
+      "Requirements Engineering"
+    ]
+  },
+  {
+    "from": 100006,
+    "to": 231,
+    "confidence": 0.85,
+    "rationale": "Agile practices underpin product management workflows.",
+    "source": "llm:deepseek",
+    "names": [
+      "Product Management",
+      "Agile"
+    ]
+  },
+  {
+    "from": 100006,
+    "to": 100005,
+    "confidence": 0.75,
+    "rationale": "User stories are core product management artifacts.",
+    "source": "llm:deepseek",
+    "names": [
+      "Product Management",
+      "User Stories"
+    ]
+  }
+]

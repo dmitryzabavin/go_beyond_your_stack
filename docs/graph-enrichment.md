@@ -60,6 +60,14 @@ Stage 1 review (draft → `nodes.json`, 25 nodes changed): the LLM over-mapped t
 - **Core skills** (`data/curation/roles.core.json`, source `curated`): 2–7 practices per role that tool surveys cannot see, e.g. QA and Automation Testing for QA engineers, Requirements Engineering and UML for systems analysts. Drafted by the coding agent, reviewed by the author.
 - **Merge** (`npm run enrich:roles` → `data/curation/roles.json`): weight = strongest claim — survey support (× 0.5 for manager/analyst roles), 0.6 for O\*NET In Demand, the curated weight for core skills; every skill lists all its sources. 17 roles; e.g. BI analyst: SQL, Power BI and Tableau are each confirmed by two sources.
 
+### Stage 3 method and results (D8)
+
+- DeepSeek sees the whole catalog (106 nodes) and proposes up to 3 **direct** prerequisites per skill with a confidence and a short rationale (8 batches, cached).
+- Pipeline: 180 proposals → confidence ≥ 0.6 (−33) → manual overrides by skill name (`requires.overrides.json`: −22, +5) → break cycles by dropping the weakest edge (−2) → transitive reduction (−30) → **96 edges**. Full table with rationales: [reports/requires-review.md](reports/requires-review.md).
+- Typical LLM mistakes caught in review: an umbrella "requiring" its members (Mobile → Android **and** iOS, NoSQL → MongoDB), "or" turned into "and" (Android → Java and Kotlin; Selenium → Java), wrong facts or direction (iOS → C#, Agile → Project Management), a too specific choice (Data Engineering → MySQL instead of SQL).
+- Transitive reduction keeps paths short and readable: Next.js → JavaScript is dropped because Next.js → React.js → JavaScript already implies it.
+- `npm run enrich:build` merges everything into `data/graph.enriched.json`: 106 nodes, 62 taxonomy + 96 requires + 204 related edges, 17 roles, 5 sources. The whole enrichment rebuilds **without an API key** from the committed cache, with identical output.
+
 One survey term can map to several nodes (`HTML/CSS` → HTML, CSS), and names differ (`Go` → Golang). Stage 1 therefore records exact `surveyTerms` per node, separate from general `aliases`.
 
 ## 4. Enrichment layers
@@ -120,7 +128,7 @@ Checks on every build: all IDs exist, every edge has a `source`, `requires` has 
 | 1 | Categories and aliases (LLM draft + review, matched to survey vocabulary) | 1 h | [x] |
 | 2 | SO survey: role profiles (developer + manager/analyst roles) and `related` edges | 2 h | [x] |
 | 2b | O\*NET: analyst and manager role profiles; new analyst nodes | 1–1.5 h | [x] |
-| 3 | `requires` edges + cycle check (LLM + review), including new nodes | 1–1.5 h | [ ] |
+| 3 | `requires` edges + cycle check (LLM + review), including new nodes | 1–1.5 h | [x] |
 | 4 | Levels and hours (LLM, cached) | 1 h | [ ] |
 
 Stages 0–3 (with 2b) are the minimum. Stage 4 depends on time left after the app, the agent feature and the demo video.

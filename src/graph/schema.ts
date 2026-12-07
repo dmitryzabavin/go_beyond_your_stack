@@ -100,8 +100,10 @@ export type Role = z.infer<typeof RoleSchema>;
 export const SourceSchema = z.object({
   id: z.string().min(1),
   name: z.string().min(1),
-  url: z.url(),
+  url: z.url().optional(),
   license: z.string().min(1),
+  /** what this source contributed */
+  provides: z.string().min(1),
 });
 export type Source = z.infer<typeof SourceSchema>;
 
@@ -116,7 +118,7 @@ export const EnrichedGraphSchema = z
   })
   .superRefine((g, ctx) => {
     const ids = new Set(g.nodes.map((n) => n.id));
-    const sourceIds = new Set([...g.sources.map((s) => s.id), "starter"]);
+    const sourceIds = new Set(g.sources.map((s) => s.id));
     g.edges.forEach((e, i) => {
       for (const end of [e.from, e.to]) {
         if (!ids.has(end)) {
@@ -131,6 +133,11 @@ export const EnrichedGraphSchema = z
       r.skills.forEach((s, j) => {
         if (!ids.has(s.skillId)) {
           ctx.addIssue({ code: "custom", path: ["roles", i, "skills", j], message: `unknown node ${s.skillId}` });
+        }
+        for (const src of s.sources) {
+          if (!sourceIds.has(src)) {
+            ctx.addIssue({ code: "custom", path: ["roles", i, "skills", j], message: `unknown source ${src}` });
+          }
         }
       }),
     );

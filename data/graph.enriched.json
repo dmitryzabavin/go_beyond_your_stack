@@ -1,0 +1,5892 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-07T12:07:50.868Z",
+  "sources": [
+    {
+      "id": "starter",
+      "name": "Proxify hackathon starter skill graph (skills.json)",
+      "license": "provided by the challenge organisers",
+      "provides": "100 skills and their parent (taxonomy) links"
+    },
+    {
+      "id": "so-survey-2025",
+      "name": "Stack Overflow Developer Survey 2025",
+      "url": "https://survey.stackoverflow.co/",
+      "license": "ODbL 1.0 (contents: DbCL 1.0)",
+      "provides": "developer role profiles, related-skill edges"
+    },
+    {
+      "id": "onet-31.0",
+      "name": "O*NET 31.0 Database (Software Skills), U.S. Department of Labor/ETA",
+      "url": "https://www.onetcenter.org/database.html",
+      "license": "CC BY 4.0",
+      "provides": "in-demand technologies of analyst and manager occupations"
+    },
+    {
+      "id": "llm:deepseek",
+      "name": "DeepSeek (deepseek-chat), validated and human-reviewed drafts",
+      "url": "https://api-docs.deepseek.com/",
+      "license": "generated content",
+      "provides": "categories, aliases, prerequisite (requires) edges"
+    },
+    {
+      "id": "curated",
+      "name": "Manual curation by the project author",
+      "license": "same as this repository",
+      "provides": "new analyst/product nodes, core role skills, review fixes"
+    }
+  ],
+  "nodes": [
+    {
+      "id": 1,
+      "name": "PHP",
+      "category": "language",
+      "aliases": [
+        "Composer"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 4,
+      "name": "Laravel",
+      "category": "framework",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 5,
+      "name": "MySQL",
+      "category": "database",
+      "aliases": [
+        "MariaDB"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 7,
+      "name": "JavaScript",
+      "category": "language",
+      "aliases": [
+        "JS",
+        "ECMAScript"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 9,
+      "name": "React.js",
+      "category": "library",
+      "aliases": [
+        "React",
+        "ReactJS"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 10,
+      "name": "Vue.js",
+      "category": "framework",
+      "aliases": [
+        "Vue",
+        "VueJS"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 12,
+      "name": "MongoDB",
+      "category": "database",
+      "aliases": [
+        "Mongo"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 13,
+      "name": "Docker",
+      "category": "devops-tool",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 14,
+      "name": "PostgreSQL",
+      "category": "database",
+      "aliases": [
+        "Postgres"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 17,
+      "name": "AWS",
+      "category": "cloud",
+      "aliases": [
+        "Amazon Web Services",
+        "Amazon Web Services (AWS)",
+        "Dynamodb",
+        "Amazon Redshift",
+        "Amazon Bedrock"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 19,
+      "name": "Redis",
+      "category": "database",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 21,
+      "name": "HTML",
+      "category": "language",
+      "aliases": [
+        "HTML5",
+        "HTML/CSS"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 22,
+      "name": "CSS",
+      "category": "language",
+      "aliases": [
+        "CSS3",
+        "HTML/CSS"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 23,
+      "name": "jQuery",
+      "category": "library",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 24,
+      "name": "Bootstrap",
+      "category": "framework",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 26,
+      "name": "TypeScript",
+      "category": "language",
+      "aliases": [
+        "TS"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 33,
+      "name": "Node.js",
+      "category": "tool",
+      "aliases": [
+        "Node",
+        "NodeJS",
+        "npm",
+        "Yarn",
+        "pnpm"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 41,
+      "name": "React Native",
+      "category": "framework",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 42,
+      "name": "Flutter",
+      "category": "framework",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 49,
+      "name": "Express.js",
+      "category": "framework",
+      "aliases": [
+        "Express",
+        "ExpressJS"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 52,
+      "name": "Golang",
+      "category": "language",
+      "aliases": [
+        "Go"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 53,
+      "name": "WordPress",
+      "category": "framework",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 56,
+      "name": "Java",
+      "category": "language",
+      "aliases": [
+        "Maven (build tool)"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 57,
+      "name": "Django",
+      "category": "framework",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 58,
+      "name": "Flask",
+      "category": "framework",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 60,
+      "name": "Project Management",
+      "category": "practice",
+      "aliases": [
+        "Project Planning",
+        "Program Management"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 68,
+      "name": "MSSQL",
+      "category": "database",
+      "aliases": [
+        "Microsoft SQL Server",
+        "SQL Server",
+        "MS SQL"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 70,
+      "name": "GraphQL",
+      "category": "language",
+      "aliases": [
+        "GraphQL API"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 71,
+      "name": "Microservices",
+      "category": "practice",
+      "aliases": [
+        "Microservice Architecture",
+        "Microservice Architecture Pattern"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 72,
+      "name": "Jenkins",
+      "category": "devops-tool",
+      "aliases": [
+        "Jenkins CI",
+        "Hudson"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 74,
+      "name": "Postman",
+      "category": "tool",
+      "aliases": [
+        "Postman API Platform"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 75,
+      "name": "Python",
+      "category": "language",
+      "aliases": [
+        "Python 3",
+        "CPython",
+        "Pip",
+        "Poetry"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 78,
+      "name": "Design",
+      "category": "domain",
+      "aliases": [
+        "UI/UX Design",
+        "Product Design",
+        "Graphic Design"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 80,
+      "name": "Spring Boot",
+      "category": "framework",
+      "aliases": [
+        "SpringBoot"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 88,
+      "name": "Kubernetes",
+      "category": "devops-tool",
+      "aliases": [
+        "K8s",
+        "Kube"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 90,
+      "name": "C++",
+      "category": "language",
+      "aliases": [
+        "Cplusplus",
+        "Cpp",
+        "c++23"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 91,
+      "name": "C#",
+      "category": "language",
+      "aliases": [
+        "CSharp",
+        "C Sharp"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 92,
+      "name": "SQL",
+      "category": "language",
+      "aliases": [
+        "Structured Query Language"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 93,
+      "name": "Oracle",
+      "category": "database",
+      "aliases": [
+        "Oracle Database",
+        "Oracle DB"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 95,
+      "name": "AWS Lambda",
+      "category": "cloud",
+      "aliases": [
+        "Lambda",
+        "AWS Lambda Functions"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 96,
+      "name": "AWS S3",
+      "category": "cloud",
+      "aliases": [
+        "Amazon S3",
+        "S3"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 97,
+      "name": "Bash",
+      "category": "language",
+      "aliases": [
+        "Shell Scripting",
+        "Shell",
+        "Bourne Again Shell",
+        "Bash/Shell (all shells)"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 103,
+      "name": "Azure",
+      "category": "cloud",
+      "aliases": [
+        "Microsoft Azure",
+        "Azure Cloud",
+        "Cosmos DB"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 104,
+      "name": ".NET",
+      "category": "framework",
+      "aliases": [
+        "dotnet",
+        ".NET 8 or higher",
+        "ASP.NET",
+        "Blazor",
+        "NuGet"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 110,
+      "name": "Android",
+      "category": "domain",
+      "aliases": [
+        "Android Development",
+        "Android Platform",
+        "Android Studio"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 111,
+      "name": "iOS",
+      "category": "domain",
+      "aliases": [
+        "iOS Development",
+        "iPhone OS",
+        "Xcode",
+        "SwiftData"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 113,
+      "name": "Next.js",
+      "category": "framework",
+      "aliases": [
+        "NextJS",
+        "Next"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 118,
+      "name": "Figma",
+      "category": "tool",
+      "aliases": [
+        "Figma Design"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 124,
+      "name": "Kotlin",
+      "category": "language",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 129,
+      "name": "Tailwind",
+      "category": "framework",
+      "aliases": [
+        "Tailwind CSS",
+        "TailwindCSS",
+        "Tailwind CSS 4"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 130,
+      "name": "Microsoft Power BI",
+      "category": "tool",
+      "aliases": [
+        "Power BI",
+        "PowerBI"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 133,
+      "name": "Google Cloud",
+      "category": "cloud",
+      "aliases": [
+        "GCP",
+        "Google Cloud Platform",
+        "BigQuery"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 134,
+      "name": "Grafana",
+      "category": "devops-tool",
+      "aliases": [
+        "Grafana Labs"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 139,
+      "name": "Firebase",
+      "category": "cloud",
+      "aliases": [
+        "Google Firebase",
+        "Firebase Platform",
+        "Cloud Firestore",
+        "Firebase Realtime Database"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 150,
+      "name": "Selenium",
+      "category": "tool",
+      "aliases": [
+        "Selenium WebDriver"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 152,
+      "name": "Terraform",
+      "category": "devops-tool",
+      "aliases": [
+        "HashiCorp Terraform"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 156,
+      "name": ".NET Core",
+      "category": "framework",
+      "aliases": [
+        "dotnet core",
+        "ASP.NET Core",
+        ".NET 8 or higher"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 163,
+      "name": "Nest.js",
+      "category": "framework",
+      "aliases": [
+        "NestJS",
+        "Nest"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 167,
+      "name": "NumPy",
+      "category": "library",
+      "aliases": [
+        "numpy"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 173,
+      "name": "Pandas",
+      "category": "library",
+      "aliases": [
+        "pandas"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 177,
+      "name": "DevOps",
+      "category": "practice",
+      "aliases": [
+        "DevOps Engineering"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 179,
+      "name": "Data Engineering",
+      "category": "domain",
+      "aliases": [
+        "Data Eng",
+        "Databricks SQL",
+        "Snowflake"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 181,
+      "name": "Angular",
+      "category": "framework",
+      "aliases": [
+        "Angular 2+",
+        "Angular (2+)"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 186,
+      "name": "Dart",
+      "category": "language",
+      "aliases": [
+        "Dart Language"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 204,
+      "name": "Linux",
+      "category": "tool",
+      "aliases": [
+        "GNU/Linux",
+        "APT",
+        "Pacman"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 221,
+      "name": "API",
+      "category": "practice",
+      "aliases": [
+        "Application Programming Interface",
+        "APIs"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 225,
+      "name": "Jira",
+      "category": "tool",
+      "aliases": [
+        "Atlassian Jira",
+        "Jira Software"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 231,
+      "name": "Agile",
+      "category": "practice",
+      "aliases": [
+        "Agile Methodology",
+        "Agile Development"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 232,
+      "name": "Scrum",
+      "category": "practice",
+      "aliases": [
+        "Scrum Framework"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 233,
+      "name": "Git",
+      "category": "tool",
+      "aliases": [
+        "Git SCM",
+        "GitHub",
+        "GitLab"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 238,
+      "name": "RabbitMQ",
+      "category": "devops-tool",
+      "aliases": [
+        "RabbitMQ Broker"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 256,
+      "name": "JSON",
+      "category": "language",
+      "aliases": [
+        "JavaScript Object Notation"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 277,
+      "name": "SQLite",
+      "category": "database",
+      "aliases": [
+        "SQLite3"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 315,
+      "name": "Data Analytics",
+      "category": "domain",
+      "aliases": [
+        "Data Analysis",
+        "Analytics"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 377,
+      "name": "REST API",
+      "category": "practice",
+      "aliases": [
+        "RESTful API",
+        "RESTful APIs",
+        "REST"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 378,
+      "name": "Cypress",
+      "category": "framework",
+      "aliases": [
+        "Cypress.io"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 385,
+      "name": "Machine Learning",
+      "category": "domain",
+      "aliases": [
+        "ML",
+        "Ultralytics"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 386,
+      "name": "QA",
+      "category": "practice",
+      "aliases": [
+        "Quality Assurance",
+        "Software Testing"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 388,
+      "name": "Mobile",
+      "category": "domain",
+      "aliases": [
+        "Mobile Development",
+        "Mobile App Development"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 414,
+      "name": "Automation Testing",
+      "category": "practice",
+      "aliases": [
+        "Test Automation",
+        "Automated Testing"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 430,
+      "name": "FastAPI",
+      "category": "framework",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 452,
+      "name": "Jest",
+      "category": "framework",
+      "aliases": [],
+      "origin": "base"
+    },
+    {
+      "id": 454,
+      "name": "Tableau",
+      "category": "tool",
+      "aliases": [
+        "Tableau Desktop",
+        "Tableau Software"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 505,
+      "name": "NoSQL",
+      "category": "database",
+      "aliases": [
+        "NoSQL Databases",
+        "Non-relational Database",
+        "MongoDB",
+        "Redis",
+        "Cassandra",
+        "Dynamodb",
+        "Cosmos DB",
+        "Cloud Firestore",
+        "Firebase Realtime Database",
+        "Elasticsearch",
+        "Neo4J",
+        "Valkey",
+        "InfluxDB"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 521,
+      "name": "Playwright",
+      "category": "framework",
+      "aliases": [
+        "Playwright Test",
+        "Microsoft Playwright"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 558,
+      "name": "OpenAI API",
+      "category": "cloud",
+      "aliases": [
+        "OpenAI",
+        "ChatGPT API",
+        "OpenAI GPT API"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 559,
+      "name": "Prompt Engineering",
+      "category": "practice",
+      "aliases": [
+        "Prompt Design",
+        "Prompting"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 612,
+      "name": "LangChain",
+      "category": "framework",
+      "aliases": [
+        "LangChain Framework",
+        "LangGraph"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 743,
+      "name": "MS 365",
+      "category": "tool",
+      "aliases": [
+        "Microsoft 365",
+        "Office 365",
+        "Microsoft Office 365"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 749,
+      "name": "Microsoft Power Platform",
+      "category": "framework",
+      "aliases": [
+        "Power Platform"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 1159,
+      "name": "Vite",
+      "category": "tool",
+      "aliases": [
+        "Vite.js",
+        "ViteJS"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 1183,
+      "name": "GitHub Actions",
+      "category": "devops-tool",
+      "aliases": [
+        "GitHub Action",
+        "GH Actions"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 1203,
+      "name": "JWT",
+      "category": "practice",
+      "aliases": [
+        "JSON Web Token",
+        "JSON Web Tokens"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 1226,
+      "name": "GitHub Copilot",
+      "category": "tool",
+      "aliases": [
+        "Copilot",
+        "GitHub Copilot Chat"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 1285,
+      "name": "GitLab",
+      "category": "devops-tool",
+      "aliases": [
+        "GitLab CI",
+        "GitLab CI/CD",
+        "GitLab.com"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 1319,
+      "name": "RAG",
+      "category": "practice",
+      "aliases": [
+        "Retrieval-Augmented Generation",
+        "Retrieval Augmented Generation"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 1336,
+      "name": "AI",
+      "category": "domain",
+      "aliases": [
+        "Artificial Intelligence",
+        "Large Language Model"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 1491,
+      "name": "Azure DevOps",
+      "category": "devops-tool",
+      "aliases": [
+        "Azure DevOps Services",
+        "Azure DevOps Server",
+        "VSTS",
+        "Azure Devops"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 1574,
+      "name": "AI Engineering",
+      "category": "practice",
+      "aliases": [
+        "AI Engineering Practice",
+        "LLM Engineering",
+        "Large Language Model",
+        "LangGraph",
+        "Ollama"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 1628,
+      "name": "Claude Code",
+      "category": "tool",
+      "aliases": [
+        "Claude Code CLI"
+      ],
+      "origin": "base"
+    },
+    {
+      "id": 100001,
+      "name": "Requirements Engineering",
+      "category": "practice",
+      "aliases": [
+        "Requirements Analysis",
+        "Requirements Gathering",
+        "Business Requirements"
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": 100002,
+      "name": "Business Process Modeling",
+      "category": "practice",
+      "aliases": [
+        "Process Modeling",
+        "Process Mapping"
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": 100003,
+      "name": "BPMN",
+      "category": "language",
+      "aliases": [
+        "Business Process Model and Notation"
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": 100004,
+      "name": "UML",
+      "category": "language",
+      "aliases": [
+        "Unified Modeling Language"
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": 100005,
+      "name": "User Stories",
+      "category": "practice",
+      "aliases": [
+        "User Story Mapping",
+        "Backlog Writing"
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": 100006,
+      "name": "Product Management",
+      "category": "practice",
+      "aliases": [
+        "Product Ownership",
+        "Product Owner"
+      ],
+      "origin": "curated"
+    }
+  ],
+  "edges": [
+    {
+      "from": 14,
+      "to": 92,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 26,
+      "to": 7,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 33,
+      "to": 7,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 5,
+      "to": 92,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 9,
+      "to": 7,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 12,
+      "to": 505,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 113,
+      "to": 33,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 103,
+      "to": 177,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 91,
+      "to": 104,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 181,
+      "to": 26,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 225,
+      "to": 60,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 88,
+      "to": 177,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 10,
+      "to": 7,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 41,
+      "to": 7,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 133,
+      "to": 177,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 430,
+      "to": 75,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 72,
+      "to": 177,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 24,
+      "to": 22,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 74,
+      "to": 386,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 57,
+      "to": 75,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 414,
+      "to": 386,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 80,
+      "to": 56,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 152,
+      "to": 177,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 277,
+      "to": 92,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 139,
+      "to": 388,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 118,
+      "to": 78,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 49,
+      "to": 33,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 93,
+      "to": 92,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 521,
+      "to": 414,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 377,
+      "to": 221,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 452,
+      "to": 7,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 42,
+      "to": 186,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 749,
+      "to": 743,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 238,
+      "to": 177,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 1491,
+      "to": 103,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 23,
+      "to": 7,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 173,
+      "to": 75,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 68,
+      "to": 92,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 134,
+      "to": 177,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 129,
+      "to": 22,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 232,
+      "to": 60,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 53,
+      "to": 1,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 97,
+      "to": 177,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 96,
+      "to": 17,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 167,
+      "to": 75,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 58,
+      "to": 75,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 130,
+      "to": 749,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 612,
+      "to": 75,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 124,
+      "to": 110,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 378,
+      "to": 7,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 95,
+      "to": 17,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 1285,
+      "to": 177,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 231,
+      "to": 60,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 256,
+      "to": 7,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 1574,
+      "to": 1336,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 558,
+      "to": 1336,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 163,
+      "to": 33,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 454,
+      "to": 315,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 156,
+      "to": 104,
+      "type": "taxonomy",
+      "source": "starter"
+    },
+    {
+      "from": 100003,
+      "to": 100002,
+      "type": "taxonomy",
+      "source": "curated"
+    },
+    {
+      "from": 100005,
+      "to": 231,
+      "type": "taxonomy",
+      "source": "curated"
+    },
+    {
+      "from": 1,
+      "to": 21,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 4,
+      "to": 92,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 5,
+      "to": 92,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 7,
+      "to": 21,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 9,
+      "to": 7,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 9,
+      "to": 22,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 10,
+      "to": 7,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 10,
+      "to": 22,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 12,
+      "to": 256,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 12,
+      "to": 505,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 13,
+      "to": 204,
+      "type": "requires",
+      "confidence": 0.75,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 14,
+      "to": 92,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 22,
+      "to": 21,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 23,
+      "to": 7,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 24,
+      "to": 22,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 26,
+      "to": 7,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 33,
+      "to": 7,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 41,
+      "to": 9,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 42,
+      "to": 186,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 49,
+      "to": 33,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 53,
+      "to": 1,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 53,
+      "to": 5,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 57,
+      "to": 75,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 57,
+      "to": 92,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 58,
+      "to": 75,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 60,
+      "to": 231,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 68,
+      "to": 92,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 70,
+      "to": 221,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 71,
+      "to": 13,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 71,
+      "to": 377,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 72,
+      "to": 233,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 74,
+      "to": 377,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 80,
+      "to": 56,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 88,
+      "to": 13,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 93,
+      "to": 92,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 95,
+      "to": 17,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 96,
+      "to": 17,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 97,
+      "to": 204,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 104,
+      "to": 91,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 110,
+      "to": 124,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 113,
+      "to": 9,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 118,
+      "to": 78,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 129,
+      "to": 22,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 130,
+      "to": 315,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 139,
+      "to": 7,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 150,
+      "to": 414,
+      "type": "requires",
+      "confidence": 1,
+      "source": "curated"
+    },
+    {
+      "from": 152,
+      "to": 17,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 156,
+      "to": 91,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 163,
+      "to": 26,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 163,
+      "to": 33,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 167,
+      "to": 75,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 173,
+      "to": 167,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 177,
+      "to": 13,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 177,
+      "to": 233,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 179,
+      "to": 75,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 179,
+      "to": 92,
+      "type": "requires",
+      "confidence": 1,
+      "source": "curated"
+    },
+    {
+      "from": 181,
+      "to": 26,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 221,
+      "to": 256,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 232,
+      "to": 231,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 277,
+      "to": 92,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 315,
+      "to": 92,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 377,
+      "to": 221,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 378,
+      "to": 7,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 378,
+      "to": 414,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 385,
+      "to": 173,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 414,
+      "to": 386,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 430,
+      "to": 75,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 430,
+      "to": 377,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 452,
+      "to": 7,
+      "type": "requires",
+      "confidence": 0.95,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 454,
+      "to": 315,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 521,
+      "to": 7,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 521,
+      "to": 414,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 558,
+      "to": 75,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 558,
+      "to": 377,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 558,
+      "to": 559,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 612,
+      "to": 558,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 749,
+      "to": 743,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1159,
+      "to": 7,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1183,
+      "to": 97,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1183,
+      "to": 233,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1203,
+      "to": 377,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1226,
+      "to": 233,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1285,
+      "to": 233,
+      "type": "requires",
+      "confidence": 0.9,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1319,
+      "to": 558,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1319,
+      "to": 1574,
+      "type": "requires",
+      "confidence": 1,
+      "source": "curated"
+    },
+    {
+      "from": 1336,
+      "to": 75,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1491,
+      "to": 233,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1574,
+      "to": 75,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1574,
+      "to": 559,
+      "type": "requires",
+      "confidence": 1,
+      "source": "curated"
+    },
+    {
+      "from": 1628,
+      "to": 233,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 1628,
+      "to": 559,
+      "type": "requires",
+      "confidence": 0.6,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 100003,
+      "to": 100002,
+      "type": "requires",
+      "confidence": 0.8,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 100005,
+      "to": 100001,
+      "type": "requires",
+      "confidence": 0.7,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 100006,
+      "to": 231,
+      "type": "requires",
+      "confidence": 0.85,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 100006,
+      "to": 100005,
+      "type": "requires",
+      "confidence": 0.75,
+      "source": "llm:deepseek"
+    },
+    {
+      "from": 7,
+      "to": 21,
+      "type": "related",
+      "weight": 0.736,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 7,
+      "to": 22,
+      "type": "related",
+      "weight": 0.736,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 91,
+      "to": 156,
+      "type": "related",
+      "weight": 0.599,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 26,
+      "to": 33,
+      "type": "related",
+      "weight": 0.597,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 33,
+      "type": "related",
+      "weight": 0.557,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 505,
+      "type": "related",
+      "weight": 0.505,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 21,
+      "to": 26,
+      "type": "related",
+      "weight": 0.503,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 22,
+      "to": 26,
+      "type": "related",
+      "weight": 0.503,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "type": "related",
+      "weight": 0.502,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 33,
+      "to": 505,
+      "type": "related",
+      "weight": 0.498,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 33,
+      "type": "related",
+      "weight": 0.497,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 26,
+      "type": "related",
+      "weight": 0.487,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 14,
+      "to": 505,
+      "type": "related",
+      "weight": 0.48,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 68,
+      "to": 104,
+      "type": "related",
+      "weight": 0.452,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 68,
+      "to": 91,
+      "type": "related",
+      "weight": 0.438,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 17,
+      "type": "related",
+      "weight": 0.429,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 68,
+      "to": 156,
+      "type": "related",
+      "weight": 0.422,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 26,
+      "to": 505,
+      "type": "related",
+      "weight": 0.418,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 5,
+      "to": 505,
+      "type": "related",
+      "weight": 0.399,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 21,
+      "type": "related",
+      "weight": 0.391,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 22,
+      "type": "related",
+      "weight": 0.391,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 14,
+      "to": 17,
+      "type": "related",
+      "weight": 0.383,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 113,
+      "type": "related",
+      "weight": 0.381,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 17,
+      "to": 33,
+      "type": "related",
+      "weight": 0.38,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "type": "related",
+      "weight": 0.378,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 88,
+      "type": "related",
+      "weight": 0.358,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 17,
+      "to": 225,
+      "type": "related",
+      "weight": 0.352,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 68,
+      "to": 103,
+      "type": "related",
+      "weight": 0.35,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 14,
+      "to": 277,
+      "type": "related",
+      "weight": 0.348,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 14,
+      "to": 19,
+      "type": "related",
+      "weight": 0.343,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 26,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.343,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 5,
+      "to": 277,
+      "type": "related",
+      "weight": 0.34,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 33,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.34,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.338,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 103,
+      "to": 104,
+      "type": "related",
+      "weight": 0.338,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 104,
+      "to": 1491,
+      "type": "related",
+      "weight": 0.334,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 156,
+      "to": 1491,
+      "type": "related",
+      "weight": 0.334,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 19,
+      "type": "related",
+      "weight": 0.325,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 103,
+      "to": 156,
+      "type": "related",
+      "weight": 0.318,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 277,
+      "to": 505,
+      "type": "related",
+      "weight": 0.316,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 68,
+      "to": 1491,
+      "type": "related",
+      "weight": 0.315,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 88,
+      "to": 152,
+      "type": "related",
+      "weight": 0.31,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 91,
+      "to": 103,
+      "type": "related",
+      "weight": 0.307,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 91,
+      "to": 1491,
+      "type": "related",
+      "weight": 0.306,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 88,
+      "to": 505,
+      "type": "related",
+      "weight": 0.304,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 17,
+      "type": "related",
+      "weight": 0.302,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 49,
+      "to": 113,
+      "type": "related",
+      "weight": 0.296,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 14,
+      "to": 88,
+      "type": "related",
+      "weight": 0.295,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 17,
+      "to": 19,
+      "type": "related",
+      "weight": 0.295,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 113,
+      "to": 129,
+      "type": "related",
+      "weight": 0.295,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 49,
+      "type": "related",
+      "weight": 0.294,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 19,
+      "to": 33,
+      "type": "related",
+      "weight": 0.293,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 17,
+      "to": 88,
+      "type": "related",
+      "weight": 0.287,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 19,
+      "to": 88,
+      "type": "related",
+      "weight": 0.282,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 129,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.281,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 26,
+      "to": 113,
+      "type": "related",
+      "weight": 0.279,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.274,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1,
+      "to": 23,
+      "type": "related",
+      "weight": 0.273,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 1574,
+      "type": "related",
+      "weight": 0.272,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 88,
+      "to": 225,
+      "type": "related",
+      "weight": 0.271,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1,
+      "to": 21,
+      "type": "related",
+      "weight": 0.268,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1,
+      "to": 22,
+      "type": "related",
+      "weight": 0.268,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 133,
+      "to": 139,
+      "type": "related",
+      "weight": 0.267,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 58,
+      "to": 430,
+      "type": "related",
+      "weight": 0.266,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 17,
+      "to": 133,
+      "type": "related",
+      "weight": 0.265,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 133,
+      "to": 505,
+      "type": "related",
+      "weight": 0.265,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "type": "related",
+      "weight": 0.264,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 5,
+      "to": 19,
+      "type": "related",
+      "weight": 0.263,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 7,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.263,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 21,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.262,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 22,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.262,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 5,
+      "to": 12,
+      "type": "related",
+      "weight": 0.26,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 129,
+      "type": "related",
+      "weight": 0.26,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 204,
+      "type": "related",
+      "weight": 0.259,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 26,
+      "to": 49,
+      "type": "related",
+      "weight": 0.258,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 12,
+      "to": 33,
+      "type": "related",
+      "weight": 0.257,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 12,
+      "to": 49,
+      "type": "related",
+      "weight": 0.257,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 49,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.256,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1,
+      "to": 92,
+      "type": "related",
+      "weight": 0.254,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 10,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.254,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 17,
+      "to": 152,
+      "type": "related",
+      "weight": 0.254,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 133,
+      "type": "related",
+      "weight": 0.251,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 505,
+      "to": 1574,
+      "type": "related",
+      "weight": 0.251,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 97,
+      "to": 204,
+      "type": "related",
+      "weight": 0.25,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 12,
+      "type": "related",
+      "weight": 0.249,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 5,
+      "to": 23,
+      "type": "related",
+      "weight": 0.246,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 19,
+      "to": 277,
+      "type": "related",
+      "weight": 0.246,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 57,
+      "to": 58,
+      "type": "related",
+      "weight": 0.246,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1319,
+      "to": 1336,
+      "type": "related",
+      "weight": 0.245,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 12,
+      "to": 14,
+      "type": "related",
+      "weight": 0.242,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 113,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.242,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1319,
+      "to": 1574,
+      "type": "related",
+      "weight": 0.241,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 26,
+      "to": 129,
+      "type": "related",
+      "weight": 0.24,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 21,
+      "to": 23,
+      "type": "related",
+      "weight": 0.239,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 22,
+      "to": 23,
+      "type": "related",
+      "weight": 0.239,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 33,
+      "to": 133,
+      "type": "related",
+      "weight": 0.239,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 52,
+      "to": 88,
+      "type": "related",
+      "weight": 0.232,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 110,
+      "to": 111,
+      "type": "related",
+      "weight": 0.231,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 56,
+      "to": 124,
+      "type": "related",
+      "weight": 0.227,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 75,
+      "to": 204,
+      "type": "related",
+      "weight": 0.227,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 17,
+      "to": 1574,
+      "type": "related",
+      "weight": 0.225,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 33,
+      "to": 129,
+      "type": "related",
+      "weight": 0.225,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 75,
+      "to": 1336,
+      "type": "related",
+      "weight": 0.225,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 23,
+      "to": 92,
+      "type": "related",
+      "weight": 0.223,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 110,
+      "to": 139,
+      "type": "related",
+      "weight": 0.223,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 56,
+      "to": 88,
+      "type": "related",
+      "weight": 0.222,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 92,
+      "to": 156,
+      "type": "related",
+      "weight": 0.222,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 1336,
+      "type": "related",
+      "weight": 0.221,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 152,
+      "type": "related",
+      "weight": 0.22,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 33,
+      "to": 204,
+      "type": "related",
+      "weight": 0.218,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1,
+      "to": 277,
+      "type": "related",
+      "weight": 0.217,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 88,
+      "to": 1285,
+      "type": "related",
+      "weight": 0.217,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 1574,
+      "type": "related",
+      "weight": 0.216,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 13,
+      "to": 52,
+      "type": "related",
+      "weight": 0.216,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 19,
+      "to": 152,
+      "type": "related",
+      "weight": 0.215,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 14,
+      "to": 52,
+      "type": "related",
+      "weight": 0.212,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 52,
+      "to": 505,
+      "type": "related",
+      "weight": 0.212,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 57,
+      "to": 430,
+      "type": "related",
+      "weight": 0.212,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 152,
+      "to": 505,
+      "type": "related",
+      "weight": 0.212,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 19,
+      "to": 52,
+      "type": "related",
+      "weight": 0.211,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 7,
+      "to": 49,
+      "type": "related",
+      "weight": 0.208,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 204,
+      "to": 277,
+      "type": "related",
+      "weight": 0.208,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 505,
+      "to": 1336,
+      "type": "related",
+      "weight": 0.204,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 23,
+      "to": 53,
+      "type": "related",
+      "weight": 0.201,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 52,
+      "to": 97,
+      "type": "related",
+      "weight": 0.199,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 10,
+      "to": 33,
+      "type": "related",
+      "weight": 0.198,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 204,
+      "to": 1285,
+      "type": "related",
+      "weight": 0.197,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 88,
+      "to": 103,
+      "type": "related",
+      "weight": 0.196,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 17,
+      "to": 1336,
+      "type": "related",
+      "weight": 0.194,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 33,
+      "to": 181,
+      "type": "related",
+      "weight": 0.194,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 23,
+      "to": 104,
+      "type": "related",
+      "weight": 0.191,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 110,
+      "to": 186,
+      "type": "related",
+      "weight": 0.19,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1,
+      "to": 10,
+      "type": "related",
+      "weight": 0.189,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 10,
+      "to": 26,
+      "type": "related",
+      "weight": 0.188,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 12,
+      "to": 56,
+      "type": "related",
+      "weight": 0.188,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 104,
+      "to": 181,
+      "type": "related",
+      "weight": 0.188,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 156,
+      "to": 181,
+      "type": "related",
+      "weight": 0.188,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 12,
+      "to": 139,
+      "type": "related",
+      "weight": 0.186,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 152,
+      "to": 225,
+      "type": "related",
+      "weight": 0.186,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 49,
+      "to": 139,
+      "type": "related",
+      "weight": 0.185,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 4,
+      "to": 10,
+      "type": "related",
+      "weight": 0.181,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 113,
+      "to": 139,
+      "type": "related",
+      "weight": 0.181,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 111,
+      "to": 139,
+      "type": "related",
+      "weight": 0.18,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 23,
+      "to": 91,
+      "type": "related",
+      "weight": 0.179,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 612,
+      "to": 1319,
+      "type": "related",
+      "weight": 0.179,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 5,
+      "to": 53,
+      "type": "related",
+      "weight": 0.178,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 56,
+      "to": 110,
+      "type": "related",
+      "weight": 0.178,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 68,
+      "to": 181,
+      "type": "related",
+      "weight": 0.176,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 49,
+      "to": 163,
+      "type": "related",
+      "weight": 0.175,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 80,
+      "to": 88,
+      "type": "related",
+      "weight": 0.175,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 430,
+      "to": 1574,
+      "type": "related",
+      "weight": 0.175,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 90,
+      "to": 204,
+      "type": "related",
+      "weight": 0.173,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 7,
+      "to": 181,
+      "type": "related",
+      "weight": 0.171,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 113,
+      "to": 163,
+      "type": "related",
+      "weight": 0.17,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 80,
+      "to": 124,
+      "type": "related",
+      "weight": 0.169,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 97,
+      "to": 152,
+      "type": "related",
+      "weight": 0.169,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 139,
+      "to": 186,
+      "type": "related",
+      "weight": 0.169,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 4,
+      "to": 53,
+      "type": "related",
+      "weight": 0.166,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 430,
+      "to": 1319,
+      "type": "related",
+      "weight": 0.166,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 14,
+      "to": 430,
+      "type": "related",
+      "weight": 0.165,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 80,
+      "to": 181,
+      "type": "related",
+      "weight": 0.165,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 56,
+      "to": 181,
+      "type": "related",
+      "weight": 0.162,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 181,
+      "to": 1491,
+      "type": "related",
+      "weight": 0.161,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 58,
+      "to": 277,
+      "type": "related",
+      "weight": 0.16,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 80,
+      "to": 93,
+      "type": "related",
+      "weight": 0.159,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 4,
+      "to": 23,
+      "type": "related",
+      "weight": 0.158,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 56,
+      "to": 93,
+      "type": "related",
+      "weight": 0.155,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 14,
+      "to": 80,
+      "type": "related",
+      "weight": 0.154,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 80,
+      "to": 225,
+      "type": "related",
+      "weight": 0.152,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 110,
+      "to": 277,
+      "type": "related",
+      "weight": 0.152,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 124,
+      "to": 139,
+      "type": "related",
+      "weight": 0.149,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "type": "related",
+      "weight": 0.147,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 57,
+      "to": 277,
+      "type": "related",
+      "weight": 0.147,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 58,
+      "to": 505,
+      "type": "related",
+      "weight": 0.147,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 10,
+      "to": 1285,
+      "type": "related",
+      "weight": 0.146,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 58,
+      "to": 1574,
+      "type": "related",
+      "weight": 0.145,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 14,
+      "to": 57,
+      "type": "related",
+      "weight": 0.144,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 111,
+      "to": 124,
+      "type": "related",
+      "weight": 0.142,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 68,
+      "to": 93,
+      "type": "related",
+      "weight": 0.139,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 19,
+      "to": 57,
+      "type": "related",
+      "weight": 0.138,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 21,
+      "to": 53,
+      "type": "related",
+      "weight": 0.138,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 22,
+      "to": 53,
+      "type": "related",
+      "weight": 0.138,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 124,
+      "to": 186,
+      "type": "related",
+      "weight": 0.134,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 111,
+      "to": 186,
+      "type": "related",
+      "weight": 0.132,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1574,
+      "to": 1628,
+      "type": "related",
+      "weight": 0.131,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 80,
+      "to": 1285,
+      "type": "related",
+      "weight": 0.126,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 1336,
+      "to": 1628,
+      "type": "related",
+      "weight": 0.126,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 430,
+      "to": 1285,
+      "type": "related",
+      "weight": 0.123,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 90,
+      "to": 110,
+      "type": "related",
+      "weight": 0.122,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 4,
+      "to": 1159,
+      "type": "related",
+      "weight": 0.121,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 152,
+      "to": 179,
+      "type": "related",
+      "weight": 0.12,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 129,
+      "to": 1628,
+      "type": "related",
+      "weight": 0.118,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 111,
+      "to": 133,
+      "type": "related",
+      "weight": 0.117,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 133,
+      "to": 1628,
+      "type": "related",
+      "weight": 0.117,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 5,
+      "to": 93,
+      "type": "related",
+      "weight": 0.115,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 17,
+      "to": 1628,
+      "type": "related",
+      "weight": 0.115,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 93,
+      "to": 181,
+      "type": "related",
+      "weight": 0.114,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 12,
+      "to": 163,
+      "type": "related",
+      "weight": 0.111,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 58,
+      "to": 90,
+      "type": "related",
+      "weight": 0.111,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 58,
+      "to": 1319,
+      "type": "related",
+      "weight": 0.111,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 129,
+      "to": 163,
+      "type": "related",
+      "weight": 0.111,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 9,
+      "to": 163,
+      "type": "related",
+      "weight": 0.108,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 90,
+      "to": 124,
+      "type": "related",
+      "weight": 0.105,
+      "source": "so-survey-2025"
+    },
+    {
+      "from": 17,
+      "to": 179,
+      "type": "related",
+      "weight": 0.103,
+      "source": "so-survey-2025"
+    }
+  ],
+  "roles": [
+    {
+      "id": "fullstack-developer",
+      "name": "Full-stack developer",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 7,
+          "weight": 0.862,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 233,
+          "weight": 0.834,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 21,
+          "weight": 0.818,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 22,
+          "weight": 0.818,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 33,
+          "weight": 0.749,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 92,
+          "weight": 0.717,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 377,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 26,
+          "weight": 0.637,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 13,
+          "weight": 0.606,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 505,
+          "weight": 0.541,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 14,
+          "weight": 0.537,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 75,
+          "weight": 0.517,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 9,
+          "weight": 0.495,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 5,
+          "weight": 0.474,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 17,
+          "weight": 0.384,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 91,
+          "weight": 0.354,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 277,
+          "weight": 0.341,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 68,
+          "weight": 0.331,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1159,
+          "weight": 0.325,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 104,
+          "weight": 0.308,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1,
+          "weight": 0.29,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 23,
+          "weight": 0.284,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 19,
+          "weight": 0.283,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 156,
+          "weight": 0.267,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 103,
+          "weight": 0.244,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 12,
+          "weight": 0.241,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 113,
+          "weight": 0.238,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 129,
+          "weight": 0.236,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 49,
+          "weight": 0.229,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 181,
+          "weight": 0.217,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 10,
+          "weight": 0.204,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend-developer",
+      "name": "Back-end developer",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 377,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 233,
+          "weight": 0.824,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 221,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 13,
+          "weight": 0.692,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 92,
+          "weight": 0.626,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 505,
+          "weight": 0.619,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 14,
+          "weight": 0.582,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.582,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 75,
+          "weight": 0.569,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 7,
+          "weight": 0.555,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 33,
+          "weight": 0.505,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 71,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 17,
+          "weight": 0.464,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 56,
+          "weight": 0.376,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 19,
+          "weight": 0.375,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 88,
+          "weight": 0.372,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 52,
+          "weight": 0.239,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 12,
+          "weight": 0.218,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontend-developer",
+      "name": "Front-end developer",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 7,
+          "weight": 0.912,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 21,
+          "weight": 0.844,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 22,
+          "weight": 0.844,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 233,
+          "weight": 0.836,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 26,
+          "weight": 0.762,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 33,
+          "weight": 0.76,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 9,
+          "weight": 0.658,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.524,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 377,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 1159,
+          "weight": 0.387,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 113,
+          "weight": 0.363,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 129,
+          "weight": 0.31,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 49,
+          "weight": 0.252,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 181,
+          "weight": 0.233,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 10,
+          "weight": 0.214,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobile-developer",
+      "name": "Mobile developer",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 388,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 233,
+          "weight": 0.839,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.565,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 111,
+          "weight": 0.547,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 110,
+          "weight": 0.545,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 124,
+          "weight": 0.543,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 139,
+          "weight": 0.431,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 56,
+          "weight": 0.415,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 277,
+          "weight": 0.363,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 186,
+          "weight": 0.294,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.232,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devops-engineer",
+      "name": "DevOps engineer",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 177,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 204,
+          "weight": 0.9,
+          "sources": [
+            "curated",
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 233,
+          "weight": 0.868,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 13,
+          "weight": 0.852,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 75,
+          "weight": 0.821,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 97,
+          "weight": 0.773,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.63,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 505,
+          "weight": 0.63,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 14,
+          "weight": 0.613,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 33,
+          "weight": 0.606,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 88,
+          "weight": 0.6,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 92,
+          "weight": 0.591,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 17,
+          "weight": 0.553,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 152,
+          "weight": 0.543,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 7,
+          "weight": 0.525,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 21,
+          "weight": 0.505,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 22,
+          "weight": 0.505,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 72,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 1183,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 5,
+          "weight": 0.464,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1285,
+          "weight": 0.462,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 52,
+          "weight": 0.405,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 19,
+          "weight": 0.382,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 56,
+          "weight": 0.341,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 103,
+          "weight": 0.321,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.266,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 12,
+          "weight": 0.236,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1,
+          "weight": 0.231,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloud-engineer",
+      "name": "Cloud infrastructure engineer",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 204,
+          "weight": 0.9,
+          "sources": [
+            "curated",
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 233,
+          "weight": 0.868,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 13,
+          "weight": 0.822,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 75,
+          "weight": 0.793,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 97,
+          "weight": 0.757,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 177,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 88,
+          "weight": 0.651,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 505,
+          "weight": 0.638,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 14,
+          "weight": 0.622,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 152,
+          "weight": 0.618,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 17,
+          "weight": 0.605,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.595,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 33,
+          "weight": 0.523,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 7,
+          "weight": 0.516,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 52,
+          "weight": 0.51,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1285,
+          "weight": 0.391,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 19,
+          "weight": 0.375,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.375,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 103,
+          "weight": 0.345,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1574,
+          "weight": 0.28,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1336,
+          "weight": 0.237,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1491,
+          "weight": 0.204,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-engineer",
+      "name": "Data engineer",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 75,
+          "weight": 0.915,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 179,
+          "weight": 0.9,
+          "sources": [
+            "curated",
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 233,
+          "weight": 0.819,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 92,
+          "weight": 0.809,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 13,
+          "weight": 0.602,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 14,
+          "weight": 0.585,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 97,
+          "weight": 0.559,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.528,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 17,
+          "weight": 0.5,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 68,
+          "weight": 0.373,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 103,
+          "weight": 0.323,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.316,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1574,
+          "weight": 0.293,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 152,
+          "weight": 0.283,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 88,
+          "weight": 0.28,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1336,
+          "weight": 0.259,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1491,
+          "weight": 0.238,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 430,
+          "weight": 0.234,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-scientist",
+      "name": "Data scientist",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 75,
+          "weight": 0.905,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 173,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 385,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 233,
+          "weight": 0.846,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 167,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 315,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 92,
+          "weight": 0.653,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1574,
+          "weight": 0.41,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1336,
+          "weight": 0.354,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 103,
+          "weight": 0.277,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 68,
+          "weight": 0.274,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.272,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 179,
+          "weight": 0.22,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1319,
+          "weight": 0.211,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-ml-engineer",
+      "name": "AI/ML engineer",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 385,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 75,
+          "weight": 0.882,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 233,
+          "weight": 0.819,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 559,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 13,
+          "weight": 0.651,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1574,
+          "weight": 0.576,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 92,
+          "weight": 0.553,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 505,
+          "weight": 0.539,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 7,
+          "weight": 0.505,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 97,
+          "weight": 0.505,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 14,
+          "weight": 0.503,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1336,
+          "weight": 0.502,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 612,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 17,
+          "weight": 0.465,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1319,
+          "weight": 0.377,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 430,
+          "weight": 0.367,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.342,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 277,
+          "weight": 0.337,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 90,
+          "weight": 0.289,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 88,
+          "weight": 0.283,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 12,
+          "weight": 0.258,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 19,
+          "weight": 0.255,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 103,
+          "weight": 0.234,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 58,
+          "weight": 0.212,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qa-engineer",
+      "name": "QA / test engineer",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 386,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 414,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 233,
+          "weight": 0.807,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.693,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 75,
+          "weight": 0.661,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 7,
+          "weight": 0.618,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 13,
+          "weight": 0.516,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 97,
+          "weight": 0.512,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 74,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 150,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 521,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 1285,
+          "weight": 0.39,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 56,
+          "weight": 0.366,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 68,
+          "weight": 0.287,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software-architect",
+      "name": "Software architect",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 71,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 233,
+          "weight": 0.822,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 221,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 7,
+          "weight": 0.682,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 13,
+          "weight": 0.655,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 92,
+          "weight": 0.653,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 21,
+          "weight": 0.605,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 22,
+          "weight": 0.605,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 33,
+          "weight": 0.598,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 75,
+          "weight": 0.595,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 505,
+          "weight": 0.587,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 14,
+          "weight": 0.548,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.517,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 97,
+          "weight": 0.504,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 100004,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 26,
+          "weight": 0.486,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 17,
+          "weight": 0.43,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 91,
+          "weight": 0.387,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 68,
+          "weight": 0.367,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 56,
+          "weight": 0.36,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 103,
+          "weight": 0.348,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 104,
+          "weight": 0.34,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 277,
+          "weight": 0.338,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 88,
+          "weight": 0.336,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 19,
+          "weight": 0.314,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 156,
+          "weight": 0.298,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1574,
+          "weight": 0.292,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1491,
+          "weight": 0.264,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.238,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1336,
+          "weight": 0.235,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 12,
+          "weight": 0.226,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 152,
+          "weight": 0.209,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 23,
+          "weight": 0.204,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 181,
+          "weight": 0.203,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engineering-manager",
+      "name": "Engineering manager",
+      "sources": [
+        "curated",
+        "onet-31.0",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 231,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 60,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 232,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 17,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0",
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 103,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0",
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 13,
+          "weight": 0.322,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 33,
+          "weight": 0.302,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.297,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 505,
+          "weight": 0.294,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 14,
+          "weight": 0.271,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 26,
+          "weight": 0.25,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 9,
+          "weight": 0.195,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 19,
+          "weight": 0.18,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 88,
+          "weight": 0.169,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1574,
+          "weight": 0.164,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.15,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 152,
+          "weight": 0.136,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1336,
+          "weight": 0.135,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project-manager",
+      "name": "Project manager",
+      "sources": [
+        "curated",
+        "onet-31.0",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 60,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 231,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.7,
+          "sources": [
+            "curated",
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 232,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 17,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 92,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 103,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0",
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 743,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 5,
+          "weight": 0.213,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 68,
+          "weight": 0.166,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1,
+          "weight": 0.133,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.133,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 23,
+          "weight": 0.108,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1491,
+          "weight": 0.101,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product-manager",
+      "name": "Product manager",
+      "sources": [
+        "curated",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 100005,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 100006,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 231,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.5,
+          "sources": [
+            "curated",
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 315,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 17,
+          "weight": 0.217,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1574,
+          "weight": 0.179,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 103,
+          "weight": 0.165,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1336,
+          "weight": 0.144,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.123,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 1491,
+          "weight": 0.109,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-analyst",
+      "name": "Business analyst",
+      "sources": [
+        "curated",
+        "onet-31.0",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 100001,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 100002,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 100003,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 100005,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 75,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0",
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 92,
+          "weight": 0.6,
+          "sources": [
+            "curated",
+            "onet-31.0",
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 130,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 454,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 743,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 315,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 68,
+          "weight": 0.236,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.133,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bi-analyst",
+      "name": "BI analyst",
+      "sources": [
+        "curated",
+        "onet-31.0",
+        "so-survey-2025"
+      ],
+      "skills": [
+        {
+          "skillId": 92,
+          "weight": 0.9,
+          "sources": [
+            "curated",
+            "onet-31.0",
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 315,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 130,
+          "weight": 0.7,
+          "sources": [
+            "curated",
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 454,
+          "weight": 0.7,
+          "sources": [
+            "curated",
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 17,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 75,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0",
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 103,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 743,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 68,
+          "weight": 0.236,
+          "sources": [
+            "so-survey-2025"
+          ]
+        },
+        {
+          "skillId": 133,
+          "weight": 0.133,
+          "sources": [
+            "so-survey-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "systems-analyst",
+      "name": "Systems analyst",
+      "sources": [
+        "curated",
+        "onet-31.0"
+      ],
+      "skills": [
+        {
+          "skillId": 100001,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 100004,
+          "weight": 0.9,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 92,
+          "weight": 0.7,
+          "sources": [
+            "curated",
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 221,
+          "weight": 0.7,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 75,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 130,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 225,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 743,
+          "weight": 0.6,
+          "sources": [
+            "onet-31.0"
+          ]
+        },
+        {
+          "skillId": 377,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 100003,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        },
+        {
+          "skillId": 100005,
+          "weight": 0.5,
+          "sources": [
+            "curated"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "comment": "Manual review of LLM-proposed `requires` edges (from needs `to` first), by skill name. Applied after the confidence filter.",
+  "add": [
+    { "from": "Data Engineering", "to": "SQL", "rationale": "SQL, not one specific DBMS, is the prerequisite" },
+    { "from": "Selenium", "to": "Automation Testing", "rationale": "Selenium is a test automation tool; language-agnostic" },
+    { "from": "AI Engineering", "to": "Prompt Engineering", "rationale": "LLM apps start from prompting, not from training models" },
+    { "from": "RAG", "to": "AI Engineering", "rationale": "RAG is an AI engineering technique; no specific framework needed" },
+    { "from": "LangChain", "to": "Python", "rationale": "LangChain is used from Python (or JS) code" }
+  ],
+  "remove": [
+    { "from": "Mobile", "to": "Android", "reason": "umbrella requires a member: would force learning both platforms" },
+    { "from": "Mobile", "to": "iOS", "reason": "umbrella requires a member" },
+    { "from": "NoSQL", "to": "MongoDB", "reason": "umbrella requires a member" },
+    { "from": "AI", "to": "Machine Learning", "reason": "umbrella requires a member" },
+    { "from": "Prompt Engineering", "to": "AI", "reason": "domain node is not a learnable prerequisite" },
+    { "from": "iOS", "to": "C#", "reason": "wrong: iOS development uses Swift/Objective-C" },
+    { "from": "Android", "to": "Java", "reason": "Java OR Kotlin, not both; Kotlin is the current default" },
+    { "from": "Selenium", "to": "Java", "reason": "Selenium has bindings for many languages" },
+    { "from": "Selenium", "to": "QA", "reason": "replaced by Selenium -> Automation Testing" },
+    { "from": "Automation Testing", "to": "JavaScript", "reason": "test automation is language-agnostic" },
+    { "from": "AWS Lambda", "to": "Python", "reason": "Lambda supports many runtimes" },
+    { "from": "Spring Boot", "to": "API", "reason": "Java is the prerequisite; APIs are learned with Spring Boot" },
+    { "from": "GitHub Copilot", "to": "JavaScript", "reason": "not language-specific" },
+    { "from": "Agile", "to": "Project Management", "reason": "wrong direction: developers learn Agile without PM" },
+    { "from": "QA", "to": "Agile", "reason": "QA does not require Agile" },
+    { "from": "Jira", "to": "Agile", "reason": "Jira is used without Agile knowledge" },
+    { "from": "Azure DevOps", "to": "Agile", "reason": "tool, not methodology; Git is enough" },
+    { "from": "UML", "to": "Business Process Modeling", "reason": "UML models software, not business processes" },
+    { "from": "Business Process Modeling", "to": "Requirements Engineering", "reason": "used together, not a prerequisite" },
+    { "from": "Data Engineering", "to": "MySQL", "reason": "replaced by Data Engineering -> SQL" },
+    { "from": "RAG", "to": "LangChain", "reason": "RAG does not require a specific framework" },
+    { "from": "AI Engineering", "to": "Machine Learning", "reason": "LLM-app engineering does not require training models" }
+  ]
+}

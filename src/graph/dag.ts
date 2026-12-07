@@ -85,6 +85,39 @@ export function findCycle<E extends DepEdge>(edges: readonly E[]): E[] | null {
 }
 
 /**
+ * Transitive reduction of a DAG: drops an edge `a -> c` when `c` is still
+ * reachable from `a` through other edges (e.g. `a -> b -> c`).
+ * Returns kept and redundant edges. Assumes the input is acyclic.
+ */
+export function transitiveReduction<E extends DepEdge>(edges: readonly E[]): { kept: E[]; redundant: E[] } {
+  const out = new Map<number, number[]>();
+  for (const e of edges) {
+    const list = out.get(e.from);
+    if (list) list.push(e.to);
+    else out.set(e.from, [e.to]);
+  }
+  const reachableAvoiding = (from: number, target: number, skipDirect: number): boolean => {
+    const stack = (out.get(from) ?? []).filter((n) => n !== skipDirect);
+    const seen = new Set<number>(stack);
+    while (stack.length > 0) {
+      const n = stack.pop()!;
+      if (n === target) return true;
+      for (const m of out.get(n) ?? []) {
+        if (!seen.has(m)) {
+          seen.add(m);
+          stack.push(m);
+        }
+      }
+    }
+    return false;
+  };
+  const kept: E[] = [];
+  const redundant: E[] = [];
+  for (const e of edges) (reachableAvoiding(e.from, e.to, e.to) ? redundant : kept).push(e);
+  return { kept, redundant };
+}
+
+/**
  * Removes edges until the graph is acyclic, each time dropping the weakest
  * edge of a found cycle (by `score`, lowest first). Returns kept and dropped edges.
  */

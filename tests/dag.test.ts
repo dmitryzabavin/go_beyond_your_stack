@@ -1,5 +1,28 @@
 import { describe, expect, it } from "vitest";
-import { breakCycles, findCycle, topoSort } from "../src/graph/dag.ts";
+import { breakCycles, findCycle, topoSort, transitiveReduction } from "../src/graph/dag.ts";
+
+describe("transitiveReduction", () => {
+  it("drops shortcuts implied by longer paths", () => {
+    // Next.js -> React -> JavaScript, and Next.js -> JavaScript is redundant
+    const edges = [
+      { from: 113, to: 9 },
+      { from: 9, to: 7 },
+      { from: 113, to: 7 },
+      { from: 26, to: 7 },
+    ];
+    const { kept, redundant } = transitiveReduction(edges);
+    expect(redundant).toEqual([{ from: 113, to: 7 }]);
+    expect(kept).toHaveLength(3);
+  });
+
+  it("keeps parallel independent prerequisites", () => {
+    const edges = [
+      { from: 1, to: 2 },
+      { from: 1, to: 3 },
+    ];
+    expect(transitiveReduction(edges).redundant).toEqual([]);
+  });
+});
 
 describe("topoSort", () => {
   it("puts dependencies before dependents", () => {
