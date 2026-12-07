@@ -1,0 +1,50 @@
+[
+  {
+    "id": 100001,
+    "name": "Requirements Engineering",
+    "parent_id": null,
+    "category": "practice",
+    "aliases": ["Requirements Analysis", "Requirements Gathering", "Business Requirements"],
+    "source": "curated"
+  },
+  {
+    "id": 100002,
+    "name": "Business Process Modeling",
+    "parent_id": null,
+    "category": "practice",
+    "aliases": ["Process Modeling", "Process Mapping"],
+    "source": "curated"
+  },
+  {
+    "id": 100003,
+    "name": "BPMN",
+    "parent_id": 100002,
+    "category": "language",
+    "aliases": ["Business Process Model and Notation"],
+    "source": "curated"
+  },
+  {
+    "id": 100004,
+    "name": "UML",
+    "parent_id": null,
+    "category": "language",
+    "aliases": ["Unified Modeling Language"],
+    "source": "curated"
+  },
+  {
+    "id": 100005,
+    "name": "User Stories",
+    "parent_id": 231,
+    "category": "practice",
+    "aliases": ["User Story Mapping", "Backlog Writing"],
+    "source": "curated"
+  },
+  {
+    "id": 100006,
+    "name": "Product Management",
+    "parent_id": null,
+    "category": "practice",
+    "aliases": ["Product Ownership", "Product Owner"],
+    "source": "curated"
+  }
+]

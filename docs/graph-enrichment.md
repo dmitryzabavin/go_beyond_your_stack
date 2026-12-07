@@ -53,6 +53,13 @@ Stage 1 review (draft → `nodes.json`, 25 nodes changed): the LLM over-mapped t
 - **Bias of non-developer roles:** managers and analysts who answer a developer survey are coders more often than the real population, so for them the `support ≥ 0.5` shortcut is off (`specificOnly`). Otherwise a project manager "needs" HTML/CSS with lift < 1. Their survey profiles are small (n = 143–806) and are used as a cross-check next to O\*NET.
 - **Related edges:** Jaccard ≥ 0.1 **and** pair lift ≥ 1.3, top 5 per node. Jaccard alone ranked "X — Git" first for every X just because Git is everywhere; the lift filter removes such pairs. Pairs linked by construction (a shared survey term, e.g. HTML–CSS) or by the taxonomy are excluded. Result: 204 edges over 59 nodes (e.g. RAG–LangChain lift 9.8, Laravel–Vue.js, Kotlin–Spring Boot).
 
+### Stage 2b method and results
+
+- **O\*NET 31.0** (`Software Skills.txt`, renamed from "Technology Skills" in 31.0). Only the per-occupation **In Demand** flag is used; the "Hot Technology" flag is market-wide and puts Photoshop into a systems analyst's profile. 22 distinct In Demand examples across 6 occupations are mapped by hand in `data/curation/onet-map.json`; unmatched ones (SAP, ServiceNow, Salesforce, R, SAS, Snowflake, Visio, Confluence, MS Project, EAI) are listed as `null` and reported, so a new example breaks the build instead of being dropped silently.
+- **New nodes** (`data/curation/nodes.new.json`, ids from 100001, `origin: "curated"`): Requirements Engineering, Business Process Modeling → BPMN, UML, User Stories (under Agile), Product Management.
+- **Core skills** (`data/curation/roles.core.json`, source `curated`): 2–7 practices per role that tool surveys cannot see, e.g. QA and Automation Testing for QA engineers, Requirements Engineering and UML for systems analysts. Drafted by the coding agent, reviewed by the author.
+- **Merge** (`npm run enrich:roles` → `data/curation/roles.json`): weight = strongest claim — survey support (× 0.5 for manager/analyst roles), 0.6 for O\*NET In Demand, the curated weight for core skills; every skill lists all its sources. 17 roles; e.g. BI analyst: SQL, Power BI and Tableau are each confirmed by two sources.
+
 One survey term can map to several nodes (`HTML/CSS` → HTML, CSS), and names differ (`Go` → Golang). Stage 1 therefore records exact `surveyTerms` per node, separate from general `aliases`.
 
 ## 4. Enrichment layers
@@ -98,6 +105,8 @@ One survey term can map to several nodes (`HTML/CSS` → HTML, CSS), and names d
 | `npm run enrich:vocab` | SO survey CSV | `data/curation/so-vocab.json` (every survey term with counts) |
 | `npm run enrich:aliases` | `skills.json`, `so-vocab.json`, LLM | `data/curation/nodes.draft.json` → reviewed into `data/curation/nodes.json` |
 | `npm run enrich:survey` | SO survey CSV, `nodes.json` | `data/curation/roles.survey.json`, `data/curation/related.survey.json` |
+| `npm run enrich:onet` | O\*NET Software Skills, `onet-map.json` | `data/curation/roles.onet.json` |
+| `npm run enrich:roles` | survey + O\*NET + `roles.core.json` + `nodes.new.json` | `data/curation/roles.json` |
 | `npm run enrich:requires` | `nodes.json`, LLM, `requires.overrides.json` | `data/curation/requires.json`, `docs/reports/requires-review.md` |
 | `npm run enrich:build` | all of the above | `data/graph.enriched.json` (validated by schema) |
 
@@ -110,7 +119,7 @@ Checks on every build: all IDs exist, every edge has a `source`, `requires` has 
 | 0 | Project skeleton, graph loader, overlay schema, LLM client with cache | 1 h | [x] |
 | 1 | Categories and aliases (LLM draft + review, matched to survey vocabulary) | 1 h | [x] |
 | 2 | SO survey: role profiles (developer + manager/analyst roles) and `related` edges | 2 h | [x] |
-| 2b | O\*NET: analyst and manager role profiles; new analyst nodes | 1–1.5 h | [ ] |
+| 2b | O\*NET: analyst and manager role profiles; new analyst nodes | 1–1.5 h | [x] |
 | 3 | `requires` edges + cycle check (LLM + review), including new nodes | 1–1.5 h | [ ] |
 | 4 | Levels and hours (LLM, cached) | 1 h | [ ] |
 

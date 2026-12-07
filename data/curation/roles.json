@@ -1,0 +1,2641 @@
+[
+  {
+    "id": "fullstack-developer",
+    "name": "Full-stack developer",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 7,
+        "weight": 0.862,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "JavaScript"
+      },
+      {
+        "skillId": 233,
+        "weight": 0.834,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Git"
+      },
+      {
+        "skillId": 21,
+        "weight": 0.818,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "HTML"
+      },
+      {
+        "skillId": 22,
+        "weight": 0.818,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "CSS"
+      },
+      {
+        "skillId": 33,
+        "weight": 0.749,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Node.js"
+      },
+      {
+        "skillId": 92,
+        "weight": 0.717,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "SQL"
+      },
+      {
+        "skillId": 377,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "REST API"
+      },
+      {
+        "skillId": 26,
+        "weight": 0.637,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "TypeScript"
+      },
+      {
+        "skillId": 13,
+        "weight": 0.606,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Docker"
+      },
+      {
+        "skillId": 505,
+        "weight": 0.541,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "NoSQL"
+      },
+      {
+        "skillId": 14,
+        "weight": 0.537,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "PostgreSQL"
+      },
+      {
+        "skillId": 75,
+        "weight": 0.517,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 9,
+        "weight": 0.495,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "React.js"
+      },
+      {
+        "skillId": 5,
+        "weight": 0.474,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MySQL"
+      },
+      {
+        "skillId": 17,
+        "weight": 0.384,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AWS"
+      },
+      {
+        "skillId": 91,
+        "weight": 0.354,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "C#"
+      },
+      {
+        "skillId": 277,
+        "weight": 0.341,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "SQLite"
+      },
+      {
+        "skillId": 68,
+        "weight": 0.331,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MSSQL"
+      },
+      {
+        "skillId": 1159,
+        "weight": 0.325,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Vite"
+      },
+      {
+        "skillId": 104,
+        "weight": 0.308,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": ".NET"
+      },
+      {
+        "skillId": 1,
+        "weight": 0.29,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "PHP"
+      },
+      {
+        "skillId": 23,
+        "weight": 0.284,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "jQuery"
+      },
+      {
+        "skillId": 19,
+        "weight": 0.283,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Redis"
+      },
+      {
+        "skillId": 156,
+        "weight": 0.267,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": ".NET Core"
+      },
+      {
+        "skillId": 103,
+        "weight": 0.244,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure"
+      },
+      {
+        "skillId": 12,
+        "weight": 0.241,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MongoDB"
+      },
+      {
+        "skillId": 113,
+        "weight": 0.238,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Next.js"
+      },
+      {
+        "skillId": 129,
+        "weight": 0.236,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Tailwind"
+      },
+      {
+        "skillId": 49,
+        "weight": 0.229,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Express.js"
+      },
+      {
+        "skillId": 181,
+        "weight": 0.217,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Angular"
+      },
+      {
+        "skillId": 10,
+        "weight": 0.204,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Vue.js"
+      }
+    ]
+  },
+  {
+    "id": "backend-developer",
+    "name": "Back-end developer",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 377,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "REST API"
+      },
+      {
+        "skillId": 233,
+        "weight": 0.824,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Git"
+      },
+      {
+        "skillId": 221,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "API"
+      },
+      {
+        "skillId": 13,
+        "weight": 0.692,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Docker"
+      },
+      {
+        "skillId": 92,
+        "weight": 0.626,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "SQL"
+      },
+      {
+        "skillId": 505,
+        "weight": 0.619,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "NoSQL"
+      },
+      {
+        "skillId": 14,
+        "weight": 0.582,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "PostgreSQL"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.582,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 75,
+        "weight": 0.569,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 7,
+        "weight": 0.555,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "JavaScript"
+      },
+      {
+        "skillId": 33,
+        "weight": 0.505,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Node.js"
+      },
+      {
+        "skillId": 71,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "Microservices"
+      },
+      {
+        "skillId": 17,
+        "weight": 0.464,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AWS"
+      },
+      {
+        "skillId": 56,
+        "weight": 0.376,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Java"
+      },
+      {
+        "skillId": 19,
+        "weight": 0.375,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Redis"
+      },
+      {
+        "skillId": 88,
+        "weight": 0.372,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Kubernetes"
+      },
+      {
+        "skillId": 52,
+        "weight": 0.239,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Golang"
+      },
+      {
+        "skillId": 12,
+        "weight": 0.218,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MongoDB"
+      }
+    ]
+  },
+  {
+    "id": "frontend-developer",
+    "name": "Front-end developer",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 7,
+        "weight": 0.912,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "JavaScript"
+      },
+      {
+        "skillId": 21,
+        "weight": 0.844,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "HTML"
+      },
+      {
+        "skillId": 22,
+        "weight": 0.844,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "CSS"
+      },
+      {
+        "skillId": 233,
+        "weight": 0.836,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Git"
+      },
+      {
+        "skillId": 26,
+        "weight": 0.762,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "TypeScript"
+      },
+      {
+        "skillId": 33,
+        "weight": 0.76,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Node.js"
+      },
+      {
+        "skillId": 9,
+        "weight": 0.658,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "React.js"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.524,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 377,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "REST API"
+      },
+      {
+        "skillId": 1159,
+        "weight": 0.387,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Vite"
+      },
+      {
+        "skillId": 113,
+        "weight": 0.363,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Next.js"
+      },
+      {
+        "skillId": 129,
+        "weight": 0.31,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Tailwind"
+      },
+      {
+        "skillId": 49,
+        "weight": 0.252,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Express.js"
+      },
+      {
+        "skillId": 181,
+        "weight": 0.233,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Angular"
+      },
+      {
+        "skillId": 10,
+        "weight": 0.214,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Vue.js"
+      }
+    ]
+  },
+  {
+    "id": "mobile-developer",
+    "name": "Mobile developer",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 388,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Mobile"
+      },
+      {
+        "skillId": 233,
+        "weight": 0.839,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Git"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.565,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 111,
+        "weight": 0.547,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "iOS"
+      },
+      {
+        "skillId": 110,
+        "weight": 0.545,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Android"
+      },
+      {
+        "skillId": 124,
+        "weight": 0.543,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Kotlin"
+      },
+      {
+        "skillId": 139,
+        "weight": 0.431,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Firebase"
+      },
+      {
+        "skillId": 56,
+        "weight": 0.415,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Java"
+      },
+      {
+        "skillId": 277,
+        "weight": 0.363,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "SQLite"
+      },
+      {
+        "skillId": 186,
+        "weight": 0.294,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Dart"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.232,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      }
+    ]
+  },
+  {
+    "id": "devops-engineer",
+    "name": "DevOps engineer",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 177,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "DevOps"
+      },
+      {
+        "skillId": 204,
+        "weight": 0.9,
+        "sources": [
+          "curated",
+          "so-survey-2025"
+        ],
+        "name": "Linux"
+      },
+      {
+        "skillId": 233,
+        "weight": 0.868,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Git"
+      },
+      {
+        "skillId": 13,
+        "weight": 0.852,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Docker"
+      },
+      {
+        "skillId": 75,
+        "weight": 0.821,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 97,
+        "weight": 0.773,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Bash"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.63,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 505,
+        "weight": 0.63,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "NoSQL"
+      },
+      {
+        "skillId": 14,
+        "weight": 0.613,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "PostgreSQL"
+      },
+      {
+        "skillId": 33,
+        "weight": 0.606,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Node.js"
+      },
+      {
+        "skillId": 88,
+        "weight": 0.6,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Kubernetes"
+      },
+      {
+        "skillId": 92,
+        "weight": 0.591,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "SQL"
+      },
+      {
+        "skillId": 17,
+        "weight": 0.553,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AWS"
+      },
+      {
+        "skillId": 152,
+        "weight": 0.543,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Terraform"
+      },
+      {
+        "skillId": 7,
+        "weight": 0.525,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "JavaScript"
+      },
+      {
+        "skillId": 21,
+        "weight": 0.505,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "HTML"
+      },
+      {
+        "skillId": 22,
+        "weight": 0.505,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "CSS"
+      },
+      {
+        "skillId": 72,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "Jenkins"
+      },
+      {
+        "skillId": 1183,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "GitHub Actions"
+      },
+      {
+        "skillId": 5,
+        "weight": 0.464,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MySQL"
+      },
+      {
+        "skillId": 1285,
+        "weight": 0.462,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "GitLab"
+      },
+      {
+        "skillId": 52,
+        "weight": 0.405,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Golang"
+      },
+      {
+        "skillId": 19,
+        "weight": 0.382,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Redis"
+      },
+      {
+        "skillId": 56,
+        "weight": 0.341,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Java"
+      },
+      {
+        "skillId": 103,
+        "weight": 0.321,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.266,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      },
+      {
+        "skillId": 12,
+        "weight": 0.236,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MongoDB"
+      },
+      {
+        "skillId": 1,
+        "weight": 0.231,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "PHP"
+      }
+    ]
+  },
+  {
+    "id": "cloud-engineer",
+    "name": "Cloud infrastructure engineer",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 204,
+        "weight": 0.9,
+        "sources": [
+          "curated",
+          "so-survey-2025"
+        ],
+        "name": "Linux"
+      },
+      {
+        "skillId": 233,
+        "weight": 0.868,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Git"
+      },
+      {
+        "skillId": 13,
+        "weight": 0.822,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Docker"
+      },
+      {
+        "skillId": 75,
+        "weight": 0.793,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 97,
+        "weight": 0.757,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Bash"
+      },
+      {
+        "skillId": 177,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "DevOps"
+      },
+      {
+        "skillId": 88,
+        "weight": 0.651,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Kubernetes"
+      },
+      {
+        "skillId": 505,
+        "weight": 0.638,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "NoSQL"
+      },
+      {
+        "skillId": 14,
+        "weight": 0.622,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "PostgreSQL"
+      },
+      {
+        "skillId": 152,
+        "weight": 0.618,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Terraform"
+      },
+      {
+        "skillId": 17,
+        "weight": 0.605,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AWS"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.595,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 33,
+        "weight": 0.523,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Node.js"
+      },
+      {
+        "skillId": 7,
+        "weight": 0.516,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "JavaScript"
+      },
+      {
+        "skillId": 52,
+        "weight": 0.51,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Golang"
+      },
+      {
+        "skillId": 1285,
+        "weight": 0.391,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "GitLab"
+      },
+      {
+        "skillId": 19,
+        "weight": 0.375,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Redis"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.375,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      },
+      {
+        "skillId": 103,
+        "weight": 0.345,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure"
+      },
+      {
+        "skillId": 1574,
+        "weight": 0.28,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI Engineering"
+      },
+      {
+        "skillId": 1336,
+        "weight": 0.237,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI"
+      },
+      {
+        "skillId": 1491,
+        "weight": 0.204,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure DevOps"
+      }
+    ]
+  },
+  {
+    "id": "data-engineer",
+    "name": "Data engineer",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 75,
+        "weight": 0.915,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 179,
+        "weight": 0.9,
+        "sources": [
+          "curated",
+          "so-survey-2025"
+        ],
+        "name": "Data Engineering"
+      },
+      {
+        "skillId": 233,
+        "weight": 0.819,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Git"
+      },
+      {
+        "skillId": 92,
+        "weight": 0.809,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "SQL"
+      },
+      {
+        "skillId": 13,
+        "weight": 0.602,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Docker"
+      },
+      {
+        "skillId": 14,
+        "weight": 0.585,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "PostgreSQL"
+      },
+      {
+        "skillId": 97,
+        "weight": 0.559,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Bash"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.528,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 17,
+        "weight": 0.5,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AWS"
+      },
+      {
+        "skillId": 68,
+        "weight": 0.373,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MSSQL"
+      },
+      {
+        "skillId": 103,
+        "weight": 0.323,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.316,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      },
+      {
+        "skillId": 1574,
+        "weight": 0.293,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI Engineering"
+      },
+      {
+        "skillId": 152,
+        "weight": 0.283,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Terraform"
+      },
+      {
+        "skillId": 88,
+        "weight": 0.28,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Kubernetes"
+      },
+      {
+        "skillId": 1336,
+        "weight": 0.259,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI"
+      },
+      {
+        "skillId": 1491,
+        "weight": 0.238,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure DevOps"
+      },
+      {
+        "skillId": 430,
+        "weight": 0.234,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "FastAPI"
+      }
+    ]
+  },
+  {
+    "id": "data-scientist",
+    "name": "Data scientist",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 75,
+        "weight": 0.905,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 173,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Pandas"
+      },
+      {
+        "skillId": 385,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Machine Learning"
+      },
+      {
+        "skillId": 233,
+        "weight": 0.846,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Git"
+      },
+      {
+        "skillId": 167,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "NumPy"
+      },
+      {
+        "skillId": 315,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "Data Analytics"
+      },
+      {
+        "skillId": 92,
+        "weight": 0.653,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "SQL"
+      },
+      {
+        "skillId": 1574,
+        "weight": 0.41,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI Engineering"
+      },
+      {
+        "skillId": 1336,
+        "weight": 0.354,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI"
+      },
+      {
+        "skillId": 103,
+        "weight": 0.277,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure"
+      },
+      {
+        "skillId": 68,
+        "weight": 0.274,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MSSQL"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.272,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      },
+      {
+        "skillId": 179,
+        "weight": 0.22,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Data Engineering"
+      },
+      {
+        "skillId": 1319,
+        "weight": 0.211,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "RAG"
+      }
+    ]
+  },
+  {
+    "id": "ai-ml-engineer",
+    "name": "AI/ML engineer",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 385,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Machine Learning"
+      },
+      {
+        "skillId": 75,
+        "weight": 0.882,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 233,
+        "weight": 0.819,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Git"
+      },
+      {
+        "skillId": 559,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "Prompt Engineering"
+      },
+      {
+        "skillId": 13,
+        "weight": 0.651,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Docker"
+      },
+      {
+        "skillId": 1574,
+        "weight": 0.576,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI Engineering"
+      },
+      {
+        "skillId": 92,
+        "weight": 0.553,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "SQL"
+      },
+      {
+        "skillId": 505,
+        "weight": 0.539,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "NoSQL"
+      },
+      {
+        "skillId": 7,
+        "weight": 0.505,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "JavaScript"
+      },
+      {
+        "skillId": 97,
+        "weight": 0.505,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Bash"
+      },
+      {
+        "skillId": 14,
+        "weight": 0.503,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "PostgreSQL"
+      },
+      {
+        "skillId": 1336,
+        "weight": 0.502,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI"
+      },
+      {
+        "skillId": 612,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "LangChain"
+      },
+      {
+        "skillId": 17,
+        "weight": 0.465,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AWS"
+      },
+      {
+        "skillId": 1319,
+        "weight": 0.377,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "RAG"
+      },
+      {
+        "skillId": 430,
+        "weight": 0.367,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "FastAPI"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.342,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      },
+      {
+        "skillId": 277,
+        "weight": 0.337,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "SQLite"
+      },
+      {
+        "skillId": 90,
+        "weight": 0.289,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "C++"
+      },
+      {
+        "skillId": 88,
+        "weight": 0.283,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Kubernetes"
+      },
+      {
+        "skillId": 12,
+        "weight": 0.258,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MongoDB"
+      },
+      {
+        "skillId": 19,
+        "weight": 0.255,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Redis"
+      },
+      {
+        "skillId": 103,
+        "weight": 0.234,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure"
+      },
+      {
+        "skillId": 58,
+        "weight": 0.212,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Flask"
+      }
+    ]
+  },
+  {
+    "id": "qa-engineer",
+    "name": "QA / test engineer",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 386,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "QA"
+      },
+      {
+        "skillId": 414,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Automation Testing"
+      },
+      {
+        "skillId": 233,
+        "weight": 0.807,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Git"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.693,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 75,
+        "weight": 0.661,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 7,
+        "weight": 0.618,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "JavaScript"
+      },
+      {
+        "skillId": 13,
+        "weight": 0.516,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Docker"
+      },
+      {
+        "skillId": 97,
+        "weight": 0.512,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Bash"
+      },
+      {
+        "skillId": 74,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "Postman"
+      },
+      {
+        "skillId": 150,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "Selenium"
+      },
+      {
+        "skillId": 521,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "Playwright"
+      },
+      {
+        "skillId": 1285,
+        "weight": 0.39,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "GitLab"
+      },
+      {
+        "skillId": 56,
+        "weight": 0.366,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Java"
+      },
+      {
+        "skillId": 68,
+        "weight": 0.287,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MSSQL"
+      }
+    ]
+  },
+  {
+    "id": "software-architect",
+    "name": "Software architect",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 71,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Microservices"
+      },
+      {
+        "skillId": 233,
+        "weight": 0.822,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Git"
+      },
+      {
+        "skillId": 221,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "API"
+      },
+      {
+        "skillId": 7,
+        "weight": 0.682,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "JavaScript"
+      },
+      {
+        "skillId": 13,
+        "weight": 0.655,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Docker"
+      },
+      {
+        "skillId": 92,
+        "weight": 0.653,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "SQL"
+      },
+      {
+        "skillId": 21,
+        "weight": 0.605,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "HTML"
+      },
+      {
+        "skillId": 22,
+        "weight": 0.605,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "CSS"
+      },
+      {
+        "skillId": 33,
+        "weight": 0.598,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Node.js"
+      },
+      {
+        "skillId": 75,
+        "weight": 0.595,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 505,
+        "weight": 0.587,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "NoSQL"
+      },
+      {
+        "skillId": 14,
+        "weight": 0.548,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "PostgreSQL"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.517,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 97,
+        "weight": 0.504,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Bash"
+      },
+      {
+        "skillId": 100004,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "UML"
+      },
+      {
+        "skillId": 26,
+        "weight": 0.486,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "TypeScript"
+      },
+      {
+        "skillId": 17,
+        "weight": 0.43,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AWS"
+      },
+      {
+        "skillId": 91,
+        "weight": 0.387,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "C#"
+      },
+      {
+        "skillId": 68,
+        "weight": 0.367,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MSSQL"
+      },
+      {
+        "skillId": 56,
+        "weight": 0.36,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Java"
+      },
+      {
+        "skillId": 103,
+        "weight": 0.348,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure"
+      },
+      {
+        "skillId": 104,
+        "weight": 0.34,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": ".NET"
+      },
+      {
+        "skillId": 277,
+        "weight": 0.338,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "SQLite"
+      },
+      {
+        "skillId": 88,
+        "weight": 0.336,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Kubernetes"
+      },
+      {
+        "skillId": 19,
+        "weight": 0.314,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Redis"
+      },
+      {
+        "skillId": 156,
+        "weight": 0.298,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": ".NET Core"
+      },
+      {
+        "skillId": 1574,
+        "weight": 0.292,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI Engineering"
+      },
+      {
+        "skillId": 1491,
+        "weight": 0.264,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure DevOps"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.238,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      },
+      {
+        "skillId": 1336,
+        "weight": 0.235,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI"
+      },
+      {
+        "skillId": 12,
+        "weight": 0.226,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MongoDB"
+      },
+      {
+        "skillId": 152,
+        "weight": 0.209,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Terraform"
+      },
+      {
+        "skillId": 23,
+        "weight": 0.204,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "jQuery"
+      },
+      {
+        "skillId": 181,
+        "weight": 0.203,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Angular"
+      }
+    ]
+  },
+  {
+    "id": "engineering-manager",
+    "name": "Engineering manager",
+    "sources": [
+      "curated",
+      "onet-31.0",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 231,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Agile"
+      },
+      {
+        "skillId": 60,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "Project Management"
+      },
+      {
+        "skillId": 232,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "Scrum"
+      },
+      {
+        "skillId": 17,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0",
+          "so-survey-2025"
+        ],
+        "name": "AWS"
+      },
+      {
+        "skillId": 103,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0",
+          "so-survey-2025"
+        ],
+        "name": "Azure"
+      },
+      {
+        "skillId": 13,
+        "weight": 0.322,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Docker"
+      },
+      {
+        "skillId": 33,
+        "weight": 0.302,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Node.js"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.297,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 505,
+        "weight": 0.294,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "NoSQL"
+      },
+      {
+        "skillId": 14,
+        "weight": 0.271,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "PostgreSQL"
+      },
+      {
+        "skillId": 26,
+        "weight": 0.25,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "TypeScript"
+      },
+      {
+        "skillId": 9,
+        "weight": 0.195,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "React.js"
+      },
+      {
+        "skillId": 19,
+        "weight": 0.18,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Redis"
+      },
+      {
+        "skillId": 88,
+        "weight": 0.169,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Kubernetes"
+      },
+      {
+        "skillId": 1574,
+        "weight": 0.164,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI Engineering"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.15,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      },
+      {
+        "skillId": 152,
+        "weight": 0.136,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Terraform"
+      },
+      {
+        "skillId": 1336,
+        "weight": 0.135,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI"
+      }
+    ]
+  },
+  {
+    "id": "project-manager",
+    "name": "Project manager",
+    "sources": [
+      "curated",
+      "onet-31.0",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 60,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Project Management"
+      },
+      {
+        "skillId": 231,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Agile"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.7,
+        "sources": [
+          "curated",
+          "onet-31.0"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 232,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "Scrum"
+      },
+      {
+        "skillId": 17,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "AWS"
+      },
+      {
+        "skillId": 92,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "SQL"
+      },
+      {
+        "skillId": 103,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0",
+          "so-survey-2025"
+        ],
+        "name": "Azure"
+      },
+      {
+        "skillId": 743,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "MS 365"
+      },
+      {
+        "skillId": 5,
+        "weight": 0.213,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MySQL"
+      },
+      {
+        "skillId": 68,
+        "weight": 0.166,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MSSQL"
+      },
+      {
+        "skillId": 1,
+        "weight": 0.133,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "PHP"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.133,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      },
+      {
+        "skillId": 23,
+        "weight": 0.108,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "jQuery"
+      },
+      {
+        "skillId": 1491,
+        "weight": 0.101,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure DevOps"
+      }
+    ]
+  },
+  {
+    "id": "product-manager",
+    "name": "Product manager",
+    "sources": [
+      "curated",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 100005,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "User Stories"
+      },
+      {
+        "skillId": 100006,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Product Management"
+      },
+      {
+        "skillId": 231,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "Agile"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.5,
+        "sources": [
+          "curated",
+          "so-survey-2025"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 315,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "Data Analytics"
+      },
+      {
+        "skillId": 17,
+        "weight": 0.217,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AWS"
+      },
+      {
+        "skillId": 1574,
+        "weight": 0.179,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI Engineering"
+      },
+      {
+        "skillId": 103,
+        "weight": 0.165,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure"
+      },
+      {
+        "skillId": 1336,
+        "weight": 0.144,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "AI"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.123,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      },
+      {
+        "skillId": 1491,
+        "weight": 0.109,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Azure DevOps"
+      }
+    ]
+  },
+  {
+    "id": "business-analyst",
+    "name": "Business analyst",
+    "sources": [
+      "curated",
+      "onet-31.0",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 100001,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Requirements Engineering"
+      },
+      {
+        "skillId": 100002,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Business Process Modeling"
+      },
+      {
+        "skillId": 100003,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "BPMN"
+      },
+      {
+        "skillId": 100005,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "User Stories"
+      },
+      {
+        "skillId": 75,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0",
+          "so-survey-2025"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 92,
+        "weight": 0.6,
+        "sources": [
+          "curated",
+          "onet-31.0",
+          "so-survey-2025"
+        ],
+        "name": "SQL"
+      },
+      {
+        "skillId": 130,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "Microsoft Power BI"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 454,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "Tableau"
+      },
+      {
+        "skillId": 743,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "MS 365"
+      },
+      {
+        "skillId": 315,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "Data Analytics"
+      },
+      {
+        "skillId": 68,
+        "weight": 0.236,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MSSQL"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.133,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      }
+    ]
+  },
+  {
+    "id": "bi-analyst",
+    "name": "BI analyst",
+    "sources": [
+      "curated",
+      "onet-31.0",
+      "so-survey-2025"
+    ],
+    "skills": [
+      {
+        "skillId": 92,
+        "weight": 0.9,
+        "sources": [
+          "curated",
+          "onet-31.0",
+          "so-survey-2025"
+        ],
+        "name": "SQL"
+      },
+      {
+        "skillId": 315,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Data Analytics"
+      },
+      {
+        "skillId": 130,
+        "weight": 0.7,
+        "sources": [
+          "curated",
+          "onet-31.0"
+        ],
+        "name": "Microsoft Power BI"
+      },
+      {
+        "skillId": 454,
+        "weight": 0.7,
+        "sources": [
+          "curated",
+          "onet-31.0"
+        ],
+        "name": "Tableau"
+      },
+      {
+        "skillId": 17,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "AWS"
+      },
+      {
+        "skillId": 75,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0",
+          "so-survey-2025"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 103,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "Azure"
+      },
+      {
+        "skillId": 743,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "MS 365"
+      },
+      {
+        "skillId": 68,
+        "weight": 0.236,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "MSSQL"
+      },
+      {
+        "skillId": 133,
+        "weight": 0.133,
+        "sources": [
+          "so-survey-2025"
+        ],
+        "name": "Google Cloud"
+      }
+    ]
+  },
+  {
+    "id": "systems-analyst",
+    "name": "Systems analyst",
+    "sources": [
+      "curated",
+      "onet-31.0"
+    ],
+    "skills": [
+      {
+        "skillId": 100001,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "Requirements Engineering"
+      },
+      {
+        "skillId": 100004,
+        "weight": 0.9,
+        "sources": [
+          "curated"
+        ],
+        "name": "UML"
+      },
+      {
+        "skillId": 92,
+        "weight": 0.7,
+        "sources": [
+          "curated",
+          "onet-31.0"
+        ],
+        "name": "SQL"
+      },
+      {
+        "skillId": 221,
+        "weight": 0.7,
+        "sources": [
+          "curated"
+        ],
+        "name": "API"
+      },
+      {
+        "skillId": 75,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "Python"
+      },
+      {
+        "skillId": 130,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "Microsoft Power BI"
+      },
+      {
+        "skillId": 225,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "Jira"
+      },
+      {
+        "skillId": 743,
+        "weight": 0.6,
+        "sources": [
+          "onet-31.0"
+        ],
+        "name": "MS 365"
+      },
+      {
+        "skillId": 377,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "REST API"
+      },
+      {
+        "skillId": 100003,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "BPMN"
+      },
+      {
+        "skillId": 100005,
+        "weight": 0.5,
+        "sources": [
+          "curated"
+        ],
+        "name": "User Stories"
+      }
+    ]
+  }
+]

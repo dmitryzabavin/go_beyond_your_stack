@@ -1,0 +1,22 @@
+{
+  "comment": "Core skills that define a role but that surveys of tools cannot see (practices, methods). Drafted by the coding agent, reviewed by the author. weight: 0.9 defining, 0.7 expected, 0.5 common.",
+  "roles": {
+    "fullstack-developer": { "REST API": 0.7 },
+    "backend-developer": { "REST API": 0.9, "API": 0.7, "Microservices": 0.5 },
+    "frontend-developer": { "REST API": 0.5 },
+    "mobile-developer": { "Mobile": 0.9 },
+    "devops-engineer": { "DevOps": 0.9, "Linux": 0.9, "GitHub Actions": 0.5, "Jenkins": 0.5 },
+    "cloud-engineer": { "DevOps": 0.7, "Linux": 0.9 },
+    "data-engineer": { "Data Engineering": 0.9 },
+    "data-scientist": { "Machine Learning": 0.9, "Pandas": 0.9, "NumPy": 0.7, "Data Analytics": 0.7 },
+    "ai-ml-engineer": { "Machine Learning": 0.9, "Prompt Engineering": 0.7, "LangChain": 0.5 },
+    "qa-engineer": { "QA": 0.9, "Automation Testing": 0.9, "Postman": 0.5, "Selenium": 0.5, "Playwright": 0.5 },
+    "software-architect": { "Microservices": 0.9, "API": 0.7, "UML": 0.5 },
+    "engineering-manager": { "Agile": 0.9, "Scrum": 0.7, "Project Management": 0.7 },
+    "project-manager": { "Project Management": 0.9, "Agile": 0.9, "Scrum": 0.7, "Jira": 0.7 },
+    "product-manager": { "Product Management": 0.9, "User Stories": 0.9, "Agile": 0.7, "Data Analytics": 0.5, "Jira": 0.5 },
+    "business-analyst": { "Requirements Engineering": 0.9, "Business Process Modeling": 0.9, "BPMN": 0.7, "User Stories": 0.7, "Data Analytics": 0.5, "SQL": 0.5 },
+    "bi-analyst": { "Data Analytics": 0.9, "SQL": 0.9, "Microsoft Power BI": 0.7, "Tableau": 0.7 },
+    "systems-analyst": { "Requirements Engineering": 0.9, "UML": 0.9, "SQL": 0.7, "API": 0.7, "REST API": 0.5, "BPMN": 0.5, "User Stories": 0.5 }
+  }
+}

@@ -23,7 +23,22 @@ export const CATEGORIES = [
 export const CategorySchema = z.enum(CATEGORIES);
 export type Category = z.infer<typeof CategorySchema>;
 
-export const NodeOriginSchema = z.enum(["base", "survey", "llm"]);
+export const NodeOriginSchema = z.enum(["base", "survey", "llm", "curated"]);
+
+/** Ids of nodes we add start here, far from the starter's id range. */
+export const NEW_NODE_ID_START = 100_001;
+
+/** A node the starter graph lacks (`data/curation/nodes.new.json`). */
+export const NewNodeSchema = z.object({
+  id: z.number().int().min(NEW_NODE_ID_START),
+  name: z.string().min(1),
+  parent_id: z.number().int().positive().nullable(),
+  category: CategorySchema,
+  aliases: z.array(z.string().min(1)),
+  source: z.string().min(1),
+});
+export const NewNodesSchema = z.array(NewNodeSchema);
+export type NewNode = z.infer<typeof NewNodeSchema>;
 
 export const EnrichedNodeSchema = z.object({
   id: z.number().int().positive(),
@@ -68,13 +83,16 @@ export type Edge = z.infer<typeof EdgeSchema>;
 
 export const RoleSkillSchema = z.object({
   skillId: z.number().int().positive(),
+  /** 0..1, how strongly the role needs the skill (max over sources) */
   weight: z.number().min(0).max(1),
+  sources: z.array(z.string().min(1)).min(1),
 });
+export type RoleSkill = z.infer<typeof RoleSkillSchema>;
 
 export const RoleSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   name: z.string().min(1),
-  source: z.string().min(1),
+  sources: z.array(z.string().min(1)).min(1),
   skills: z.array(RoleSkillSchema),
 });
 export type Role = z.infer<typeof RoleSchema>;

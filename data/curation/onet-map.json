@@ -1,0 +1,27 @@
+{
+  "comment": "O*NET 31.0 'Software Skills' examples -> skill node ids. null = no matching node (reported, not used). Reviewed by hand.",
+  "map": {
+    "Atlassian JIRA": [225],
+    "Atlassian Confluence": null,
+    "Microsoft Excel": [743],
+    "Microsoft Office software": [743],
+    "Microsoft PowerPoint": [743],
+    "Microsoft Outlook": [743],
+    "Microsoft SharePoint": [743],
+    "Microsoft Power BI": [130],
+    "Microsoft Project": null,
+    "Microsoft Visio": null,
+    "Microsoft Azure software": [103],
+    "Amazon Web Services AWS software": [17],
+    "Structured query language SQL": [92],
+    "Python": [75],
+    "Tableau": [454],
+    "Snowflake": null,
+    "R": null,
+    "SAS": null,
+    "SAP software": null,
+    "ServiceNow": null,
+    "Salesforce software": null,
+    "Enterprise application integration EAI software": null
+  }
+}

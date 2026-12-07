@@ -36,6 +36,8 @@ One persona, one goal change. This keeps the video short and shows replanning.
 - **Reproducible build.** LLM responses are cached and committed; the enrichment builds without an API key.
 - **Statistics that resist obvious traps.** First run: every role "needed" Git and HTML, and every skill's closest neighbour was Git. Lift (how much more often than average) fixed both. Also: managers in a developer survey are biased towards coders, so their profiles use only role-specific skills.
 - **Choosing the right signal in O\*NET.** O\*NET's "Hot Technology" flag is market-wide (a systems analyst "needs" Photoshop); the per-occupation "In Demand" flag gives a short, credible list. We use the latter.
+- **Every role skill shows its sources.** e.g. BI analyst → SQL: SO survey + O\*NET + curated. Good for a provenance tooltip in the UI.
+- **A role the survey doesn't have.** Systems analyst is built from O\*NET + 6 new curated nodes (Requirements Engineering, UML, BPMN, …): a developer → systems analyst switch is a strong demo goal.
 - **Any LLM provider.** `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`: switch providers without code changes.
 
 ## To prepare before recording

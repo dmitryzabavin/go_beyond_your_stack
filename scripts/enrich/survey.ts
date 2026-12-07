@@ -16,31 +16,19 @@ import {
   type RelatedOptions,
   type RoleDef,
 } from "../../src/graph/survey-stats.ts";
+import { ROLES } from "../lib/roles-config.ts";
 import { SURVEY_SOURCE, ensureSurveyDownloaded, readSurvey } from "../lib/survey-csv.ts";
 
 const dir = new URL("../../data/curation/", import.meta.url);
 const path = (f: string) => fileURLToPath(new URL(f, dir));
 
-export const SURVEY_ROLES: readonly RoleDef[] = [
-  { id: "fullstack-developer", name: "Full-stack developer", devTypes: ["Developer, full-stack"] },
-  { id: "backend-developer", name: "Back-end developer", devTypes: ["Developer, back-end"] },
-  { id: "frontend-developer", name: "Front-end developer", devTypes: ["Developer, front-end"] },
-  { id: "mobile-developer", name: "Mobile developer", devTypes: ["Developer, mobile"] },
-  { id: "devops-engineer", name: "DevOps engineer", devTypes: ["DevOps engineer or professional"] },
-  { id: "cloud-engineer", name: "Cloud infrastructure engineer", devTypes: ["Cloud infrastructure engineer"] },
-  { id: "data-engineer", name: "Data engineer", devTypes: ["Data engineer"] },
-  { id: "data-scientist", name: "Data scientist", devTypes: ["Data scientist"] },
-  { id: "ai-ml-engineer", name: "AI/ML engineer", devTypes: ["AI/ML engineer", "Developer, AI apps or physical AI"] },
-  { id: "qa-engineer", name: "QA / test engineer", devTypes: ["Developer, QA or test"] },
-  { id: "software-architect", name: "Software architect", devTypes: ["Architect, software or solutions"] },
-  { id: "engineering-manager", name: "Engineering manager", devTypes: ["Engineering manager"], specificOnly: true },
-  { id: "project-manager", name: "Project manager", devTypes: ["Project manager"], specificOnly: true },
-  { id: "product-manager", name: "Product manager", devTypes: ["Product manager"], specificOnly: true },
-  // managers and analysts who answer a developer survey are biased towards coders: specificOnly
-  // the survey has one combined "data or business analyst" type; it cross-checks both analyst roles
-  { id: "business-analyst", name: "Business analyst", devTypes: ["Data or business analyst"], specificOnly: true },
-  { id: "bi-analyst", name: "BI analyst", devTypes: ["Data or business analyst"], specificOnly: true },
-];
+// managers and analysts who answer a developer survey are biased towards coders: specificOnly
+const SURVEY_ROLES: readonly RoleDef[] = ROLES.filter((r) => r.devTypes.length > 0).map((r) => ({
+  id: r.id,
+  name: r.name,
+  devTypes: r.devTypes,
+  specificOnly: r.surveyCrossCheckOnly ?? false,
+}));
 
 const THRESHOLDS: ProfileThresholds = { minSupport: 0.2, minLift: 1.1, strongSupport: 0.5 };
 const RELATED: Omit<RelatedOptions, "exclude"> = { minJaccard: 0.1, minLift: 1.3, topPerNode: 5 };
