@@ -10,10 +10,15 @@ export type TopoResult =
 
 /**
  * Kahn's algorithm. Returns nodes ordered so that every dependency (`to`)
- * comes before its dependent (`from`). Ties are broken by ascending id
- * so the order is deterministic.
+ * comes before its dependent (`from`). Among nodes that are ready at the
+ * same time, `compare` decides (default: ascending id), so the order is
+ * deterministic.
  */
-export function topoSort(nodes: Iterable<number>, edges: readonly DepEdge[]): TopoResult {
+export function topoSort(
+  nodes: Iterable<number>,
+  edges: readonly DepEdge[],
+  compare: (a: number, b: number) => number = (a, b) => a - b,
+): TopoResult {
   const nodeSet = new Set(nodes);
   const pending = new Map<number, number>(); // node -> number of unmet deps
   const dependents = new Map<number, number[]>(); // dep -> nodes that need it
@@ -30,7 +35,7 @@ export function topoSort(nodes: Iterable<number>, edges: readonly DepEdge[]): To
   const ready = [...pending].filter(([, c]) => c === 0).map(([n]) => n);
   const order: number[] = [];
   while (ready.length > 0) {
-    ready.sort((a, b) => a - b);
+    ready.sort(compare);
     const n = ready.shift()!;
     order.push(n);
     for (const d of dependents.get(n) ?? []) {

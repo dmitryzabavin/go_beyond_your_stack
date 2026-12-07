@@ -117,6 +117,18 @@ git log --oneline -- .worklog/README.md
 - **Commits:** —
 - **Looking back:** —
 
+### D9. Grades, gap rules and path ordering
+
+- **When:** day 4
+- **Area:** domain
+- **Context:** the five capabilities need a precise meaning for "level", "missing skill", "path" and "progress", and they must stay explainable on screen.
+- **Options considered:** numeric 1–5 levels vs. industry grades; gap = any missing goal skill vs. weighted required grades; path order by weight only vs. prerequisites first.
+- **Choice:** grades none/junior/middle/senior/expert (my call: they are what people already use). Required grade comes from how central a skill is (weight ≥ 0.8 → goal grade, ≥ 0.5 → one lower, else junior); role skills below 0.3 are left out. Missing prerequisites are pulled in via `requires` until a known skill is reached. The path is a topological order of the gaps, ties broken by weight then name. Marking a step done raises the profile grade; replanning keeps done steps (flagged obsolete if no longer needed) and records a diff in the history. All domain code is pure and unit-tested.
+- **Why:** every gap and step carries its reasons (goal weight with sources, prerequisite of X, manual), so the UI can show *why*. Progress is never lost when the goal changes. Trade-off: weight thresholds are a judgment call.
+- **Agent's role:** I picked the grade scale; the agent designed the rules and tests. Tests caught two bugs in its first version (a known prerequisite marked obsolete; a removed skill's prerequisites still pulled in).
+- **Commits:** —
+- **Looking back:** —
+
 ## Anything else
 
 Optional: known limitations, shortcuts you took because of the five-day window, or what you'd build next.
