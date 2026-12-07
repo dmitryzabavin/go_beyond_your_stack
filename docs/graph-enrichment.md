@@ -31,7 +31,7 @@ What is missing:
 | Source | What it gives us | License / access | Use |
 |---|---|---|---|
 | Stack Overflow Developer Survey 2025 ([CSV](https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2025/results.csv), 49,191 respondents) | Technologies people in each role (`DevType`) work with, and which technologies are used together | ODbL 1.0 (contents DbCL 1.0) | **Primary**: role profiles, `related` edges |
-| O\*NET Technology Skills | Technologies per occupation (US) | CC BY 4.0, download | Optional: cross-check role profiles |
+| O*NET Technology Skills | Technologies per occupation (US) | CC BY 4.0, download | Optional: cross-check role profiles |
 | Wikidata | Synonyms, short descriptions, type of thing | CC0, SPARQL / API | Optional: descriptions |
 | ESCO | EU taxonomy of occupations and skills | Free, large | Only if time is left. IT technologies are coarse there |
 | roadmap.sh | Learning orders | License forbids reuse of content | Inspiration for us only, **not** data |
@@ -71,11 +71,11 @@ One survey term can map to several nodes (`HTML/CSS` → HTML, CSS), and names d
    | Data engineer, data scientist, AI/ML engineer | SO survey | |
    | QA / test engineer, software architect | SO survey | |
    | Engineering manager | SO survey | technology part only |
-   | Project manager, product manager | SO survey + O\*NET | survey has no PM/Agile terms, O\*NET adds them |
-   | Business analyst, BI analyst | O\*NET + SO "Data or business analyst" | survey has no Power BI / Tableau |
-   | Systems analyst | O\*NET + new nodes | not in the survey at all |
+   | Project manager, product manager | SO survey + O*NET | survey has no PM/Agile terms, O*NET adds them |
+   | Business analyst, BI analyst | O*NET + SO "Data or business analyst" | survey has no Power BI / Tableau |
+   | Systems analyst | O*NET + new nodes | not in the survey at all |
 
-   The survey only asks about technologies, so non-developer profiles from it are one-sided. O\*NET (technology skills per occupation) fills the tool side. The analyst core (requirements, process and system modelling) is not in the starter graph at all, so we add a few nodes (layer 5).
+   The survey only asks about technologies, so non-developer profiles from it are one-sided. O*NET (technology skills per occupation) fills the tool side. The analyst core (requirements, process and system modelling) is not in the starter graph at all, so we add a few nodes (layer 5).
 4. **Levels and effort.** Level descriptions 1–4 and an hour estimate per skill (LLM, cached, reviewed).
 5. **New nodes (limited).** Only when a role profile needs a skill the graph lacks. Marked `origin: "survey" | "llm"`. Planned: Requirements Engineering, Business Process Modeling, BPMN, UML, User Stories, for the analyst roles.
 
@@ -110,7 +110,7 @@ Checks on every build: all IDs exist, every edge has a `source`, `requires` has 
 | 0 | Project skeleton, graph loader, overlay schema, LLM client with cache | 1 h | [x] |
 | 1 | Categories and aliases (LLM draft + review, matched to survey vocabulary) | 1 h | [x] |
 | 2 | SO survey: role profiles (developer + manager/analyst roles) and `related` edges | 2 h | [x] |
-| 2b | O\*NET: analyst and manager role profiles; new analyst nodes | 1–1.5 h | [ ] |
+| 2b | O*NET: analyst and manager role profiles; new analyst nodes | 1–1.5 h | [ ] |
 | 3 | `requires` edges + cycle check (LLM + review), including new nodes | 1–1.5 h | [ ] |
 | 4 | Levels and hours (LLM, cached) | 1 h | [ ] |
 

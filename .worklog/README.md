@@ -86,10 +86,10 @@ git log --oneline -- .worklog/README.md
 - **When:** day 4
 - **Area:** data, product scope
 - **Context:** the goal can be "a role, a project or a new stack". The first plan had only developer roles from the SO survey. The survey has no systems analyst, and its analyst/manager answers cover only technologies (no Agile, Power BI, Tableau).
-- **Options considered:** developer roles only; add analyst/manager roles from the survey only; add them with O\*NET as the main source plus a few new analyst nodes.
-- **Choice:** the third: systems analyst, business analyst, BI analyst, project manager, product manager and engineering manager, with O\*NET technology skills per occupation, SO survey as a cross-check, and new nodes (Requirements Engineering, BPMN, UML, …) marked `origin: "llm"`.
+- **Options considered:** developer roles only; add analyst/manager roles from the survey only; add them with O*NET as the main source plus a few new analyst nodes.
+- **Choice:** the third: systems analyst, business analyst, BI analyst, project manager, product manager and engineering manager, with O*NET technology skills per occupation, SO survey as a cross-check, and new nodes (Requirements Engineering, BPMN, UML, …) marked `origin: "llm"`.
 - **Why:** career switches into analysis or management are a common real goal and make a stronger demo than another stack switch. Trade-off: about 1–1.5 h more on data and a second source to normalize.
-- **Agent's role:** I asked whether analyst and manager roles are covered; the agent checked the survey and graph, showed the gaps and proposed O\*NET + new nodes; I chose to include all of these roles.
+- **Agent's role:** I asked whether analyst and manager roles are covered; the agent checked the survey and graph, showed the gaps and proposed O*NET + new nodes; I chose to include all of these roles.
 - **Commits:** —
 - **Looking back:** —
 
