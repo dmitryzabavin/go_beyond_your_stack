@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# raw downloads (survey CSV etc.) are never committed, only aggregates
+data/raw/
+
+# runtime user data
+data/db.json

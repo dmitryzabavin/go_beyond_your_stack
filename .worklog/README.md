@@ -1,0 +1,86 @@
+# Work log
+
+Record the decisions that shaped your solution, and why you made them. Pick real choices you had to weigh, not every small step. Judges and reviewers read this alongside your code, demo and agent files.
+
+Each decision has an ID (D1, D2, …), is logged in the same commit as its first code or earlier, and every commit that carries it ends with a `Decision: Dn` trailer. Check with:
+
+```
+git log --grep="Decision: D4" --oneline
+git log --oneline -- .worklog/README.md
+```
+
+## About your build
+
+| | |
+|---|---|
+| Stack you built in | TypeScript (Node.js) |
+| Interface (API, CLI, UI, other) | Web UI (React + Vite) over a REST API (Fastify) |
+| Coding agent(s) and model(s) | Claude Code, Claude Opus 5.5 |
+| LLM used in the agent feature | DeepSeek (`deepseek-chat`, OpenAI-compatible API) |
+| Extensions built, if any | — |
+
+## Decisions
+
+### D1. A small web UI over a REST API
+
+- **When:** 7 Dec
+- **Area:** interface, architecture
+- **Context:** all five capabilities must be visible in a 3-minute screen recording.
+- **Options considered:** CLI only; REST API only (demo with curl/Postman); web UI over an API.
+- **Choice:** Fastify REST API + single-page React UI built with Vite and served by Fastify.
+- **Why:** a UI shows profile, gaps, path and progress at a glance in the video. Keeping the API separate keeps domain logic testable without the UI. Trade-off: more code to write in the time we have.
+- **Agent's role:** I asked for a simple UI; the agent proposed Fastify (typed, built-in static serving) and React/Vite.
+- **Commits:** —
+- **Looking back:** —
+
+### D2. DeepSeek as the LLM, always with a deterministic fallback
+
+- **When:** 7 Dec
+- **Area:** agent feature
+- **Context:** judges score how the agent feature works, including when an LLM call fails.
+- **Options considered:** LLM-only features; DeepSeek with fallback; another provider.
+- **Choice:** DeepSeek via its OpenAI-compatible API (`openai` SDK with `baseURL`). Every LLM output is validated with zod. Every LLM feature has a non-LLM fallback, and responses say whether they came from `llm` or `fallback`.
+- **Why:** I already have a DeepSeek key. The OpenAI SDK gives typed calls, timeouts and retries. Validation + fallback make a failed or malformed call a visible, handled case, not a crash.
+- **Agent's role:** I chose the provider; the agent proposed the validation/fallback contract and the build-time response cache.
+- **Commits:** —
+- **Looking back:** —
+
+### D3. JSON file storage behind a repository interface
+
+- **When:** 7 Dec
+- **Area:** data
+- **Context:** user profiles, goals and progress must persist between runs.
+- **Options considered:** SQLite; PostgreSQL; a JSON file.
+- **Choice:** one JSON file (`data/db.json`, git-ignored), written atomically (temp file + rename), accessed only through a `Repository` interface.
+- **Why:** nothing to install, easy to inspect and reuse in other contexts. The interface lets us swap storage later. Trade-off: no concurrent writers, fine for a local single-user service.
+- **Agent's role:** I chose JSON; the agent added atomic writes and the interface.
+- **Commits:** —
+- **Looking back:** —
+
+### D4. Enrich the skill graph as a separate layer with provenance
+
+- **When:** 7 Dec
+- **Area:** data
+- **Context:** the starter `skills.json` is a taxonomy (100 nodes, 60 parent links, depth 2) with no prerequisites, no role profiles, no levels. Too thin for gap analysis and ordering a path.
+- **Options considered:** edit `skills.json` directly; ask an LLM at request time; build an overlay offline from open data + LLM.
+- **Choice:** keep `skills.json` untouched; offline scripts build `data/graph.enriched.json` where every edge and profile has a `source`. Main open source: Stack Overflow Developer Survey (ODbL) for role profiles and related skills. LLM drafts categories, aliases and prerequisites, which we review. Strategy: [docs/graph-enrichment.md](../docs/graph-enrichment.md).
+- **Why:** real usage data instead of guesses for roles; reproducible build; judges can see what came from where. roadmap.sh was rejected as a data source because its license forbids reuse. Trade-off: extra pipeline code and a review step.
+- **Agent's role:** I asked for an enrichment strategy using open job/knowledge data; the agent compared sources and licenses and proposed the overlay design; I approved it.
+- **Commits:** —
+- **Looking back:** —
+
+### D5. Run TypeScript natively on Node, no build step
+
+- **When:** 7 Dec
+- **Area:** tooling
+- **Context:** scripts and the server need to run TypeScript.
+- **Options considered:** compile with `tsc` to `dist/`; run with `tsx`; Node's native type stripping (Node 22.18+, we have 26 LTS).
+- **Choice:** `node file.ts` directly; `tsc` only type-checks (`noEmit`, `erasableSyntaxOnly`, `allowImportingTsExtensions`).
+- **Why:** one fewer dependency and no build output for the backend; it is the current idiomatic Node setup. Trade-off: no `enum`, parameter properties or namespaces; imports use `.ts` extensions.
+- **Agent's role:** the agent noticed the installed Node version supports this and proposed dropping `tsx` from the plan.
+- **Commits:** —
+- **Looking back:** —
+
+## Anything else
+
+Optional: known limitations, shortcuts you took because of the five-day window, or what you'd build next.
