@@ -34,6 +34,19 @@ export const EnrichedNodeSchema = z.object({
 });
 export type EnrichedNode = z.infer<typeof EnrichedNodeSchema>;
 
+/** Reviewed per-node curation (`data/curation/nodes.json`). */
+export const CuratedNodeSchema = z.object({
+  id: z.number().int().positive(),
+  name: z.string().min(1),
+  category: CategorySchema,
+  aliases: z.array(z.string().min(1)),
+  /** Exact Stack Overflow survey values that imply hands-on use of this skill. */
+  surveyTerms: z.array(z.string().min(1)),
+  source: z.string().min(1),
+});
+export const CuratedNodesSchema = z.array(CuratedNodeSchema);
+export type CuratedNode = z.infer<typeof CuratedNodeSchema>;
+
 export const EdgeTypeSchema = z.enum(["taxonomy", "requires", "related"]);
 export type EdgeType = z.infer<typeof EdgeTypeSchema>;
 

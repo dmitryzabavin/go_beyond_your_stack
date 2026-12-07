@@ -1,5 +1,6 @@
 /**
- * Build-time LLM client (DeepSeek, OpenAI-compatible API).
+ * Build-time LLM client for any OpenAI-compatible API (default: DeepSeek),
+ * configured with LLM_API_KEY, LLM_BASE_URL and LLM_MODEL.
  *
  * Every response is validated with a zod schema and cached on disk under
  * `data/cache/llm/`. The cache is committed, so enrichment builds are
@@ -39,19 +40,20 @@ function loadEnv(): void {
 
 loadEnv();
 
-const model = process.env.DEEPSEEK_MODEL ?? "deepseek-chat";
+// Any OpenAI-compatible provider works; DeepSeek is the default.
+const model = process.env.LLM_MODEL || "deepseek-chat";
 
 let client: OpenAI | undefined;
 function getClient(): OpenAI {
-  const apiKey = process.env.DEEPSEEK_API_KEY;
+  const apiKey = process.env.LLM_API_KEY;
   if (!apiKey) {
     throw new LlmUnavailableError(
-      "DEEPSEEK_API_KEY is not set and the response is not cached. Copy .env.example to .env and add a key.",
+      "LLM_API_KEY is not set and the response is not cached. Copy .env.example to .env and add a key.",
     );
   }
   client ??= new OpenAI({
     apiKey,
-    baseURL: process.env.DEEPSEEK_BASE_URL ?? "https://api.deepseek.com",
+    baseURL: process.env.LLM_BASE_URL || "https://api.deepseek.com",
     timeout: 120_000,
     maxRetries: 2,
   });
@@ -95,6 +97,8 @@ export interface JsonRequest<S extends z.ZodType> {
   system: string;
   user: string;
   schema: S;
+  /** Upper bound for the response length (DeepSeek default is 4096). */
+  maxTokens?: number;
 }
 
 /**
@@ -111,6 +115,7 @@ export async function completeJson<S extends z.ZodType>(
   const completion = await getClient().chat.completions.create({
     model,
     temperature: 0,
+    max_tokens: req.maxTokens ?? 4096,
     response_format: { type: "json_object" },
     messages: [
       { role: "system", content: req.system },

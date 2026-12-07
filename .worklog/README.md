@@ -23,7 +23,7 @@ git log --oneline -- .worklog/README.md
 
 ### D1. A small web UI over a REST API
 
-- **When:** 7 Dec
+- **When:** day 4
 - **Area:** interface, architecture
 - **Context:** all five capabilities must be visible in a 3-minute screen recording.
 - **Options considered:** CLI only; REST API only (demo with curl/Postman); web UI over an API.
@@ -35,11 +35,11 @@ git log --oneline -- .worklog/README.md
 
 ### D2. DeepSeek as the LLM, always with a deterministic fallback
 
-- **When:** 7 Dec
+- **When:** day 4
 - **Area:** agent feature
 - **Context:** judges score how the agent feature works, including when an LLM call fails.
 - **Options considered:** LLM-only features; DeepSeek with fallback; another provider.
-- **Choice:** DeepSeek via its OpenAI-compatible API (`openai` SDK with `baseURL`). Every LLM output is validated with zod. Every LLM feature has a non-LLM fallback, and responses say whether they came from `llm` or `fallback`.
+- **Choice:** DeepSeek by default, through the `openai` SDK pointed at any OpenAI-compatible provider via `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL` (provider-neutral names were my call, so switching LLMs needs no code change). Every LLM output is validated with zod. Every LLM feature has a non-LLM fallback, and responses say whether they came from `llm` or `fallback`.
 - **Why:** I already have a DeepSeek key. The OpenAI SDK gives typed calls, timeouts and retries. Validation + fallback make a failed or malformed call a visible, handled case, not a crash.
 - **Agent's role:** I chose the provider; the agent proposed the validation/fallback contract and the build-time response cache.
 - **Commits:** —
@@ -47,7 +47,7 @@ git log --oneline -- .worklog/README.md
 
 ### D3. JSON file storage behind a repository interface
 
-- **When:** 7 Dec
+- **When:** day 4
 - **Area:** data
 - **Context:** user profiles, goals and progress must persist between runs.
 - **Options considered:** SQLite; PostgreSQL; a JSON file.
@@ -59,7 +59,7 @@ git log --oneline -- .worklog/README.md
 
 ### D4. Enrich the skill graph as a separate layer with provenance
 
-- **When:** 7 Dec
+- **When:** day 4
 - **Area:** data
 - **Context:** the starter `skills.json` is a taxonomy (100 nodes, 60 parent links, depth 2) with no prerequisites, no role profiles, no levels. Too thin for gap analysis and ordering a path.
 - **Options considered:** edit `skills.json` directly; ask an LLM at request time; build an overlay offline from open data + LLM.
@@ -71,7 +71,7 @@ git log --oneline -- .worklog/README.md
 
 ### D5. Run TypeScript natively on Node, no build step
 
-- **When:** 7 Dec
+- **When:** day 4
 - **Area:** tooling
 - **Context:** scripts and the server need to run TypeScript.
 - **Options considered:** compile with `tsc` to `dist/`; run with `tsx`; Node's native type stripping (Node 22.18+, we have 26 LTS).

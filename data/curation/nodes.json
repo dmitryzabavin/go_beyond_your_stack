@@ -1,0 +1,1186 @@
+[
+  {
+    "id": 1,
+    "name": "PHP",
+    "category": "language",
+    "aliases": [],
+    "surveyTerms": [
+      "PHP",
+      "Composer"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 4,
+    "name": "Laravel",
+    "category": "framework",
+    "aliases": [],
+    "surveyTerms": [
+      "Laravel"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 5,
+    "name": "MySQL",
+    "category": "database",
+    "aliases": [],
+    "surveyTerms": [
+      "MySQL",
+      "MariaDB"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 7,
+    "name": "JavaScript",
+    "category": "language",
+    "aliases": [
+      "JS",
+      "ECMAScript"
+    ],
+    "surveyTerms": [
+      "JavaScript"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 9,
+    "name": "React.js",
+    "category": "library",
+    "aliases": [
+      "React",
+      "ReactJS"
+    ],
+    "surveyTerms": [
+      "React"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 10,
+    "name": "Vue.js",
+    "category": "framework",
+    "aliases": [
+      "Vue",
+      "VueJS"
+    ],
+    "surveyTerms": [
+      "Vue.js"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 12,
+    "name": "MongoDB",
+    "category": "database",
+    "aliases": [
+      "Mongo"
+    ],
+    "surveyTerms": [
+      "MongoDB"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 13,
+    "name": "Docker",
+    "category": "devops-tool",
+    "aliases": [],
+    "surveyTerms": [
+      "Docker"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 14,
+    "name": "PostgreSQL",
+    "category": "database",
+    "aliases": [
+      "Postgres"
+    ],
+    "surveyTerms": [
+      "PostgreSQL"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 17,
+    "name": "AWS",
+    "category": "cloud",
+    "aliases": [
+      "Amazon Web Services"
+    ],
+    "surveyTerms": [
+      "Amazon Web Services (AWS)",
+      "Dynamodb",
+      "Amazon Redshift",
+      "Amazon Bedrock"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 19,
+    "name": "Redis",
+    "category": "database",
+    "aliases": [],
+    "surveyTerms": [
+      "Redis"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 21,
+    "name": "HTML",
+    "category": "language",
+    "aliases": [
+      "HTML5"
+    ],
+    "surveyTerms": [
+      "HTML/CSS"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 22,
+    "name": "CSS",
+    "category": "language",
+    "aliases": [
+      "CSS3"
+    ],
+    "surveyTerms": [
+      "HTML/CSS"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 23,
+    "name": "jQuery",
+    "category": "library",
+    "aliases": [],
+    "surveyTerms": [
+      "jQuery"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 24,
+    "name": "Bootstrap",
+    "category": "framework",
+    "aliases": [],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 26,
+    "name": "TypeScript",
+    "category": "language",
+    "aliases": [
+      "TS"
+    ],
+    "surveyTerms": [
+      "TypeScript"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 33,
+    "name": "Node.js",
+    "category": "tool",
+    "aliases": [
+      "Node",
+      "NodeJS"
+    ],
+    "surveyTerms": [
+      "Node.js",
+      "npm",
+      "Yarn",
+      "pnpm"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 41,
+    "name": "React Native",
+    "category": "framework",
+    "aliases": [],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 42,
+    "name": "Flutter",
+    "category": "framework",
+    "aliases": [],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 49,
+    "name": "Express.js",
+    "category": "framework",
+    "aliases": [
+      "Express",
+      "ExpressJS"
+    ],
+    "surveyTerms": [
+      "Express"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 52,
+    "name": "Golang",
+    "category": "language",
+    "aliases": [
+      "Go"
+    ],
+    "surveyTerms": [
+      "Go"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 53,
+    "name": "WordPress",
+    "category": "framework",
+    "aliases": [],
+    "surveyTerms": [
+      "WordPress"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 56,
+    "name": "Java",
+    "category": "language",
+    "aliases": [],
+    "surveyTerms": [
+      "Java",
+      "Maven (build tool)"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 57,
+    "name": "Django",
+    "category": "framework",
+    "aliases": [],
+    "surveyTerms": [
+      "Django"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 58,
+    "name": "Flask",
+    "category": "framework",
+    "aliases": [],
+    "surveyTerms": [
+      "Flask"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 60,
+    "name": "Project Management",
+    "category": "practice",
+    "aliases": [
+      "Project Planning",
+      "Program Management"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 68,
+    "name": "MSSQL",
+    "category": "database",
+    "aliases": [
+      "Microsoft SQL Server",
+      "SQL Server",
+      "MS SQL"
+    ],
+    "surveyTerms": [
+      "Microsoft SQL Server"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 70,
+    "name": "GraphQL",
+    "category": "language",
+    "aliases": [
+      "GraphQL API"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 71,
+    "name": "Microservices",
+    "category": "practice",
+    "aliases": [
+      "Microservice Architecture",
+      "Microservice Architecture Pattern"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 72,
+    "name": "Jenkins",
+    "category": "devops-tool",
+    "aliases": [
+      "Jenkins CI",
+      "Hudson"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 74,
+    "name": "Postman",
+    "category": "tool",
+    "aliases": [
+      "Postman API Platform"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 75,
+    "name": "Python",
+    "category": "language",
+    "aliases": [
+      "Python 3",
+      "CPython"
+    ],
+    "surveyTerms": [
+      "Python",
+      "Pip",
+      "Poetry"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 78,
+    "name": "Design",
+    "category": "domain",
+    "aliases": [
+      "UI/UX Design",
+      "Product Design",
+      "Graphic Design"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 80,
+    "name": "Spring Boot",
+    "category": "framework",
+    "aliases": [
+      "SpringBoot"
+    ],
+    "surveyTerms": [
+      "Spring Boot"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 88,
+    "name": "Kubernetes",
+    "category": "devops-tool",
+    "aliases": [
+      "K8s",
+      "Kube"
+    ],
+    "surveyTerms": [
+      "Kubernetes"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 90,
+    "name": "C++",
+    "category": "language",
+    "aliases": [
+      "Cplusplus",
+      "Cpp"
+    ],
+    "surveyTerms": [
+      "C++",
+      "c++23"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 91,
+    "name": "C#",
+    "category": "language",
+    "aliases": [
+      "CSharp",
+      "C Sharp"
+    ],
+    "surveyTerms": [
+      "C#"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 92,
+    "name": "SQL",
+    "category": "language",
+    "aliases": [
+      "Structured Query Language"
+    ],
+    "surveyTerms": [
+      "SQL"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 93,
+    "name": "Oracle",
+    "category": "database",
+    "aliases": [
+      "Oracle Database",
+      "Oracle DB"
+    ],
+    "surveyTerms": [
+      "Oracle"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 95,
+    "name": "AWS Lambda",
+    "category": "cloud",
+    "aliases": [
+      "Lambda",
+      "AWS Lambda Functions"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 96,
+    "name": "AWS S3",
+    "category": "cloud",
+    "aliases": [
+      "Amazon S3",
+      "S3"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 97,
+    "name": "Bash",
+    "category": "language",
+    "aliases": [
+      "Shell Scripting",
+      "Shell",
+      "Bourne Again Shell"
+    ],
+    "surveyTerms": [
+      "Bash/Shell (all shells)"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 103,
+    "name": "Azure",
+    "category": "cloud",
+    "aliases": [
+      "Microsoft Azure",
+      "Azure Cloud"
+    ],
+    "surveyTerms": [
+      "Microsoft Azure",
+      "Cosmos DB"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 104,
+    "name": ".NET",
+    "category": "framework",
+    "aliases": [
+      "dotnet"
+    ],
+    "surveyTerms": [
+      ".NET 8 or higher",
+      "ASP.NET",
+      "Blazor",
+      "NuGet"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 110,
+    "name": "Android",
+    "category": "domain",
+    "aliases": [
+      "Android Development",
+      "Android Platform"
+    ],
+    "surveyTerms": [
+      "Android Studio"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 111,
+    "name": "iOS",
+    "category": "domain",
+    "aliases": [
+      "iOS Development",
+      "iPhone OS"
+    ],
+    "surveyTerms": [
+      "Xcode",
+      "SwiftData"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 113,
+    "name": "Next.js",
+    "category": "framework",
+    "aliases": [
+      "NextJS",
+      "Next"
+    ],
+    "surveyTerms": [
+      "Next.js"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 118,
+    "name": "Figma",
+    "category": "tool",
+    "aliases": [
+      "Figma Design"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 124,
+    "name": "Kotlin",
+    "category": "language",
+    "aliases": [],
+    "surveyTerms": [
+      "Kotlin"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 129,
+    "name": "Tailwind",
+    "category": "framework",
+    "aliases": [
+      "Tailwind CSS",
+      "TailwindCSS"
+    ],
+    "surveyTerms": [
+      "Tailwind CSS 4"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 130,
+    "name": "Microsoft Power BI",
+    "category": "tool",
+    "aliases": [
+      "Power BI",
+      "PowerBI"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 133,
+    "name": "Google Cloud",
+    "category": "cloud",
+    "aliases": [
+      "GCP",
+      "Google Cloud Platform"
+    ],
+    "surveyTerms": [
+      "Google Cloud",
+      "BigQuery"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 134,
+    "name": "Grafana",
+    "category": "devops-tool",
+    "aliases": [
+      "Grafana Labs"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 139,
+    "name": "Firebase",
+    "category": "cloud",
+    "aliases": [
+      "Google Firebase",
+      "Firebase Platform"
+    ],
+    "surveyTerms": [
+      "Firebase",
+      "Cloud Firestore",
+      "Firebase Realtime Database"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 150,
+    "name": "Selenium",
+    "category": "tool",
+    "aliases": [
+      "Selenium WebDriver"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 152,
+    "name": "Terraform",
+    "category": "devops-tool",
+    "aliases": [
+      "HashiCorp Terraform"
+    ],
+    "surveyTerms": [
+      "Terraform"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 156,
+    "name": ".NET Core",
+    "category": "framework",
+    "aliases": [
+      "dotnet core"
+    ],
+    "surveyTerms": [
+      "ASP.NET Core",
+      ".NET 8 or higher"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 163,
+    "name": "Nest.js",
+    "category": "framework",
+    "aliases": [
+      "NestJS",
+      "Nest"
+    ],
+    "surveyTerms": [
+      "NestJS"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 167,
+    "name": "NumPy",
+    "category": "library",
+    "aliases": [
+      "numpy"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 173,
+    "name": "Pandas",
+    "category": "library",
+    "aliases": [
+      "pandas"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 177,
+    "name": "DevOps",
+    "category": "practice",
+    "aliases": [
+      "DevOps Engineering"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 179,
+    "name": "Data Engineering",
+    "category": "domain",
+    "aliases": [
+      "Data Eng"
+    ],
+    "surveyTerms": [
+      "Databricks SQL",
+      "Snowflake"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 181,
+    "name": "Angular",
+    "category": "framework",
+    "aliases": [
+      "Angular 2+",
+      "Angular (2+)"
+    ],
+    "surveyTerms": [
+      "Angular"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 186,
+    "name": "Dart",
+    "category": "language",
+    "aliases": [
+      "Dart Language"
+    ],
+    "surveyTerms": [
+      "Dart"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 204,
+    "name": "Linux",
+    "category": "tool",
+    "aliases": [
+      "GNU/Linux"
+    ],
+    "surveyTerms": [
+      "APT",
+      "Pacman"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 221,
+    "name": "API",
+    "category": "practice",
+    "aliases": [
+      "Application Programming Interface",
+      "APIs"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 225,
+    "name": "Jira",
+    "category": "tool",
+    "aliases": [
+      "Atlassian Jira",
+      "Jira Software"
+    ],
+    "surveyTerms": [
+      "Jira"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 231,
+    "name": "Agile",
+    "category": "practice",
+    "aliases": [
+      "Agile Methodology",
+      "Agile Development"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 232,
+    "name": "Scrum",
+    "category": "practice",
+    "aliases": [
+      "Scrum Framework"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 233,
+    "name": "Git",
+    "category": "tool",
+    "aliases": [
+      "Git SCM"
+    ],
+    "surveyTerms": [
+      "GitHub",
+      "GitLab"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 238,
+    "name": "RabbitMQ",
+    "category": "devops-tool",
+    "aliases": [
+      "RabbitMQ Broker"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 256,
+    "name": "JSON",
+    "category": "language",
+    "aliases": [
+      "JavaScript Object Notation"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 277,
+    "name": "SQLite",
+    "category": "database",
+    "aliases": [
+      "SQLite3"
+    ],
+    "surveyTerms": [
+      "SQLite"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 315,
+    "name": "Data Analytics",
+    "category": "domain",
+    "aliases": [
+      "Data Analysis",
+      "Analytics"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 377,
+    "name": "REST API",
+    "category": "practice",
+    "aliases": [
+      "RESTful API",
+      "RESTful APIs",
+      "REST"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 378,
+    "name": "Cypress",
+    "category": "framework",
+    "aliases": [
+      "Cypress.io"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 385,
+    "name": "Machine Learning",
+    "category": "domain",
+    "aliases": [
+      "ML"
+    ],
+    "surveyTerms": [
+      "Ultralytics"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 386,
+    "name": "QA",
+    "category": "practice",
+    "aliases": [
+      "Quality Assurance",
+      "Software Testing"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 388,
+    "name": "Mobile",
+    "category": "domain",
+    "aliases": [
+      "Mobile Development",
+      "Mobile App Development"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 414,
+    "name": "Automation Testing",
+    "category": "practice",
+    "aliases": [
+      "Test Automation",
+      "Automated Testing"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 430,
+    "name": "FastAPI",
+    "category": "framework",
+    "aliases": [],
+    "surveyTerms": [
+      "FastAPI"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 452,
+    "name": "Jest",
+    "category": "framework",
+    "aliases": [],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 454,
+    "name": "Tableau",
+    "category": "tool",
+    "aliases": [
+      "Tableau Desktop",
+      "Tableau Software"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 505,
+    "name": "NoSQL",
+    "category": "database",
+    "aliases": [
+      "NoSQL Databases",
+      "Non-relational Database"
+    ],
+    "surveyTerms": [
+      "MongoDB",
+      "Redis",
+      "Cassandra",
+      "Dynamodb",
+      "Cosmos DB",
+      "Cloud Firestore",
+      "Firebase Realtime Database",
+      "Elasticsearch",
+      "Neo4J",
+      "Valkey",
+      "InfluxDB"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 521,
+    "name": "Playwright",
+    "category": "framework",
+    "aliases": [
+      "Playwright Test",
+      "Microsoft Playwright"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 558,
+    "name": "OpenAI API",
+    "category": "cloud",
+    "aliases": [
+      "OpenAI",
+      "ChatGPT API",
+      "OpenAI GPT API"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 559,
+    "name": "Prompt Engineering",
+    "category": "practice",
+    "aliases": [
+      "Prompt Design",
+      "Prompting"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 612,
+    "name": "LangChain",
+    "category": "framework",
+    "aliases": [
+      "LangChain Framework"
+    ],
+    "surveyTerms": [
+      "LangGraph"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 743,
+    "name": "MS 365",
+    "category": "tool",
+    "aliases": [
+      "Microsoft 365",
+      "Office 365",
+      "Microsoft Office 365"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 749,
+    "name": "Microsoft Power Platform",
+    "category": "framework",
+    "aliases": [
+      "Power Platform"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 1159,
+    "name": "Vite",
+    "category": "tool",
+    "aliases": [
+      "Vite.js",
+      "ViteJS"
+    ],
+    "surveyTerms": [
+      "Vite"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 1183,
+    "name": "GitHub Actions",
+    "category": "devops-tool",
+    "aliases": [
+      "GitHub Action",
+      "GH Actions"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 1203,
+    "name": "JWT",
+    "category": "practice",
+    "aliases": [
+      "JSON Web Token",
+      "JSON Web Tokens"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 1226,
+    "name": "GitHub Copilot",
+    "category": "tool",
+    "aliases": [
+      "Copilot",
+      "GitHub Copilot Chat"
+    ],
+    "surveyTerms": [],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 1285,
+    "name": "GitLab",
+    "category": "devops-tool",
+    "aliases": [
+      "GitLab CI",
+      "GitLab CI/CD",
+      "GitLab.com"
+    ],
+    "surveyTerms": [
+      "GitLab"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 1319,
+    "name": "RAG",
+    "category": "practice",
+    "aliases": [
+      "Retrieval-Augmented Generation",
+      "Retrieval Augmented Generation"
+    ],
+    "surveyTerms": [
+      "RAG"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 1336,
+    "name": "AI",
+    "category": "domain",
+    "aliases": [
+      "Artificial Intelligence"
+    ],
+    "surveyTerms": [
+      "Large Language Model"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 1491,
+    "name": "Azure DevOps",
+    "category": "devops-tool",
+    "aliases": [
+      "Azure DevOps Services",
+      "Azure DevOps Server",
+      "VSTS"
+    ],
+    "surveyTerms": [
+      "Azure Devops"
+    ],
+    "source": "llm:deepseek"
+  },
+  {
+    "id": 1574,
+    "name": "AI Engineering",
+    "category": "practice",
+    "aliases": [
+      "AI Engineering Practice",
+      "LLM Engineering"
+    ],
+    "surveyTerms": [
+      "Large Language Model",
+      "LangGraph",
+      "Ollama"
+    ],
+    "source": "llm:deepseek+review"
+  },
+  {
+    "id": 1628,
+    "name": "Claude Code",
+    "category": "tool",
+    "aliases": [
+      "Claude Code CLI"
+    ],
+    "surveyTerms": [
+      "Claude Code"
+    ],
+    "source": "llm:deepseek"
+  }
+]

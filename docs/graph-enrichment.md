@@ -44,6 +44,8 @@ Raw downloads go to `data/raw/` (git-ignored). Only aggregated results are commi
 
 The 2025 survey has no `ToolsTech`/`MiscTech` columns. We use `Language`, `Database`, `Platform`, `Webframe`, `DevEnvs`, `SOTags` and `OfficeStackAsync` `…HaveWorkedWith` columns. About half of our 100 nodes appear there. Not covered at all: Git, Linux, GraphQL, test tools (Jest, Cypress, Playwright, Selenium, Postman), Pandas/NumPy, Flutter, React Native, Figma, Scrum/Agile, BI tools, and concepts such as REST API or Microservices. Role profiles are therefore partial; gaps are filled by `requires` edges and, at request time, by the LLM.
 
+Stage 1 review (draft → `nodes.json`, 25 nodes changed): the LLM over-mapped tools to practices (Jira/Trello → Project Management, Miro → Design), so those were cleared; it under-mapped umbrella nodes, so NoSQL, Git, Linux, AWS, Google Cloud and others got the terms whose users certainly use them (MongoDB → NoSQL, GitHub → Git, APT → Linux, DynamoDB → AWS); wrong aliases (".NET Core" as an alias of ".NET") and categories (JWT, Node.js) were fixed. One invented term ("Figma", not in the 2025 survey) was rejected automatically. Result: 61/100 nodes have survey terms.
+
 One survey term can map to several nodes (`HTML/CSS` → HTML, CSS), and names differ (`Go` → Golang). Stage 1 therefore records exact `surveyTerms` per node, separate from general `aliases`.
 
 ## 4. Enrichment layers
@@ -86,7 +88,7 @@ Checks on every build: all IDs exist, every edge has a `source`, `requires` has 
 | # | Stage | Estimate | Status |
 |---|---|---|---|
 | 0 | Project skeleton, graph loader, overlay schema, LLM client with cache | 1 h | [x] |
-| 1 | Categories and aliases (LLM draft + review, matched to survey vocabulary) | 1 h | [ ] |
+| 1 | Categories and aliases (LLM draft + review, matched to survey vocabulary) | 1 h | [x] |
 | 2 | SO survey: role profiles and `related` edges | 2 h | [ ] |
 | 3 | `requires` edges + cycle check (LLM + review) | 1–1.5 h | [ ] |
 | 4 | Levels and hours (LLM, cached) | 1 h | [ ] |
