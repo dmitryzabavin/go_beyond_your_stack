@@ -2,7 +2,7 @@
 
 The starter `skills.json` is our starting point for gap analysis. On its own it is too thin to build a learning path from. This document describes how we enrich it, where the data comes from, and in which order we do the work.
 
-Related decisions: D4 (enrichment as a separate layer with provenance), D5 (`requires` edges from an LLM with human review). See [`.worklog/README.md`](../.worklog/README.md).
+Related decisions: D4 (enrichment as a separate layer with provenance), D6 (goal roles beyond developers), D7 (`requires` edges from an LLM with human review). See [`.worklog/README.md`](../.worklog/README.md).
 
 ## 1. What we start from
 
@@ -55,9 +55,22 @@ One survey term can map to several nodes (`HTML/CSS` → HTML, CSS), and names d
    - `taxonomy`: the original `parent_id`, unchanged.
    - `requires`: a hard prerequisite (`from` needs `to` first): TypeScript → JavaScript, Next.js → React.js. Must form a DAG.
    - `related`: a soft, weighted link from survey co-usage (Jaccard).
-3. **Goal profiles.** Role → skills with weights, from survey `DevType` × technologies. This is what gap analysis starts from.
+3. **Goal profiles.** Role → skills with weights. This is what gap analysis starts from. Roles cover developers **and** analyst/manager careers (D6):
+
+   | Role | Primary source | Notes |
+   |---|---|---|
+   | Full-stack, back-end, front-end, mobile developer | SO survey `DevType` | large samples (1.4k–12k) |
+   | DevOps engineer, cloud infrastructure engineer | SO survey | |
+   | Data engineer, data scientist, AI/ML engineer | SO survey | |
+   | QA / test engineer, software architect | SO survey | |
+   | Engineering manager | SO survey | technology part only |
+   | Project manager, product manager | SO survey + O\*NET | survey has no PM/Agile terms, O\*NET adds them |
+   | Business analyst, BI analyst | O\*NET + SO "Data or business analyst" | survey has no Power BI / Tableau |
+   | Systems analyst | O\*NET + new nodes | not in the survey at all |
+
+   The survey only asks about technologies, so non-developer profiles from it are one-sided. O\*NET (technology skills per occupation) fills the tool side. The analyst core (requirements, process and system modelling) is not in the starter graph at all, so we add a few nodes (layer 5).
 4. **Levels and effort.** Level descriptions 1–4 and an hour estimate per skill (LLM, cached, reviewed).
-5. **New nodes (limited).** Only when a role profile needs a skill the graph lacks. Marked `origin: "survey" | "llm"`.
+5. **New nodes (limited).** Only when a role profile needs a skill the graph lacks. Marked `origin: "survey" | "llm"`. Planned: Requirements Engineering, Business Process Modeling, BPMN, UML, User Stories, for the analyst roles.
 
 ## 5. Overlay schema
 
@@ -89,9 +102,9 @@ Checks on every build: all IDs exist, every edge has a `source`, `requires` has 
 |---|---|---|---|
 | 0 | Project skeleton, graph loader, overlay schema, LLM client with cache | 1 h | [x] |
 | 1 | Categories and aliases (LLM draft + review, matched to survey vocabulary) | 1 h | [x] |
-| 2 | SO survey: role profiles and `related` edges | 2 h | [ ] |
-| 3 | `requires` edges + cycle check (LLM + review) | 1–1.5 h | [ ] |
+| 2 | SO survey: role profiles (developer + manager/analyst roles) and `related` edges | 2 h | [ ] |
+| 2b | O\*NET: analyst and manager role profiles; new analyst nodes | 1–1.5 h | [ ] |
+| 3 | `requires` edges + cycle check (LLM + review), including new nodes | 1–1.5 h | [ ] |
 | 4 | Levels and hours (LLM, cached) | 1 h | [ ] |
-| 5 | O\*NET cross-check of role profiles | 1 h, optional | [ ] |
 
-Stages 0–3 are the minimum. Stages 4–5 depend on time left after the app, the agent feature and the demo video.
+Stages 0–3 (with 2b) are the minimum. Stage 4 depends on time left after the app, the agent feature and the demo video.

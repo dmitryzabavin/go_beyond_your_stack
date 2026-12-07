@@ -1,0 +1,45 @@
+# Demo video notes
+
+Working notes for the demo video. We add to this file as we build, then turn it into the final script.
+
+## Constraints (from the challenge)
+
+- Up to **3 minutes**, screen recording only.
+- All five capabilities must be **visible on screen**: skill profile, gap analysis, learning path, progress check, agent feature.
+- Judges also score how the agent feature behaves **when an LLM call fails**, so the video must show a failure and the fallback.
+
+## Storyline (draft)
+
+One persona, one goal change. This keeps the video short and shows replanning.
+
+- **Persona:** a back-end developer (Python, SQL, Docker, Git).
+- **Goal 1:** "become a systems analyst" (a role switch, not just a new stack; see D6).
+- **Goal change:** switch the goal or add a skill mid-way to show what happens when the path changes.
+
+| Time | Scene | Capability | What must be visible |
+|---|---|---|---|
+| 0:00–0:15 | Intro: what the service does, which stack | — | app title, stack |
+| 0:15–0:40 | Create profile: skills with levels, experience, goal | Skill profile | saved profile |
+| 0:40–1:05 | Gap list for the goal; add one skill, remove one | Gap analysis | gaps come from the graph + role profile, manual add/remove |
+| 1:05–1:30 | Ordered path; prerequisites first | Learning path | order follows `requires` edges |
+| 1:30–2:00 | Mark a step done → next step; change goal → path diff, done steps kept | Progress check | "done", "next", "what changed" |
+| 2:00–2:40 | Free-text goal → skills (LLM); then LLM off → fallback with a visible badge | Agent feature | `source: llm` vs `fallback` |
+| 2:40–3:00 | Data provenance and extensions | — | sources, ODbL attribution |
+
+## Talking points collected so far
+
+- **Starting point vs. enrichment.** The starter graph is a taxonomy: 100 nodes, 60 parent links, depth 2, no prerequisites, no roles. We kept it untouched and built an overlay where every edge says where it came from.
+- **Real data, not guesses.** Role profiles come from the Stack Overflow Developer Survey 2025 (49,191 respondents, ODbL), not from an LLM's opinion.
+- **Validated LLM output.** In stage 1 the LLM invented a survey term ("Figma", absent from the 2025 survey); the script rejected it automatically. Good 5-second example of why every LLM output is validated.
+- **Human in the loop.** The LLM draft was reviewed: 25 of 100 nodes corrected (e.g. Jira ≠ Project Management skill; GitHub user ⇒ Git).
+- **Beyond developers.** Analyst and manager roles via O\*NET and a few new nodes (requirements, BPMN, UML), because the survey has no systems analyst.
+- **Reproducible build.** LLM responses are cached and committed; the enrichment builds without an API key.
+- **Any LLM provider.** `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`: switch providers without code changes.
+
+## To prepare before recording
+
+- [ ] A way to make the LLM fail on demand during the demo (e.g. a wrong key or a "simulate failure" switch) without restarting the app.
+- [ ] Seed data: the persona profile, so the recording doesn't spend time typing.
+- [ ] Badge in the UI showing `llm` / `fallback` per response.
+- [ ] Short provenance view (where a role profile or an edge came from).
+- [ ] Rehearse to fit 3:00; record at a readable zoom level.
