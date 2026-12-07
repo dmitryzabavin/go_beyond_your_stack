@@ -35,10 +35,10 @@ describe("interpretGoal", () => {
     expect(logs[0]).toContain("timeout");
   });
 
-  it("simulated outage forces the fallback without calling the LLM", async () => {
+  it("the fallback switch forces the fallback without calling the LLM", async () => {
     const llm = new FakeLlm(() => ({ kind: "role", roleId: "frontend" }));
     const agent = new AgentService(g, llm);
-    agent.setMode("simulated_outage");
+    agent.setMode("fallback");
     const r = await agent.interpretGoal("front-end");
     expect(r).toMatchObject({ source: "fallback", fallbackReason: "disabled" });
     expect(llm.calls).toHaveLength(0);

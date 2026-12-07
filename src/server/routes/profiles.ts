@@ -1,7 +1,7 @@
 import type { FastifyPluginAsyncZod } from "fastify-type-provider-zod";
 import { z } from "zod";
 import type { ProfileService } from "../../app/profile-service.ts";
-import { GapOverridesSchema, ProfileInputSchema, StepStatusSchema } from "../../domain/profile.ts";
+import { GapOverridesSchema, GoalChangeSchema, ProfileInputSchema, StepStatusSchema } from "../../domain/profile.ts";
 
 const IdParams = z.object({ id: z.string().min(1) });
 const StepParams = IdParams.extend({ skillId: z.coerce.number().int().positive() });
@@ -29,6 +29,10 @@ export const profileRoutes: FastifyPluginAsyncZod<{ profiles: ProfileService }> 
 
   app.put("/profiles/:id/gap-overrides", { schema: { params: IdParams, body: GapOverridesSchema } }, async (req) =>
     profiles.setGapOverrides(req.params.id, req.body),
+  );
+
+  app.post("/profiles/:id/goal", { schema: { params: IdParams, body: GoalChangeSchema } }, async (req) =>
+    profiles.setGoal(req.params.id, req.body),
   );
 
   app.post("/profiles/:id/path", { schema: { params: IdParams } }, async (req) => profiles.rebuildPath(req.params.id));

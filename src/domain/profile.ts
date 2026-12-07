@@ -100,3 +100,10 @@ export const ProfileInputSchema = ProfileSchema.pick({
   goal: true,
 });
 export type ProfileInput = z.infer<typeof ProfileInputSchema>;
+
+/** A goal as the interpreter proposes it: the goal plus extra skills to learn. */
+export const GoalChangeSchema = z.object({
+  goal: GoalSchema,
+  extraSkillIds: z.array(z.number().int().positive()).default([]),
+});
+export type GoalChange = z.infer<typeof GoalChangeSchema>;

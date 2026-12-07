@@ -20,7 +20,6 @@ const app = await buildApp({
   graph,
   profiles: new ProfileService(graph, repo),
   agent: new AgentService(graph, createLlmClient(), (msg) => app.log.warn(msg)),
-  demoControls: process.env.DEMO_CONTROLS !== "0",
   webRoot: fileURLToPath(new URL("web/dist", root)),
   logger: true,
 });

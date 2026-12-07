@@ -14,7 +14,6 @@ beforeEach(async () => {
     graph,
     profiles: new ProfileService(graph, new InMemoryProfileRepository()),
     agent: new AgentService(graph, timingOutLlm),
-    demoControls: true,
   });
 });
 
@@ -86,6 +85,21 @@ describe("profiles API", () => {
   });
 });
 
+describe("applying an interpreted goal", () => {
+  it("sets the goal and adds the extra skills as manual gaps in one change", async () => {
+    const { profile } = await create();
+    const res = await app.inject({
+      method: "POST",
+      url: `/api/profiles/${profile.id}/goal`,
+      payload: { goal: { kind: "stack", label: "Next.js", skillIds: [NEXT], targetGrade: "middle" }, extraSkillIds: [SQL] },
+    });
+    const view: ProfileView = res.json();
+    expect(view.profile.gapOverrides.add).toEqual([SQL]);
+    expect(view.gaps.find((g) => g.skillId === SQL)?.reasons).toContainEqual({ kind: "manual" });
+    expect(view.change?.cause).toBe("goal changed to Next.js (middle); added SQL");
+  });
+});
+
 describe("agent API", () => {
   it("always answers, with the fallback marked", async () => {
     const res = await app.inject({ method: "POST", url: "/api/agent/interpret-goal", payload: { text: "learn Next.js" } });
@@ -102,8 +116,12 @@ describe("agent API", () => {
     expect(stored.profile.history[0]?.explanation?.source).toBe("fallback");
   });
 
-  it("toggles the simulated outage", async () => {
-    const res = await app.inject({ method: "PUT", url: "/api/agent/mode", payload: { mode: "simulated_outage" } });
-    expect(res.json().mode).toBe("simulated_outage");
+  it("switches between LLM and fallback", async () => {
+    const res = await app.inject({ method: "PUT", url: "/api/agent/mode", payload: { mode: "fallback" } });
+    expect(res.json().mode).toBe("fallback");
+    const r = await app.inject({ method: "POST", url: "/api/agent/interpret-goal", payload: { text: "learn Next.js" } });
+    expect(r.json()).toMatchObject({ source: "fallback", fallbackReason: "disabled" });
+    const bad = await app.inject({ method: "PUT", url: "/api/agent/mode", payload: { mode: "simulated_outage" } });
+    expect(bad.statusCode).toBe(400);
   });
 });

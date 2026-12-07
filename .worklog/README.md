@@ -141,6 +141,18 @@ git log --oneline -- .worklog/README.md
 - **Commits:** —
 - **Looking back:** —
 
+### D11. LLM / Fallback switch and a dictionary-based goal fallback
+
+- **When:** day 4
+- **Area:** agent feature
+- **Context:** I asked for an explicit LLM ⇄ Fallback switch and a fallback that reads the goal text against the graph's own vocabulary. The first fallback only scored role-name tokens: it lost skills named next to a role and could not tell "I am a backend dev" from "I want to be one".
+- **Options considered:** keep token scoring; fuzzy search; a phrase dictionary built from the graph.
+- **Choice:** one dictionary of role names/aliases (`roles.aliases.json`) and skill names/aliases/survey terms; longest match wins, word boundaries respected, everyday words ("Go", "Next") only in their exact spelling. Text after a cue ("want", "become", "→") is the target: a role named only before it is the current role. Skills mentioned with the target role become `extraSkillIds`, applied as manual gap items with the goal in one change (`POST /profiles/:id/goal`). The demo outage switch became a permanent user switch, `PUT /api/agent/mode {llm|fallback}`.
+- **Why:** without the LLM the user still gets a goal that names exactly what they typed, and the explanation lists which words matched which nodes. Trade-off: a cue-word heuristic misreads unusual phrasing ("Systems analyst is what I want").
+- **Agent's role:** I proposed the dictionary approach and the switch; the agent designed the matching rules and the current-vs-target split and tested them on the real graph.
+- **Commits:** —
+- **Looking back:** —
+
 ## Anything else
 
 Optional: known limitations, shortcuts you took because of the five-day window, or what you'd build next.

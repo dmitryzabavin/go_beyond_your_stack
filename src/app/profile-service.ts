@@ -5,7 +5,7 @@
  */
 import { randomUUID } from "node:crypto";
 import { analyzeGaps, type GapItem } from "../domain/gap.ts";
-import type { GapOverrides, Goal, PathChange, Profile, ProfileInput, Step, StepStatus } from "../domain/profile.ts";
+import type { GapOverrides, Goal, GoalChange, PathChange, Profile, ProfileInput, Step, StepStatus } from "../domain/profile.ts";
 import { nextStep, replan, setStepStatus } from "../domain/progress.ts";
 import type { SkillGraph } from "../domain/skill-graph.ts";
 import type { ProfileRepository } from "../storage/profile-repository.ts";
@@ -73,6 +73,22 @@ export class ProfileService {
       .filter(Boolean)
       .join("; ");
     return this.#replanAndSave({ ...current, gapOverrides: overrides }, `gap list edited${cause ? `: ${cause}` : ""}`);
+  }
+
+  /** Apply an interpreted goal: the goal itself plus its extra skills as manual gap items. */
+  async setGoal(id: string, { goal, extraSkillIds }: GoalChange): Promise<ProfileView> {
+    validateGoal(this.#graph, goal);
+    for (const skillId of extraSkillIds) this.#requireSkill(skillId);
+    const current = await this.#get(id);
+    const gapOverrides: GapOverrides = {
+      add: [...new Set([...current.gapOverrides.add, ...extraSkillIds])],
+      remove: current.gapOverrides.remove.filter((s) => !extraSkillIds.includes(s)),
+    };
+    const extras = extraSkillIds.length ? `; added ${extraSkillIds.map((s) => this.#graph.name(s)).join(", ")}` : "";
+    return this.#replanAndSave(
+      { ...current, goal, gapOverrides },
+      `goal changed to ${describeGoal(goal, this.#graph)}${extras}`,
+    );
   }
 
   async rebuildPath(id: string): Promise<ProfileView> {

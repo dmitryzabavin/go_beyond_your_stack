@@ -72,7 +72,14 @@ const curated = CuratedNodesSchema.parse(await readJson("nodes.json"));
 const fresh = NewNodesSchema.parse(await readJson("nodes.new.json"));
 const requires = RequiresSchema.parse(await readJson("requires.json"));
 const related = RelatedSchema.parse(await readJson("related.survey.json"));
-const roles = z.array(RoleSchema).parse(await readJson("roles.json"));
+const roleAliases = z.record(z.string(), z.array(z.string().min(1))).parse(await readJson("roles.aliases.json"));
+const roles = z
+  .array(RoleSchema)
+  .parse(await readJson("roles.json"))
+  .map((r) => ({ ...r, aliases: roleAliases[r.id] ?? [] }));
+for (const id of Object.keys(roleAliases)) {
+  if (!roles.some((r) => r.id === id)) throw new Error(`roles.aliases.json: unknown role ${id}`);
+}
 
 const curatedById = new Map(curated.map((c) => [c.id, c]));
 const nodes: EnrichedNode[] = [

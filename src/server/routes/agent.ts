@@ -1,6 +1,6 @@
 import type { FastifyPluginAsyncZod } from "fastify-type-provider-zod";
 import { z } from "zod";
-import type { AgentService } from "../../agent/agent-service.ts";
+import { LLM_MODES, type AgentService } from "../../agent/agent-service.ts";
 import { NotFoundError } from "../../app/errors.ts";
 import type { ProfileService } from "../../app/profile-service.ts";
 import { StepNotFoundError } from "../../domain/progress.ts";
@@ -11,8 +11,7 @@ const IdParams = z.object({ id: z.string().min(1) });
 export const agentRoutes: FastifyPluginAsyncZod<{
   agent: AgentService;
   profiles: ProfileService;
-  demoControls: boolean;
-}> = async (app, { agent, profiles, demoControls }) => {
+}> = async (app, { agent, profiles }) => {
   app.post(
     "/agent/interpret-goal",
     { schema: { body: z.object({ text: z.string().trim().min(3).max(500) }) } },
@@ -43,13 +42,10 @@ export const agentRoutes: FastifyPluginAsyncZod<{
     },
   );
 
-  app.get("/agent/status", async () => ({ ...agent.status(), demoControls }));
+  app.get("/agent/status", async () => agent.status());
 
-  if (demoControls) {
-    app.put(
-      "/agent/mode",
-      { schema: { body: z.object({ mode: z.enum(["live", "simulated_outage"]) }) } },
-      async (req) => agent.setMode(req.body.mode),
-    );
-  }
+  // the LLM / Fallback switch: in "fallback" every feature answers from the graph without calling the model
+  app.put("/agent/mode", { schema: { body: z.object({ mode: z.enum(LLM_MODES) }) } }, async (req) =>
+    agent.setMode(req.body.mode),
+  );
 };

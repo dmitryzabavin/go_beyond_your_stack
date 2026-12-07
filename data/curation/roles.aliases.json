@@ -1,0 +1,19 @@
+{
+  "fullstack-developer": ["full-stack", "full stack", "fullstack", "full-stack dev", "fullstack developer", "full stack developer", "full-stack engineer"],
+  "backend-developer": ["back-end", "backend", "back end", "backend dev", "back-end dev", "backend developer", "backend engineer", "back-end engineer", "server-side developer"],
+  "frontend-developer": ["front-end", "frontend", "front end", "frontend dev", "front-end dev", "frontend developer", "frontend engineer", "front-end engineer", "UI developer"],
+  "mobile-developer": ["mobile dev", "iOS developer", "Android developer", "mobile engineer", "app developer"],
+  "devops-engineer": ["DevOps", "SRE", "site reliability engineer", "platform engineer", "release engineer"],
+  "cloud-engineer": ["cloud engineer", "cloud architect", "infrastructure engineer", "cloud infrastructure"],
+  "data-engineer": ["data engineering", "ETL developer", "big data engineer"],
+  "data-scientist": ["data science", "ML researcher"],
+  "ai-ml-engineer": ["ML engineer", "AI engineer", "machine learning engineer", "MLOps engineer", "LLM engineer", "AI/ML"],
+  "qa-engineer": ["QA", "QA engineer", "tester", "test engineer", "SDET", "quality assurance", "test automation engineer", "automation QA"],
+  "software-architect": ["architect", "solution architect", "solutions architect", "software architecture"],
+  "engineering-manager": ["engineering lead", "team lead", "head of engineering", "development manager"],
+  "project-manager": ["project management", "delivery manager", "scrum master", "IT project manager"],
+  "product-manager": ["product owner", "product management", "PO"],
+  "business-analyst": ["BA", "business analysis", "business analytics"],
+  "bi-analyst": ["BI", "business intelligence", "BI developer", "data analyst", "reporting analyst", "BI analytics"],
+  "systems-analyst": ["system analyst", "systems analysis", "system analysis", "IT analyst", "systems analytics"]
+}

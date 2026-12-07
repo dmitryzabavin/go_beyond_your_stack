@@ -92,6 +92,8 @@ export type RoleSkill = z.infer<typeof RoleSkillSchema>;
 export const RoleSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   name: z.string().min(1),
+  /** other names people use for the role ("BA", "SRE"); `data/curation/roles.aliases.json` */
+  aliases: z.array(z.string().min(1)).default([]),
   sources: z.array(z.string().min(1)).min(1),
   skills: z.array(RoleSkillSchema),
 });

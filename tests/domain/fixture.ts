@@ -35,6 +35,7 @@ export const fixtureGraph = (): SkillGraph => {
       {
         id: "frontend",
         name: "Front-end developer",
+        aliases: ["frontend"],
         sources: ["test"],
         skills: [
           { skillId: JS, weight: 0.9, sources: ["test"] },

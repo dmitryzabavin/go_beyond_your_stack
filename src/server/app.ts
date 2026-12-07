@@ -24,8 +24,6 @@ export interface AppDeps {
   graph: SkillGraph;
   profiles: ProfileService;
   agent: AgentService;
-  /** expose the "simulate LLM outage" switch (demo only) */
-  demoControls?: boolean;
   /** directory with the built web UI, served at / when present */
   webRoot?: string;
   logger?: boolean;
@@ -52,12 +50,7 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
 
   await app.register(catalogRoutes, { prefix: "/api", graph: deps.graph, agent: deps.agent });
   await app.register(profileRoutes, { prefix: "/api", profiles: deps.profiles });
-  await app.register(agentRoutes, {
-    prefix: "/api",
-    agent: deps.agent,
-    profiles: deps.profiles,
-    demoControls: deps.demoControls ?? false,
-  });
+  await app.register(agentRoutes, { prefix: "/api", agent: deps.agent, profiles: deps.profiles });
 
   if (deps.webRoot && existsSync(deps.webRoot)) {
     await app.register(fastifyStatic, { root: deps.webRoot });

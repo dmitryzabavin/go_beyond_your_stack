@@ -15,7 +15,9 @@ export type AgentResult<T> =
   | { data: T; source: "llm" }
   | { data: T; source: "fallback"; fallbackReason: FailureReason };
 
-export type LlmMode = "live" | "simulated_outage";
+/** "llm": call the model, fall back on failure; "fallback": never call it (user switch). */
+export const LLM_MODES = ["llm", "fallback"] as const;
+export type LlmMode = (typeof LLM_MODES)[number];
 
 export interface AgentStatus {
   configured: boolean;
@@ -28,10 +30,10 @@ type Log = (msg: string) => void;
 export class AgentService {
   readonly #graph: SkillGraph;
   readonly #llm: LlmClient;
-  readonly #outage = new UnavailableLlmClient("disabled");
+  readonly #switchedOff = new UnavailableLlmClient("disabled");
   readonly #log: Log;
   readonly #coachCache = new Map<string, CoachNote>();
-  #mode: LlmMode = "live";
+  #mode: LlmMode = "llm";
 
   constructor(graph: SkillGraph, llm: LlmClient, log: Log = () => {}) {
     this.#graph = graph;
@@ -45,7 +47,6 @@ export class AgentService {
 
   setMode(mode: LlmMode): AgentStatus {
     this.#mode = mode;
-    if (mode === "simulated_outage") this.#coachCache.clear(); // show the fallback, not a cached LLM answer
     return this.status();
   }
 
@@ -59,7 +60,7 @@ export class AgentService {
 
   async coach(profile: Profile, step: Step): Promise<AgentResult<CoachNote>> {
     const key = `${profile.id}:${step.skillId}:${step.targetGrade}:${profile.experienceYears}`;
-    const cached = this.#mode === "live" ? this.#coachCache.get(key) : undefined;
+    const cached = this.#mode === "llm" ? this.#coachCache.get(key) : undefined;
     if (cached) return { data: cached, source: "llm" };
     const result = await this.#run(
       "coach",
@@ -79,7 +80,7 @@ export class AgentService {
   }
 
   async #run<T>(task: string, withLlm: (llm: LlmClient) => Promise<T>, fallback: () => T): Promise<AgentResult<T>> {
-    const llm = this.#mode === "simulated_outage" ? this.#outage : this.#llm;
+    const llm = this.#mode === "fallback" ? this.#switchedOff : this.#llm;
     try {
       return { data: await withLlm(llm), source: "llm" };
     } catch (err) {

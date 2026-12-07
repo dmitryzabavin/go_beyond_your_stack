@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T12:07:50.868Z",
+  "generatedAt": "2026-12-07T14:37:25.804Z",
   "sources": [
     {
       "id": "starter",
@@ -3558,6 +3558,15 @@
     {
       "id": "fullstack-developer",
       "name": "Full-stack developer",
+      "aliases": [
+        "full-stack",
+        "full stack",
+        "fullstack",
+        "full-stack dev",
+        "fullstack developer",
+        "full stack developer",
+        "full-stack engineer"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -3785,6 +3794,17 @@
     {
       "id": "backend-developer",
       "name": "Back-end developer",
+      "aliases": [
+        "back-end",
+        "backend",
+        "back end",
+        "backend dev",
+        "back-end dev",
+        "backend developer",
+        "backend engineer",
+        "back-end engineer",
+        "server-side developer"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -3921,6 +3941,17 @@
     {
       "id": "frontend-developer",
       "name": "Front-end developer",
+      "aliases": [
+        "front-end",
+        "frontend",
+        "front end",
+        "frontend dev",
+        "front-end dev",
+        "frontend developer",
+        "frontend engineer",
+        "front-end engineer",
+        "UI developer"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -4036,6 +4067,13 @@
     {
       "id": "mobile-developer",
       "name": "Mobile developer",
+      "aliases": [
+        "mobile dev",
+        "iOS developer",
+        "Android developer",
+        "mobile engineer",
+        "app developer"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -4123,6 +4161,13 @@
     {
       "id": "devops-engineer",
       "name": "DevOps engineer",
+      "aliases": [
+        "DevOps",
+        "SRE",
+        "site reliability engineer",
+        "platform engineer",
+        "release engineer"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -4330,6 +4375,12 @@
     {
       "id": "cloud-engineer",
       "name": "Cloud infrastructure engineer",
+      "aliases": [
+        "cloud engineer",
+        "cloud architect",
+        "infrastructure engineer",
+        "cloud infrastructure"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -4495,6 +4546,11 @@
     {
       "id": "data-engineer",
       "name": "Data engineer",
+      "aliases": [
+        "data engineering",
+        "ETL developer",
+        "big data engineer"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -4632,6 +4688,10 @@
     {
       "id": "data-scientist",
       "name": "Data scientist",
+      "aliases": [
+        "data science",
+        "ML researcher"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -4740,6 +4800,14 @@
     {
       "id": "ai-ml-engineer",
       "name": "AI/ML engineer",
+      "aliases": [
+        "ML engineer",
+        "AI engineer",
+        "machine learning engineer",
+        "MLOps engineer",
+        "LLM engineer",
+        "AI/ML"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -4918,6 +4986,16 @@
     {
       "id": "qa-engineer",
       "name": "QA / test engineer",
+      "aliases": [
+        "QA",
+        "QA engineer",
+        "tester",
+        "test engineer",
+        "SDET",
+        "quality assurance",
+        "test automation engineer",
+        "automation QA"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -5026,6 +5104,12 @@
     {
       "id": "software-architect",
       "name": "Software architect",
+      "aliases": [
+        "architect",
+        "solution architect",
+        "solutions architect",
+        "software architecture"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -5274,6 +5358,12 @@
     {
       "id": "engineering-manager",
       "name": "Engineering manager",
+      "aliases": [
+        "engineering lead",
+        "team lead",
+        "head of engineering",
+        "development manager"
+      ],
       "sources": [
         "curated",
         "onet-31.0",
@@ -5413,6 +5503,12 @@
     {
       "id": "project-manager",
       "name": "Project manager",
+      "aliases": [
+        "project management",
+        "delivery manager",
+        "scrum master",
+        "IT project manager"
+      ],
       "sources": [
         "curated",
         "onet-31.0",
@@ -5524,6 +5620,11 @@
     {
       "id": "product-manager",
       "name": "Product manager",
+      "aliases": [
+        "product owner",
+        "product management",
+        "PO"
+      ],
       "sources": [
         "curated",
         "so-survey-2025"
@@ -5612,6 +5713,11 @@
     {
       "id": "business-analyst",
       "name": "Business analyst",
+      "aliases": [
+        "BA",
+        "business analysis",
+        "business analytics"
+      ],
       "sources": [
         "curated",
         "onet-31.0",
@@ -5717,6 +5823,14 @@
     {
       "id": "bi-analyst",
       "name": "BI analyst",
+      "aliases": [
+        "BI",
+        "business intelligence",
+        "BI developer",
+        "data analyst",
+        "reporting analyst",
+        "BI analytics"
+      ],
       "sources": [
         "curated",
         "onet-31.0",
@@ -5803,6 +5917,13 @@
     {
       "id": "systems-analyst",
       "name": "Systems analyst",
+      "aliases": [
+        "system analyst",
+        "systems analysis",
+        "system analysis",
+        "IT analyst",
+        "systems analytics"
+      ],
       "sources": [
         "curated",
         "onet-31.0"
