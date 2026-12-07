@@ -1,0 +1,88 @@
+# Skill graph enrichment strategy
+
+The starter `skills.json` is our starting point for gap analysis. On its own it is too thin to build a learning path from. This document describes how we enrich it, where the data comes from, and in which order we do the work.
+
+Related decisions: D4 (enrichment as a separate layer with provenance), D5 (`requires` edges from an LLM with human review). See [`.worklog/README.md`](../.worklog/README.md).
+
+## 1. What we start from
+
+`data/skills.json` is a copy of the starter file and is never edited by hand or by scripts.
+
+- Format: a flat JSON array of `{ id: number, name: string, parent_id: number | null }`.
+- 100 nodes, 60 `parent_id` links, 40 roots (20 of them have no children), max depth 2.
+- No dangling parents, but some parents appear later in the array than their children (MS 365 → Power Platform), so links are resolved after the whole array is read.
+
+What is missing:
+
+- **No prerequisite edges.** `parent_id` is a taxonomy ("belongs to"), not "learn first". Some links don't work as prerequisites at all: Kotlin → Android, Jest → JavaScript.
+- **No goals.** Nothing maps a role ("back-end developer") or a stack to a set of skills.
+- **No levels, no effort estimates, no descriptions.**
+- **No synonyms.** External sources say "Go", "React", "Amazon Web Services (AWS)". The graph says "Golang", "React.js", "AWS".
+
+## 2. Principle: an overlay with provenance
+
+- The base graph stays as it is. Enrichment lives in `data/graph.enriched.json`, an overlay built by offline scripts.
+- Every node attribute, edge and role profile records its `source`. Judges and users can tell a fact from the starter, from survey data or from an LLM apart.
+- The app loads base + overlay. Without the overlay it still runs on the plain tree, with degraded gap analysis.
+- LLM calls happen **only at build time**, are validated with zod, and are cached in `data/cache/llm/`. The cache is committed, so the build can be repeated without an API key and gives the same result.
+
+## 3. Sources
+
+| Source | What it gives us | License / access | Use |
+|---|---|---|---|
+| Stack Overflow Developer Survey | Technologies people in each role (`DevType`) work with, and which technologies are used together | ODbL 1.0, CSV download | **Primary**: role profiles, `related` edges |
+| O\*NET Technology Skills | Technologies per occupation (US) | CC BY 4.0, download | Optional: cross-check role profiles |
+| Wikidata | Synonyms, short descriptions, type of thing | CC0, SPARQL / API | Optional: descriptions |
+| ESCO | EU taxonomy of occupations and skills | Free, large | Only if time is left. IT technologies are coarse there |
+| roadmap.sh | Learning orders | License forbids reuse of content | Inspiration for us only, **not** data |
+| Job postings (HN "Who is hiring", Kaggle) | Skill frequency in live demand | Scraping cost, mixed licenses | Extension, if time is left |
+| DeepSeek (LLM) | Categories, synonyms, prerequisites, levels | Our own API key | Drafts that pass validation and human review |
+
+Raw downloads go to `data/raw/` (git-ignored). Only aggregated results are committed. Survey-derived data keeps ODbL attribution in `sources` and in the README.
+
+## 4. Enrichment layers
+
+1. **Normalization.** Each node gets a `category` (`language | framework | library | database | cloud | devops-tool | tool | practice | domain`) and `aliases`. We use the aliases to match names from external sources to our IDs.
+2. **Edge types.**
+   - `taxonomy`: the original `parent_id`, unchanged.
+   - `requires`: a hard prerequisite (`from` needs `to` first): TypeScript → JavaScript, Next.js → React.js. Must form a DAG.
+   - `related`: a soft, weighted link from survey co-usage (Jaccard).
+3. **Goal profiles.** Role → skills with weights, from survey `DevType` × technologies. This is what gap analysis starts from.
+4. **Levels and effort.** Level descriptions 1–4 and an hour estimate per skill (LLM, cached, reviewed).
+5. **New nodes (limited).** Only when a role profile needs a skill the graph lacks. Marked `origin: "survey" | "llm"`.
+
+## 5. Overlay schema
+
+```ts
+{
+  version, generatedAt,
+  sources: [{ id, name, url, license }],
+  nodes:   [{ id, name, category, aliases: string[], origin: "base" | "survey" | "llm" }],
+  edges:   [{ from, to, type: "taxonomy" | "requires" | "related", weight?, confidence?, source }],
+  roles:   [{ id, name, source, skills: [{ skillId, weight }] }]
+}
+```
+
+## 6. Pipeline
+
+| Script | Input | Output (committed) |
+|---|---|---|
+| `npm run enrich:aliases` | `skills.json`, LLM | `data/curation/nodes.draft.json` → reviewed into `data/curation/nodes.json` |
+| `npm run enrich:survey` | SO survey CSV, `nodes.json` | `data/curation/roles.survey.json`, `data/curation/related.survey.json` |
+| `npm run enrich:requires` | `nodes.json`, LLM, `requires.overrides.json` | `data/curation/requires.json`, `docs/reports/requires-review.md` |
+| `npm run enrich:build` | all of the above | `data/graph.enriched.json` (validated by schema) |
+
+Checks on every build: all IDs exist, every edge has a `source`, `requires` has no cycles. If a cycle appears, the edge with the lowest confidence is dropped and the drop is reported.
+
+## 7. Stages
+
+| # | Stage | Estimate | Status |
+|---|---|---|---|
+| 0 | Project skeleton, graph loader, overlay schema, LLM client with cache | 1 h | [ ] |
+| 1 | Categories and aliases (LLM draft + review, matched to survey vocabulary) | 1 h | [ ] |
+| 2 | SO survey: role profiles and `related` edges | 2 h | [ ] |
+| 3 | `requires` edges + cycle check (LLM + review) | 1–1.5 h | [ ] |
+| 4 | Levels and hours (LLM, cached) | 1 h | [ ] |
+| 5 | O\*NET cross-check of role profiles | 1 h, optional | [ ] |
+
+Stages 0–3 are the minimum. Stages 4–5 depend on time left after the app, the agent feature and the demo video.

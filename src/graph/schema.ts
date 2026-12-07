@@ -1,0 +1,107 @@
+import { z } from "zod";
+
+/** One entry of the starter `skills.json`. */
+export const BaseSkillSchema = z.object({
+  id: z.number().int().positive(),
+  name: z.string().min(1),
+  parent_id: z.number().int().positive().nullable(),
+});
+export const BaseSkillsSchema = z.array(BaseSkillSchema);
+export type BaseSkill = z.infer<typeof BaseSkillSchema>;
+
+export const CATEGORIES = [
+  "language",
+  "framework",
+  "library",
+  "database",
+  "cloud",
+  "devops-tool",
+  "tool",
+  "practice",
+  "domain",
+] as const;
+export const CategorySchema = z.enum(CATEGORIES);
+export type Category = z.infer<typeof CategorySchema>;
+
+export const NodeOriginSchema = z.enum(["base", "survey", "llm"]);
+
+export const EnrichedNodeSchema = z.object({
+  id: z.number().int().positive(),
+  name: z.string().min(1),
+  category: CategorySchema,
+  aliases: z.array(z.string().min(1)),
+  origin: NodeOriginSchema,
+});
+export type EnrichedNode = z.infer<typeof EnrichedNodeSchema>;
+
+export const EdgeTypeSchema = z.enum(["taxonomy", "requires", "related"]);
+export type EdgeType = z.infer<typeof EdgeTypeSchema>;
+
+/**
+ * Directed edge. Semantics by type:
+ * - taxonomy: `from` is a child of `to` (original parent_id)
+ * - requires: `from` needs `to` learned first
+ * - related:  undirected; stored once with from < to
+ */
+export const EdgeSchema = z.object({
+  from: z.number().int().positive(),
+  to: z.number().int().positive(),
+  type: EdgeTypeSchema,
+  weight: z.number().min(0).max(1).optional(),
+  confidence: z.number().min(0).max(1).optional(),
+  source: z.string().min(1),
+});
+export type Edge = z.infer<typeof EdgeSchema>;
+
+export const RoleSkillSchema = z.object({
+  skillId: z.number().int().positive(),
+  weight: z.number().min(0).max(1),
+});
+
+export const RoleSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  name: z.string().min(1),
+  source: z.string().min(1),
+  skills: z.array(RoleSkillSchema),
+});
+export type Role = z.infer<typeof RoleSchema>;
+
+export const SourceSchema = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1),
+  url: z.url(),
+  license: z.string().min(1),
+});
+export type Source = z.infer<typeof SourceSchema>;
+
+export const EnrichedGraphSchema = z
+  .object({
+    version: z.literal(1),
+    generatedAt: z.iso.datetime(),
+    sources: z.array(SourceSchema),
+    nodes: z.array(EnrichedNodeSchema),
+    edges: z.array(EdgeSchema),
+    roles: z.array(RoleSchema),
+  })
+  .superRefine((g, ctx) => {
+    const ids = new Set(g.nodes.map((n) => n.id));
+    const sourceIds = new Set([...g.sources.map((s) => s.id), "starter"]);
+    g.edges.forEach((e, i) => {
+      for (const end of [e.from, e.to]) {
+        if (!ids.has(end)) {
+          ctx.addIssue({ code: "custom", path: ["edges", i], message: `unknown node ${end}` });
+        }
+      }
+      if (!sourceIds.has(e.source)) {
+        ctx.addIssue({ code: "custom", path: ["edges", i, "source"], message: `unknown source ${e.source}` });
+      }
+    });
+    g.roles.forEach((r, i) =>
+      r.skills.forEach((s, j) => {
+        if (!ids.has(s.skillId)) {
+          ctx.addIssue({ code: "custom", path: ["roles", i, "skills", j], message: `unknown node ${s.skillId}` });
+        }
+      }),
+    );
+  });
+export type EnrichedGraph = z.infer<typeof EnrichedGraphSchema>;
