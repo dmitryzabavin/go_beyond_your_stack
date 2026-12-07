@@ -31,7 +31,7 @@ What is missing:
 | Source | What it gives us | License / access | Use |
 |---|---|---|---|
 | Stack Overflow Developer Survey 2025 ([CSV](https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2025/results.csv), 49,191 respondents) | Technologies people in each role (`DevType`) work with, and which technologies are used together | ODbL 1.0 (contents DbCL 1.0) | **Primary**: role profiles, `related` edges |
-| O*NET Technology Skills | Technologies per occupation (US) | CC BY 4.0, download | Optional: cross-check role profiles |
+| O\*NET Technology Skills | Technologies per occupation (US) | CC BY 4.0, download | Optional: cross-check role profiles |
 | Wikidata | Synonyms, short descriptions, type of thing | CC0, SPARQL / API | Optional: descriptions |
 | ESCO | EU taxonomy of occupations and skills | Free, large | Only if time is left. IT technologies are coarse there |
 | roadmap.sh | Learning orders | License forbids reuse of content | Inspiration for us only, **not** data |
@@ -50,7 +50,7 @@ Stage 1 review (draft → `nodes.json`, 25 nodes changed): the LLM over-mapped t
 
 - 32,292 of 49,191 respondents answered at least one technology question that maps to our nodes; the rest are ignored.
 - **Role profile:** for each role, `support` = share of its respondents who use the skill, `lift` = support / share among all respondents. A skill is kept if `support ≥ 0.2 and lift ≥ 1.1`, or `support ≥ 0.5` (universal skills such as Git).
-- **Bias of non-developer roles:** managers and analysts who answer a developer survey are coders more often than the real population, so for them the `support ≥ 0.5` shortcut is off (`specificOnly`). Otherwise a project manager "needs" HTML/CSS with lift < 1. Their survey profiles are small (n = 143–806) and are used as a cross-check next to O*NET.
+- **Bias of non-developer roles:** managers and analysts who answer a developer survey are coders more often than the real population, so for them the `support ≥ 0.5` shortcut is off (`specificOnly`). Otherwise a project manager "needs" HTML/CSS with lift < 1. Their survey profiles are small (n = 143–806) and are used as a cross-check next to O\*NET.
 - **Related edges:** Jaccard ≥ 0.1 **and** pair lift ≥ 1.3, top 5 per node. Jaccard alone ranked "X — Git" first for every X just because Git is everywhere; the lift filter removes such pairs. Pairs linked by construction (a shared survey term, e.g. HTML–CSS) or by the taxonomy are excluded. Result: 204 edges over 59 nodes (e.g. RAG–LangChain lift 9.8, Laravel–Vue.js, Kotlin–Spring Boot).
 
 One survey term can map to several nodes (`HTML/CSS` → HTML, CSS), and names differ (`Go` → Golang). Stage 1 therefore records exact `surveyTerms` per node, separate from general `aliases`.
@@ -71,11 +71,11 @@ One survey term can map to several nodes (`HTML/CSS` → HTML, CSS), and names d
    | Data engineer, data scientist, AI/ML engineer | SO survey | |
    | QA / test engineer, software architect | SO survey | |
    | Engineering manager | SO survey | technology part only |
-   | Project manager, product manager | SO survey + O*NET | survey has no PM/Agile terms, O*NET adds them |
-   | Business analyst, BI analyst | O*NET + SO "Data or business analyst" | survey has no Power BI / Tableau |
-   | Systems analyst | O*NET + new nodes | not in the survey at all |
+   | Project manager, product manager | SO survey + O\*NET | survey has no PM/Agile terms, O\*NET adds them |
+   | Business analyst, BI analyst | O\*NET + SO "Data or business analyst" | survey has no Power BI / Tableau |
+   | Systems analyst | O\*NET + new nodes | not in the survey at all |
 
-   The survey only asks about technologies, so non-developer profiles from it are one-sided. O*NET (technology skills per occupation) fills the tool side. The analyst core (requirements, process and system modelling) is not in the starter graph at all, so we add a few nodes (layer 5).
+   The survey only asks about technologies, so non-developer profiles from it are one-sided. O\*NET (technology skills per occupation) fills the tool side. The analyst core (requirements, process and system modelling) is not in the starter graph at all, so we add a few nodes (layer 5).
 4. **Levels and effort.** Level descriptions 1–4 and an hour estimate per skill (LLM, cached, reviewed).
 5. **New nodes (limited).** Only when a role profile needs a skill the graph lacks. Marked `origin: "survey" | "llm"`. Planned: Requirements Engineering, Business Process Modeling, BPMN, UML, User Stories, for the analyst roles.
 
@@ -110,7 +110,7 @@ Checks on every build: all IDs exist, every edge has a `source`, `requires` has 
 | 0 | Project skeleton, graph loader, overlay schema, LLM client with cache | 1 h | [x] |
 | 1 | Categories and aliases (LLM draft + review, matched to survey vocabulary) | 1 h | [x] |
 | 2 | SO survey: role profiles (developer + manager/analyst roles) and `related` edges | 2 h | [x] |
-| 2b | O*NET: analyst and manager role profiles; new analyst nodes | 1–1.5 h | [ ] |
+| 2b | O\*NET: analyst and manager role profiles; new analyst nodes | 1–1.5 h | [ ] |
 | 3 | `requires` edges + cycle check (LLM + review), including new nodes | 1–1.5 h | [ ] |
 | 4 | Levels and hours (LLM, cached) | 1 h | [ ] |
 

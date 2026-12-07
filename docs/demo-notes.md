@@ -32,10 +32,10 @@ One persona, one goal change. This keeps the video short and shows replanning.
 - **Real data, not guesses.** Role profiles come from the Stack Overflow Developer Survey 2025 (49,191 respondents, ODbL), not from an LLM's opinion.
 - **Validated LLM output.** In stage 1 the LLM invented a survey term ("Figma", absent from the 2025 survey); the script rejected it automatically. Good 5-second example of why every LLM output is validated.
 - **Human in the loop.** The LLM draft was reviewed: 25 of 100 nodes corrected (e.g. Jira ≠ Project Management skill; GitHub user ⇒ Git).
-- **Beyond developers.** Analyst and manager roles via O*NET and a few new nodes (requirements, BPMN, UML), because the survey has no systems analyst.
+- **Beyond developers.** Analyst and manager roles via O\*NET and a few new nodes (requirements, BPMN, UML), because the survey has no systems analyst.
 - **Reproducible build.** LLM responses are cached and committed; the enrichment builds without an API key.
 - **Statistics that resist obvious traps.** First run: every role "needed" Git and HTML, and every skill's closest neighbour was Git. Lift (how much more often than average) fixed both. Also: managers in a developer survey are biased towards coders, so their profiles use only role-specific skills.
-- **Choosing the right signal in O*NET.** O*NET's "Hot Technology" flag is market-wide (a systems analyst "needs" Photoshop); the per-occupation "In Demand" flag gives a short, credible list. We use the latter.
+- **Choosing the right signal in O\*NET.** O\*NET's "Hot Technology" flag is market-wide (a systems analyst "needs" Photoshop); the per-occupation "In Demand" flag gives a short, credible list. We use the latter.
 - **Any LLM provider.** `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`: switch providers without code changes.
 
 ## To prepare before recording
