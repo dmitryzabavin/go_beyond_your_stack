@@ -93,6 +93,18 @@ git log --oneline -- .worklog/README.md
 - **Commits:** —
 - **Looking back:** —
 
+### D7. Survey statistics: support + lift for roles, Jaccard + lift for related skills
+
+- **When:** day 4
+- **Area:** data
+- **Context:** turning 49k survey answers into role profiles and "related skill" edges. First run: every role got Git/HTML/JavaScript, and the top related pairs were "X — Git".
+- **Options considered:** raw share per role; share + lift; Jaccard only for co-usage; Jaccard + lift; PMI.
+- **Choice:** role profile = support ≥ 0.2 and lift ≥ 1.1, or support ≥ 0.5 for universal skills; that shortcut is off for manager/analyst roles (respondent bias). Related = Jaccard ≥ 0.1 and pair lift ≥ 1.3, top 5 per node. Pure functions in `src/graph/survey-stats.ts`, unit-tested.
+- **Why:** lift separates "typical for this role" from "typical for everyone". Keeping the support ≥ 0.5 shortcut keeps Git in developer profiles, where it belongs. Trade-off: thresholds are hand-picked after looking at the output, and small roles (n ≈ 150–250) are noisy.
+- **Agent's role:** the agent ran the first version, spotted both problems in its own output and proposed the fixes; I asked for analyst/manager roles to be covered, which exposed the bias.
+- **Commits:** —
+- **Looking back:** —
+
 ## Anything else
 
 Optional: known limitations, shortcuts you took because of the five-day window, or what you'd build next.

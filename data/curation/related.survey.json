@@ -1,0 +1,2057 @@
+{
+  "source": {
+    "id": "so-survey-2025",
+    "name": "Stack Overflow Developer Survey 2025",
+    "url": "https://survey.stackoverflow.co/",
+    "license": "ODbL 1.0 (contents: DbCL 1.0)"
+  },
+  "method": {
+    "metric": "jaccard",
+    "minJaccard": 0.1,
+    "minLift": 1.3,
+    "topPerNode": 5,
+    "excluded": "pairs sharing a survey term or a taxonomy link"
+  },
+  "edges": [
+    {
+      "from": 7,
+      "to": 21,
+      "jaccard": 0.736,
+      "lift": 1.347,
+      "names": [
+        "JavaScript",
+        "HTML"
+      ]
+    },
+    {
+      "from": 7,
+      "to": 22,
+      "jaccard": 0.736,
+      "lift": 1.347,
+      "names": [
+        "JavaScript",
+        "CSS"
+      ]
+    },
+    {
+      "from": 91,
+      "to": 156,
+      "jaccard": 0.599,
+      "lift": 3.404,
+      "names": [
+        "C#",
+        ".NET Core"
+      ]
+    },
+    {
+      "from": 26,
+      "to": 33,
+      "jaccard": 0.597,
+      "lift": 1.558,
+      "names": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 33,
+      "jaccard": 0.557,
+      "lift": 1.32,
+      "names": [
+        "Docker",
+        "Node.js"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 505,
+      "jaccard": 0.505,
+      "lift": 1.361,
+      "names": [
+        "Docker",
+        "NoSQL"
+      ]
+    },
+    {
+      "from": 21,
+      "to": 26,
+      "jaccard": 0.503,
+      "lift": 1.329,
+      "names": [
+        "HTML",
+        "TypeScript"
+      ]
+    },
+    {
+      "from": 22,
+      "to": 26,
+      "jaccard": 0.503,
+      "lift": 1.329,
+      "names": [
+        "CSS",
+        "TypeScript"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "jaccard": 0.502,
+      "lift": 1.362,
+      "names": [
+        "Docker",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "from": 33,
+      "to": 505,
+      "jaccard": 0.498,
+      "lift": 1.341,
+      "names": [
+        "Node.js",
+        "NoSQL"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 33,
+      "jaccard": 0.497,
+      "lift": 1.621,
+      "names": [
+        "React.js",
+        "Node.js"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 26,
+      "jaccard": 0.487,
+      "lift": 1.762,
+      "names": [
+        "React.js",
+        "TypeScript"
+      ]
+    },
+    {
+      "from": 14,
+      "to": 505,
+      "jaccard": 0.48,
+      "lift": 1.435,
+      "names": [
+        "PostgreSQL",
+        "NoSQL"
+      ]
+    },
+    {
+      "from": 68,
+      "to": 104,
+      "jaccard": 0.452,
+      "lift": 2.688,
+      "names": [
+        "MSSQL",
+        ".NET"
+      ]
+    },
+    {
+      "from": 68,
+      "to": 91,
+      "jaccard": 0.438,
+      "lift": 2.362,
+      "names": [
+        "MSSQL",
+        "C#"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 17,
+      "jaccard": 0.429,
+      "lift": 1.431,
+      "names": [
+        "Docker",
+        "AWS"
+      ]
+    },
+    {
+      "from": 68,
+      "to": 156,
+      "jaccard": 0.422,
+      "lift": 2.83,
+      "names": [
+        "MSSQL",
+        ".NET Core"
+      ]
+    },
+    {
+      "from": 26,
+      "to": 505,
+      "jaccard": 0.418,
+      "lift": 1.335,
+      "names": [
+        "TypeScript",
+        "NoSQL"
+      ]
+    },
+    {
+      "from": 5,
+      "to": 505,
+      "jaccard": 0.399,
+      "lift": 1.378,
+      "names": [
+        "MySQL",
+        "NoSQL"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 21,
+      "jaccard": 0.391,
+      "lift": 1.318,
+      "names": [
+        "React.js",
+        "HTML"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 22,
+      "jaccard": 0.391,
+      "lift": 1.318,
+      "names": [
+        "React.js",
+        "CSS"
+      ]
+    },
+    {
+      "from": 14,
+      "to": 17,
+      "jaccard": 0.383,
+      "lift": 1.422,
+      "names": [
+        "PostgreSQL",
+        "AWS"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 113,
+      "jaccard": 0.381,
+      "lift": 2.647,
+      "names": [
+        "React.js",
+        "Next.js"
+      ]
+    },
+    {
+      "from": 17,
+      "to": 33,
+      "jaccard": 0.38,
+      "lift": 1.307,
+      "names": [
+        "AWS",
+        "Node.js"
+      ]
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "jaccard": 0.378,
+      "lift": 2.069,
+      "names": [
+        "PHP",
+        "MySQL"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 88,
+      "jaccard": 0.358,
+      "lift": 1.706,
+      "names": [
+        "Docker",
+        "Kubernetes"
+      ]
+    },
+    {
+      "from": 17,
+      "to": 225,
+      "jaccard": 0.352,
+      "lift": 1.361,
+      "names": [
+        "AWS",
+        "Jira"
+      ]
+    },
+    {
+      "from": 68,
+      "to": 103,
+      "jaccard": 0.35,
+      "lift": 2.324,
+      "names": [
+        "MSSQL",
+        "Azure"
+      ]
+    },
+    {
+      "from": 14,
+      "to": 277,
+      "jaccard": 0.348,
+      "lift": 1.423,
+      "names": [
+        "PostgreSQL",
+        "SQLite"
+      ]
+    },
+    {
+      "from": 14,
+      "to": 19,
+      "jaccard": 0.343,
+      "lift": 1.697,
+      "names": [
+        "PostgreSQL",
+        "Redis"
+      ]
+    },
+    {
+      "from": 26,
+      "to": 1159,
+      "jaccard": 0.343,
+      "lift": 1.924,
+      "names": [
+        "TypeScript",
+        "Vite"
+      ]
+    },
+    {
+      "from": 5,
+      "to": 277,
+      "jaccard": 0.34,
+      "lift": 1.504,
+      "names": [
+        "MySQL",
+        "SQLite"
+      ]
+    },
+    {
+      "from": 33,
+      "to": 1159,
+      "jaccard": 0.34,
+      "lift": 1.784,
+      "names": [
+        "Node.js",
+        "Vite"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 1159,
+      "jaccard": 0.338,
+      "lift": 2.084,
+      "names": [
+        "React.js",
+        "Vite"
+      ]
+    },
+    {
+      "from": 103,
+      "to": 104,
+      "jaccard": 0.338,
+      "lift": 2.369,
+      "names": [
+        "Azure",
+        ".NET"
+      ]
+    },
+    {
+      "from": 104,
+      "to": 1491,
+      "jaccard": 0.334,
+      "lift": 2.753,
+      "names": [
+        ".NET",
+        "Azure DevOps"
+      ]
+    },
+    {
+      "from": 156,
+      "to": 1491,
+      "jaccard": 0.334,
+      "lift": 2.977,
+      "names": [
+        ".NET Core",
+        "Azure DevOps"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 19,
+      "jaccard": 0.325,
+      "lift": 1.538,
+      "names": [
+        "Docker",
+        "Redis"
+      ]
+    },
+    {
+      "from": 103,
+      "to": 156,
+      "jaccard": 0.318,
+      "lift": 2.484,
+      "names": [
+        "Azure",
+        ".NET Core"
+      ]
+    },
+    {
+      "from": 277,
+      "to": 505,
+      "jaccard": 0.316,
+      "lift": 1.32,
+      "names": [
+        "SQLite",
+        "NoSQL"
+      ]
+    },
+    {
+      "from": 68,
+      "to": 1491,
+      "jaccard": 0.315,
+      "lift": 2.529,
+      "names": [
+        "MSSQL",
+        "Azure DevOps"
+      ]
+    },
+    {
+      "from": 88,
+      "to": 152,
+      "jaccard": 0.31,
+      "lift": 2.851,
+      "names": [
+        "Kubernetes",
+        "Terraform"
+      ]
+    },
+    {
+      "from": 91,
+      "to": 103,
+      "jaccard": 0.307,
+      "lift": 1.998,
+      "names": [
+        "C#",
+        "Azure"
+      ]
+    },
+    {
+      "from": 91,
+      "to": 1491,
+      "jaccard": 0.306,
+      "lift": 2.366,
+      "names": [
+        "C#",
+        "Azure DevOps"
+      ]
+    },
+    {
+      "from": 88,
+      "to": 505,
+      "jaccard": 0.304,
+      "lift": 1.591,
+      "names": [
+        "Kubernetes",
+        "NoSQL"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 17,
+      "jaccard": 0.302,
+      "lift": 1.383,
+      "names": [
+        "React.js",
+        "AWS"
+      ]
+    },
+    {
+      "from": 49,
+      "to": 113,
+      "jaccard": 0.296,
+      "lift": 3.065,
+      "names": [
+        "Express.js",
+        "Next.js"
+      ]
+    },
+    {
+      "from": 14,
+      "to": 88,
+      "jaccard": 0.295,
+      "lift": 1.556,
+      "names": [
+        "PostgreSQL",
+        "Kubernetes"
+      ]
+    },
+    {
+      "from": 17,
+      "to": 19,
+      "jaccard": 0.295,
+      "lift": 1.67,
+      "names": [
+        "AWS",
+        "Redis"
+      ]
+    },
+    {
+      "from": 113,
+      "to": 129,
+      "jaccard": 0.295,
+      "lift": 3.074,
+      "names": [
+        "Next.js",
+        "Tailwind"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 49,
+      "jaccard": 0.294,
+      "lift": 2.253,
+      "names": [
+        "React.js",
+        "Express.js"
+      ]
+    },
+    {
+      "from": 19,
+      "to": 33,
+      "jaccard": 0.293,
+      "lift": 1.415,
+      "names": [
+        "Redis",
+        "Node.js"
+      ]
+    },
+    {
+      "from": 17,
+      "to": 88,
+      "jaccard": 0.287,
+      "lift": 1.681,
+      "names": [
+        "AWS",
+        "Kubernetes"
+      ]
+    },
+    {
+      "from": 19,
+      "to": 88,
+      "jaccard": 0.282,
+      "lift": 1.988,
+      "names": [
+        "Redis",
+        "Kubernetes"
+      ]
+    },
+    {
+      "from": 129,
+      "to": 1159,
+      "jaccard": 0.281,
+      "lift": 2.662,
+      "names": [
+        "Tailwind",
+        "Vite"
+      ]
+    },
+    {
+      "from": 26,
+      "to": 113,
+      "jaccard": 0.279,
+      "lift": 1.938,
+      "names": [
+        "TypeScript",
+        "Next.js"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 1159,
+      "jaccard": 0.274,
+      "lift": 1.518,
+      "names": [
+        "Docker",
+        "Vite"
+      ]
+    },
+    {
+      "from": 1,
+      "to": 23,
+      "jaccard": 0.273,
+      "lift": 2.307,
+      "names": [
+        "PHP",
+        "jQuery"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 1574,
+      "jaccard": 0.272,
+      "lift": 1.321,
+      "names": [
+        "Docker",
+        "AI Engineering"
+      ]
+    },
+    {
+      "from": 88,
+      "to": 225,
+      "jaccard": 0.271,
+      "lift": 1.476,
+      "names": [
+        "Kubernetes",
+        "Jira"
+      ]
+    },
+    {
+      "from": 1,
+      "to": 21,
+      "jaccard": 0.268,
+      "lift": 1.385,
+      "names": [
+        "PHP",
+        "HTML"
+      ]
+    },
+    {
+      "from": 1,
+      "to": 22,
+      "jaccard": 0.268,
+      "lift": 1.385,
+      "names": [
+        "PHP",
+        "CSS"
+      ]
+    },
+    {
+      "from": 133,
+      "to": 139,
+      "jaccard": 0.267,
+      "lift": 2.795,
+      "names": [
+        "Google Cloud",
+        "Firebase"
+      ]
+    },
+    {
+      "from": 58,
+      "to": 430,
+      "jaccard": 0.266,
+      "lift": 3.934,
+      "names": [
+        "Flask",
+        "FastAPI"
+      ]
+    },
+    {
+      "from": 17,
+      "to": 133,
+      "jaccard": 0.265,
+      "lift": 1.654,
+      "names": [
+        "AWS",
+        "Google Cloud"
+      ]
+    },
+    {
+      "from": 133,
+      "to": 505,
+      "jaccard": 0.265,
+      "lift": 1.502,
+      "names": [
+        "Google Cloud",
+        "NoSQL"
+      ]
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "jaccard": 0.264,
+      "lift": 1.349,
+      "names": [
+        "PHP",
+        "JavaScript"
+      ]
+    },
+    {
+      "from": 5,
+      "to": 19,
+      "jaccard": 0.263,
+      "lift": 1.467,
+      "names": [
+        "MySQL",
+        "Redis"
+      ]
+    },
+    {
+      "from": 7,
+      "to": 1159,
+      "jaccard": 0.263,
+      "lift": 1.4,
+      "names": [
+        "JavaScript",
+        "Vite"
+      ]
+    },
+    {
+      "from": 21,
+      "to": 1159,
+      "jaccard": 0.262,
+      "lift": 1.42,
+      "names": [
+        "HTML",
+        "Vite"
+      ]
+    },
+    {
+      "from": 22,
+      "to": 1159,
+      "jaccard": 0.262,
+      "lift": 1.42,
+      "names": [
+        "CSS",
+        "Vite"
+      ]
+    },
+    {
+      "from": 5,
+      "to": 12,
+      "jaccard": 0.26,
+      "lift": 1.606,
+      "names": [
+        "MySQL",
+        "MongoDB"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 129,
+      "jaccard": 0.26,
+      "lift": 2.064,
+      "names": [
+        "React.js",
+        "Tailwind"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 204,
+      "jaccard": 0.259,
+      "lift": 1.538,
+      "names": [
+        "Docker",
+        "Linux"
+      ]
+    },
+    {
+      "from": 26,
+      "to": 49,
+      "jaccard": 0.258,
+      "lift": 1.886,
+      "names": [
+        "TypeScript",
+        "Express.js"
+      ]
+    },
+    {
+      "from": 12,
+      "to": 33,
+      "jaccard": 0.257,
+      "lift": 1.431,
+      "names": [
+        "MongoDB",
+        "Node.js"
+      ]
+    },
+    {
+      "from": 12,
+      "to": 49,
+      "jaccard": 0.257,
+      "lift": 2.458,
+      "names": [
+        "MongoDB",
+        "Express.js"
+      ]
+    },
+    {
+      "from": 49,
+      "to": 1159,
+      "jaccard": 0.256,
+      "lift": 2.453,
+      "names": [
+        "Express.js",
+        "Vite"
+      ]
+    },
+    {
+      "from": 1,
+      "to": 92,
+      "jaccard": 0.254,
+      "lift": 1.345,
+      "names": [
+        "PHP",
+        "SQL"
+      ]
+    },
+    {
+      "from": 10,
+      "to": 1159,
+      "jaccard": 0.254,
+      "lift": 2.628,
+      "names": [
+        "Vue.js",
+        "Vite"
+      ]
+    },
+    {
+      "from": 17,
+      "to": 152,
+      "jaccard": 0.254,
+      "lift": 2.095,
+      "names": [
+        "AWS",
+        "Terraform"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 133,
+      "jaccard": 0.251,
+      "lift": 1.372,
+      "names": [
+        "Docker",
+        "Google Cloud"
+      ]
+    },
+    {
+      "from": 505,
+      "to": 1574,
+      "jaccard": 0.251,
+      "lift": 1.307,
+      "names": [
+        "NoSQL",
+        "AI Engineering"
+      ]
+    },
+    {
+      "from": 97,
+      "to": 204,
+      "jaccard": 0.25,
+      "lift": 1.541,
+      "names": [
+        "Bash",
+        "Linux"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 12,
+      "jaccard": 0.249,
+      "lift": 1.632,
+      "names": [
+        "React.js",
+        "MongoDB"
+      ]
+    },
+    {
+      "from": 5,
+      "to": 23,
+      "jaccard": 0.246,
+      "lift": 1.668,
+      "names": [
+        "MySQL",
+        "jQuery"
+      ]
+    },
+    {
+      "from": 19,
+      "to": 277,
+      "jaccard": 0.246,
+      "lift": 1.524,
+      "names": [
+        "Redis",
+        "SQLite"
+      ]
+    },
+    {
+      "from": 57,
+      "to": 58,
+      "jaccard": 0.246,
+      "lift": 4.015,
+      "names": [
+        "Django",
+        "Flask"
+      ]
+    },
+    {
+      "from": 1319,
+      "to": 1336,
+      "jaccard": 0.245,
+      "lift": 3.898,
+      "names": [
+        "RAG",
+        "AI"
+      ]
+    },
+    {
+      "from": 12,
+      "to": 14,
+      "jaccard": 0.242,
+      "lift": 1.438,
+      "names": [
+        "MongoDB",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "from": 113,
+      "to": 1159,
+      "jaccard": 0.242,
+      "lift": 2.286,
+      "names": [
+        "Next.js",
+        "Vite"
+      ]
+    },
+    {
+      "from": 1319,
+      "to": 1574,
+      "jaccard": 0.241,
+      "lift": 3.614,
+      "names": [
+        "RAG",
+        "AI Engineering"
+      ]
+    },
+    {
+      "from": 26,
+      "to": 129,
+      "jaccard": 0.24,
+      "lift": 1.793,
+      "names": [
+        "TypeScript",
+        "Tailwind"
+      ]
+    },
+    {
+      "from": 21,
+      "to": 23,
+      "jaccard": 0.239,
+      "lift": 1.439,
+      "names": [
+        "HTML",
+        "jQuery"
+      ]
+    },
+    {
+      "from": 22,
+      "to": 23,
+      "jaccard": 0.239,
+      "lift": 1.439,
+      "names": [
+        "CSS",
+        "jQuery"
+      ]
+    },
+    {
+      "from": 33,
+      "to": 133,
+      "jaccard": 0.239,
+      "lift": 1.317,
+      "names": [
+        "Node.js",
+        "Google Cloud"
+      ]
+    },
+    {
+      "from": 52,
+      "to": 88,
+      "jaccard": 0.232,
+      "lift": 2.035,
+      "names": [
+        "Golang",
+        "Kubernetes"
+      ]
+    },
+    {
+      "from": 110,
+      "to": 111,
+      "jaccard": 0.231,
+      "lift": 3.78,
+      "names": [
+        "Android",
+        "iOS"
+      ]
+    },
+    {
+      "from": 56,
+      "to": 124,
+      "jaccard": 0.227,
+      "lift": 2.35,
+      "names": [
+        "Java",
+        "Kotlin"
+      ]
+    },
+    {
+      "from": 75,
+      "to": 204,
+      "jaccard": 0.227,
+      "lift": 1.348,
+      "names": [
+        "Python",
+        "Linux"
+      ]
+    },
+    {
+      "from": 17,
+      "to": 1574,
+      "jaccard": 0.225,
+      "lift": 1.327,
+      "names": [
+        "AWS",
+        "AI Engineering"
+      ]
+    },
+    {
+      "from": 33,
+      "to": 129,
+      "jaccard": 0.225,
+      "lift": 1.613,
+      "names": [
+        "Node.js",
+        "Tailwind"
+      ]
+    },
+    {
+      "from": 75,
+      "to": 1336,
+      "jaccard": 0.225,
+      "lift": 1.309,
+      "names": [
+        "Python",
+        "AI"
+      ]
+    },
+    {
+      "from": 23,
+      "to": 92,
+      "jaccard": 0.223,
+      "lift": 1.381,
+      "names": [
+        "jQuery",
+        "SQL"
+      ]
+    },
+    {
+      "from": 110,
+      "to": 139,
+      "jaccard": 0.223,
+      "lift": 3.009,
+      "names": [
+        "Android",
+        "Firebase"
+      ]
+    },
+    {
+      "from": 56,
+      "to": 88,
+      "jaccard": 0.222,
+      "lift": 1.435,
+      "names": [
+        "Java",
+        "Kubernetes"
+      ]
+    },
+    {
+      "from": 92,
+      "to": 156,
+      "jaccard": 0.222,
+      "lift": 1.3,
+      "names": [
+        "SQL",
+        ".NET Core"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 1336,
+      "jaccard": 0.221,
+      "lift": 1.325,
+      "names": [
+        "Docker",
+        "AI"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 152,
+      "jaccard": 0.22,
+      "lift": 1.672,
+      "names": [
+        "Docker",
+        "Terraform"
+      ]
+    },
+    {
+      "from": 33,
+      "to": 204,
+      "jaccard": 0.218,
+      "lift": 1.335,
+      "names": [
+        "Node.js",
+        "Linux"
+      ]
+    },
+    {
+      "from": 1,
+      "to": 277,
+      "jaccard": 0.217,
+      "lift": 1.467,
+      "names": [
+        "PHP",
+        "SQLite"
+      ]
+    },
+    {
+      "from": 88,
+      "to": 1285,
+      "jaccard": 0.217,
+      "lift": 1.359,
+      "names": [
+        "Kubernetes",
+        "GitLab"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 1574,
+      "jaccard": 0.216,
+      "lift": 1.31,
+      "names": [
+        "React.js",
+        "AI Engineering"
+      ]
+    },
+    {
+      "from": 13,
+      "to": 52,
+      "jaccard": 0.216,
+      "lift": 1.427,
+      "names": [
+        "Docker",
+        "Golang"
+      ]
+    },
+    {
+      "from": 19,
+      "to": 152,
+      "jaccard": 0.215,
+      "lift": 2.095,
+      "names": [
+        "Redis",
+        "Terraform"
+      ]
+    },
+    {
+      "from": 14,
+      "to": 52,
+      "jaccard": 0.212,
+      "lift": 1.471,
+      "names": [
+        "PostgreSQL",
+        "Golang"
+      ]
+    },
+    {
+      "from": 52,
+      "to": 505,
+      "jaccard": 0.212,
+      "lift": 1.465,
+      "names": [
+        "Golang",
+        "NoSQL"
+      ]
+    },
+    {
+      "from": 57,
+      "to": 430,
+      "jaccard": 0.212,
+      "lift": 3.507,
+      "names": [
+        "Django",
+        "FastAPI"
+      ]
+    },
+    {
+      "from": 152,
+      "to": 505,
+      "jaccard": 0.212,
+      "lift": 1.681,
+      "names": [
+        "Terraform",
+        "NoSQL"
+      ]
+    },
+    {
+      "from": 19,
+      "to": 52,
+      "jaccard": 0.211,
+      "lift": 1.848,
+      "names": [
+        "Redis",
+        "Golang"
+      ]
+    },
+    {
+      "from": 7,
+      "to": 49,
+      "jaccard": 0.208,
+      "lift": 1.446,
+      "names": [
+        "JavaScript",
+        "Express.js"
+      ]
+    },
+    {
+      "from": 204,
+      "to": 277,
+      "jaccard": 0.208,
+      "lift": 1.535,
+      "names": [
+        "Linux",
+        "SQLite"
+      ]
+    },
+    {
+      "from": 505,
+      "to": 1336,
+      "jaccard": 0.204,
+      "lift": 1.3,
+      "names": [
+        "NoSQL",
+        "AI"
+      ]
+    },
+    {
+      "from": 23,
+      "to": 53,
+      "jaccard": 0.201,
+      "lift": 2.646,
+      "names": [
+        "jQuery",
+        "WordPress"
+      ]
+    },
+    {
+      "from": 52,
+      "to": 97,
+      "jaccard": 0.199,
+      "lift": 1.37,
+      "names": [
+        "Golang",
+        "Bash"
+      ]
+    },
+    {
+      "from": 10,
+      "to": 33,
+      "jaccard": 0.198,
+      "lift": 1.587,
+      "names": [
+        "Vue.js",
+        "Node.js"
+      ]
+    },
+    {
+      "from": 204,
+      "to": 1285,
+      "jaccard": 0.197,
+      "lift": 1.425,
+      "names": [
+        "Linux",
+        "GitLab"
+      ]
+    },
+    {
+      "from": 88,
+      "to": 103,
+      "jaccard": 0.196,
+      "lift": 1.556,
+      "names": [
+        "Kubernetes",
+        "Azure"
+      ]
+    },
+    {
+      "from": 17,
+      "to": 1336,
+      "jaccard": 0.194,
+      "lift": 1.365,
+      "names": [
+        "AWS",
+        "AI"
+      ]
+    },
+    {
+      "from": 33,
+      "to": 181,
+      "jaccard": 0.194,
+      "lift": 1.515,
+      "names": [
+        "Node.js",
+        "Angular"
+      ]
+    },
+    {
+      "from": 23,
+      "to": 104,
+      "jaccard": 0.191,
+      "lift": 1.664,
+      "names": [
+        "jQuery",
+        ".NET"
+      ]
+    },
+    {
+      "from": 110,
+      "to": 186,
+      "jaccard": 0.19,
+      "lift": 4.047,
+      "names": [
+        "Android",
+        "Dart"
+      ]
+    },
+    {
+      "from": 1,
+      "to": 10,
+      "jaccard": 0.189,
+      "lift": 2.011,
+      "names": [
+        "PHP",
+        "Vue.js"
+      ]
+    },
+    {
+      "from": 10,
+      "to": 26,
+      "jaccard": 0.188,
+      "lift": 1.6,
+      "names": [
+        "Vue.js",
+        "TypeScript"
+      ]
+    },
+    {
+      "from": 12,
+      "to": 56,
+      "jaccard": 0.188,
+      "lift": 1.335,
+      "names": [
+        "MongoDB",
+        "Java"
+      ]
+    },
+    {
+      "from": 104,
+      "to": 181,
+      "jaccard": 0.188,
+      "lift": 1.903,
+      "names": [
+        ".NET",
+        "Angular"
+      ]
+    },
+    {
+      "from": 156,
+      "to": 181,
+      "jaccard": 0.188,
+      "lift": 2.039,
+      "names": [
+        ".NET Core",
+        "Angular"
+      ]
+    },
+    {
+      "from": 12,
+      "to": 139,
+      "jaccard": 0.186,
+      "lift": 2.105,
+      "names": [
+        "MongoDB",
+        "Firebase"
+      ]
+    },
+    {
+      "from": 152,
+      "to": 225,
+      "jaccard": 0.186,
+      "lift": 1.527,
+      "names": [
+        "Terraform",
+        "Jira"
+      ]
+    },
+    {
+      "from": 49,
+      "to": 139,
+      "jaccard": 0.185,
+      "lift": 2.368,
+      "names": [
+        "Express.js",
+        "Firebase"
+      ]
+    },
+    {
+      "from": 4,
+      "to": 10,
+      "jaccard": 0.181,
+      "lift": 3.528,
+      "names": [
+        "Laravel",
+        "Vue.js"
+      ]
+    },
+    {
+      "from": 113,
+      "to": 139,
+      "jaccard": 0.181,
+      "lift": 2.276,
+      "names": [
+        "Next.js",
+        "Firebase"
+      ]
+    },
+    {
+      "from": 111,
+      "to": 139,
+      "jaccard": 0.18,
+      "lift": 3.075,
+      "names": [
+        "iOS",
+        "Firebase"
+      ]
+    },
+    {
+      "from": 23,
+      "to": 91,
+      "jaccard": 0.179,
+      "lift": 1.436,
+      "names": [
+        "jQuery",
+        "C#"
+      ]
+    },
+    {
+      "from": 612,
+      "to": 1319,
+      "jaccard": 0.179,
+      "lift": 9.832,
+      "names": [
+        "LangChain",
+        "RAG"
+      ]
+    },
+    {
+      "from": 5,
+      "to": 53,
+      "jaccard": 0.178,
+      "lift": 1.912,
+      "names": [
+        "MySQL",
+        "WordPress"
+      ]
+    },
+    {
+      "from": 56,
+      "to": 110,
+      "jaccard": 0.178,
+      "lift": 1.743,
+      "names": [
+        "Java",
+        "Android"
+      ]
+    },
+    {
+      "from": 68,
+      "to": 181,
+      "jaccard": 0.176,
+      "lift": 1.73,
+      "names": [
+        "MSSQL",
+        "Angular"
+      ]
+    },
+    {
+      "from": 49,
+      "to": 163,
+      "jaccard": 0.175,
+      "lift": 4.034,
+      "names": [
+        "Express.js",
+        "Nest.js"
+      ]
+    },
+    {
+      "from": 80,
+      "to": 88,
+      "jaccard": 0.175,
+      "lift": 2.068,
+      "names": [
+        "Spring Boot",
+        "Kubernetes"
+      ]
+    },
+    {
+      "from": 430,
+      "to": 1574,
+      "jaccard": 0.175,
+      "lift": 2.014,
+      "names": [
+        "FastAPI",
+        "AI Engineering"
+      ]
+    },
+    {
+      "from": 90,
+      "to": 204,
+      "jaccard": 0.173,
+      "lift": 1.456,
+      "names": [
+        "C++",
+        "Linux"
+      ]
+    },
+    {
+      "from": 7,
+      "to": 181,
+      "jaccard": 0.171,
+      "lift": 1.315,
+      "names": [
+        "JavaScript",
+        "Angular"
+      ]
+    },
+    {
+      "from": 113,
+      "to": 163,
+      "jaccard": 0.17,
+      "lift": 3.896,
+      "names": [
+        "Next.js",
+        "Nest.js"
+      ]
+    },
+    {
+      "from": 80,
+      "to": 124,
+      "jaccard": 0.169,
+      "lift": 2.704,
+      "names": [
+        "Spring Boot",
+        "Kotlin"
+      ]
+    },
+    {
+      "from": 97,
+      "to": 152,
+      "jaccard": 0.169,
+      "lift": 1.373,
+      "names": [
+        "Bash",
+        "Terraform"
+      ]
+    },
+    {
+      "from": 139,
+      "to": 186,
+      "jaccard": 0.169,
+      "lift": 3.684,
+      "names": [
+        "Firebase",
+        "Dart"
+      ]
+    },
+    {
+      "from": 4,
+      "to": 53,
+      "jaccard": 0.166,
+      "lift": 3.593,
+      "names": [
+        "Laravel",
+        "WordPress"
+      ]
+    },
+    {
+      "from": 430,
+      "to": 1319,
+      "jaccard": 0.166,
+      "lift": 3.342,
+      "names": [
+        "FastAPI",
+        "RAG"
+      ]
+    },
+    {
+      "from": 14,
+      "to": 430,
+      "jaccard": 0.165,
+      "lift": 1.623,
+      "names": [
+        "PostgreSQL",
+        "FastAPI"
+      ]
+    },
+    {
+      "from": 80,
+      "to": 181,
+      "jaccard": 0.165,
+      "lift": 2.376,
+      "names": [
+        "Spring Boot",
+        "Angular"
+      ]
+    },
+    {
+      "from": 56,
+      "to": 181,
+      "jaccard": 0.162,
+      "lift": 1.499,
+      "names": [
+        "Java",
+        "Angular"
+      ]
+    },
+    {
+      "from": 181,
+      "to": 1491,
+      "jaccard": 0.161,
+      "lift": 1.932,
+      "names": [
+        "Angular",
+        "Azure DevOps"
+      ]
+    },
+    {
+      "from": 58,
+      "to": 277,
+      "jaccard": 0.16,
+      "lift": 1.761,
+      "names": [
+        "Flask",
+        "SQLite"
+      ]
+    },
+    {
+      "from": 80,
+      "to": 93,
+      "jaccard": 0.159,
+      "lift": 2.869,
+      "names": [
+        "Spring Boot",
+        "Oracle"
+      ]
+    },
+    {
+      "from": 4,
+      "to": 23,
+      "jaccard": 0.158,
+      "lift": 2.882,
+      "names": [
+        "Laravel",
+        "jQuery"
+      ]
+    },
+    {
+      "from": 56,
+      "to": 93,
+      "jaccard": 0.155,
+      "lift": 2.012,
+      "names": [
+        "Java",
+        "Oracle"
+      ]
+    },
+    {
+      "from": 14,
+      "to": 80,
+      "jaccard": 0.154,
+      "lift": 1.532,
+      "names": [
+        "PostgreSQL",
+        "Spring Boot"
+      ]
+    },
+    {
+      "from": 80,
+      "to": 225,
+      "jaccard": 0.152,
+      "lift": 1.529,
+      "names": [
+        "Spring Boot",
+        "Jira"
+      ]
+    },
+    {
+      "from": 110,
+      "to": 277,
+      "jaccard": 0.152,
+      "lift": 1.526,
+      "names": [
+        "Android",
+        "SQLite"
+      ]
+    },
+    {
+      "from": 124,
+      "to": 139,
+      "jaccard": 0.149,
+      "lift": 2.297,
+      "names": [
+        "Kotlin",
+        "Firebase"
+      ]
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "jaccard": 0.147,
+      "lift": 2.297,
+      "names": [
+        "Laravel",
+        "MySQL"
+      ]
+    },
+    {
+      "from": 57,
+      "to": 277,
+      "jaccard": 0.147,
+      "lift": 1.806,
+      "names": [
+        "Django",
+        "SQLite"
+      ]
+    },
+    {
+      "from": 58,
+      "to": 505,
+      "jaccard": 0.147,
+      "lift": 1.495,
+      "names": [
+        "Flask",
+        "NoSQL"
+      ]
+    },
+    {
+      "from": 10,
+      "to": 1285,
+      "jaccard": 0.146,
+      "lift": 1.368,
+      "names": [
+        "Vue.js",
+        "GitLab"
+      ]
+    },
+    {
+      "from": 58,
+      "to": 1574,
+      "jaccard": 0.145,
+      "lift": 1.75,
+      "names": [
+        "Flask",
+        "AI Engineering"
+      ]
+    },
+    {
+      "from": 14,
+      "to": 57,
+      "jaccard": 0.144,
+      "lift": 1.648,
+      "names": [
+        "PostgreSQL",
+        "Django"
+      ]
+    },
+    {
+      "from": 111,
+      "to": 124,
+      "jaccard": 0.142,
+      "lift": 2.661,
+      "names": [
+        "iOS",
+        "Kotlin"
+      ]
+    },
+    {
+      "from": 68,
+      "to": 93,
+      "jaccard": 0.139,
+      "lift": 1.929,
+      "names": [
+        "MSSQL",
+        "Oracle"
+      ]
+    },
+    {
+      "from": 19,
+      "to": 57,
+      "jaccard": 0.138,
+      "lift": 1.849,
+      "names": [
+        "Redis",
+        "Django"
+      ]
+    },
+    {
+      "from": 21,
+      "to": 53,
+      "jaccard": 0.138,
+      "lift": 1.408,
+      "names": [
+        "HTML",
+        "WordPress"
+      ]
+    },
+    {
+      "from": 22,
+      "to": 53,
+      "jaccard": 0.138,
+      "lift": 1.408,
+      "names": [
+        "CSS",
+        "WordPress"
+      ]
+    },
+    {
+      "from": 124,
+      "to": 186,
+      "jaccard": 0.134,
+      "lift": 3.141,
+      "names": [
+        "Kotlin",
+        "Dart"
+      ]
+    },
+    {
+      "from": 111,
+      "to": 186,
+      "jaccard": 0.132,
+      "lift": 3.383,
+      "names": [
+        "iOS",
+        "Dart"
+      ]
+    },
+    {
+      "from": 1574,
+      "to": 1628,
+      "jaccard": 0.131,
+      "lift": 1.976,
+      "names": [
+        "AI Engineering",
+        "Claude Code"
+      ]
+    },
+    {
+      "from": 80,
+      "to": 1285,
+      "jaccard": 0.126,
+      "lift": 1.376,
+      "names": [
+        "Spring Boot",
+        "GitLab"
+      ]
+    },
+    {
+      "from": 1336,
+      "to": 1628,
+      "jaccard": 0.126,
+      "lift": 2.036,
+      "names": [
+        "AI",
+        "Claude Code"
+      ]
+    },
+    {
+      "from": 430,
+      "to": 1285,
+      "jaccard": 0.123,
+      "lift": 1.336,
+      "names": [
+        "FastAPI",
+        "GitLab"
+      ]
+    },
+    {
+      "from": 90,
+      "to": 110,
+      "jaccard": 0.122,
+      "lift": 1.361,
+      "names": [
+        "C++",
+        "Android"
+      ]
+    },
+    {
+      "from": 4,
+      "to": 1159,
+      "jaccard": 0.121,
+      "lift": 2.205,
+      "names": [
+        "Laravel",
+        "Vite"
+      ]
+    },
+    {
+      "from": 152,
+      "to": 179,
+      "jaccard": 0.12,
+      "lift": 2.789,
+      "names": [
+        "Terraform",
+        "Data Engineering"
+      ]
+    },
+    {
+      "from": 129,
+      "to": 1628,
+      "jaccard": 0.118,
+      "lift": 2.074,
+      "names": [
+        "Tailwind",
+        "Claude Code"
+      ]
+    },
+    {
+      "from": 111,
+      "to": 133,
+      "jaccard": 0.117,
+      "lift": 1.771,
+      "names": [
+        "iOS",
+        "Google Cloud"
+      ]
+    },
+    {
+      "from": 133,
+      "to": 1628,
+      "jaccard": 0.117,
+      "lift": 1.85,
+      "names": [
+        "Google Cloud",
+        "Claude Code"
+      ]
+    },
+    {
+      "from": 5,
+      "to": 93,
+      "jaccard": 0.115,
+      "lift": 1.476,
+      "names": [
+        "MySQL",
+        "Oracle"
+      ]
+    },
+    {
+      "from": 17,
+      "to": 1628,
+      "jaccard": 0.115,
+      "lift": 1.611,
+      "names": [
+        "AWS",
+        "Claude Code"
+      ]
+    },
+    {
+      "from": 93,
+      "to": 181,
+      "jaccard": 0.114,
+      "lift": 1.966,
+      "names": [
+        "Oracle",
+        "Angular"
+      ]
+    },
+    {
+      "from": 12,
+      "to": 163,
+      "jaccard": 0.111,
+      "lift": 2.528,
+      "names": [
+        "MongoDB",
+        "Nest.js"
+      ]
+    },
+    {
+      "from": 58,
+      "to": 90,
+      "jaccard": 0.111,
+      "lift": 1.367,
+      "names": [
+        "Flask",
+        "C++"
+      ]
+    },
+    {
+      "from": 58,
+      "to": 1319,
+      "jaccard": 0.111,
+      "lift": 2.37,
+      "names": [
+        "Flask",
+        "RAG"
+      ]
+    },
+    {
+      "from": 129,
+      "to": 163,
+      "jaccard": 0.111,
+      "lift": 2.711,
+      "names": [
+        "Tailwind",
+        "Nest.js"
+      ]
+    },
+    {
+      "from": 9,
+      "to": 163,
+      "jaccard": 0.108,
+      "lift": 2.278,
+      "names": [
+        "React.js",
+        "Nest.js"
+      ]
+    },
+    {
+      "from": 90,
+      "to": 124,
+      "jaccard": 0.105,
+      "lift": 1.304,
+      "names": [
+        "C++",
+        "Kotlin"
+      ]
+    },
+    {
+      "from": 17,
+      "to": 179,
+      "jaccard": 0.103,
+      "lift": 2.016,
+      "names": [
+        "AWS",
+        "Data Engineering"
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 The starter `skills.json` is our starting point for gap analysis. On its own it is too thin to build a learning path from. This document describes how we enrich it, where the data comes from, and in which order we do the work.
 
-Related decisions: D4 (enrichment as a separate layer with provenance), D6 (goal roles beyond developers), D7 (`requires` edges from an LLM with human review). See [`.worklog/README.md`](../.worklog/README.md).
+Related decisions: D4 (enrichment as a separate layer with provenance), D6 (goal roles beyond developers), D7 (survey statistics), D8 (`requires` edges from an LLM with human review). See [`.worklog/README.md`](../.worklog/README.md).
 
 ## 1. What we start from
 
@@ -45,6 +45,13 @@ Raw downloads go to `data/raw/` (git-ignored). Only aggregated results are commi
 The 2025 survey has no `ToolsTech`/`MiscTech` columns. We use `Language`, `Database`, `Platform`, `Webframe`, `DevEnvs`, `SOTags` and `OfficeStackAsync` `…HaveWorkedWith` columns. About half of our 100 nodes appear there. Not covered at all: Git, Linux, GraphQL, test tools (Jest, Cypress, Playwright, Selenium, Postman), Pandas/NumPy, Flutter, React Native, Figma, Scrum/Agile, BI tools, and concepts such as REST API or Microservices. Role profiles are therefore partial; gaps are filled by `requires` edges and, at request time, by the LLM.
 
 Stage 1 review (draft → `nodes.json`, 25 nodes changed): the LLM over-mapped tools to practices (Jira/Trello → Project Management, Miro → Design), so those were cleared; it under-mapped umbrella nodes, so NoSQL, Git, Linux, AWS, Google Cloud and others got the terms whose users certainly use them (MongoDB → NoSQL, GitHub → Git, APT → Linux, DynamoDB → AWS); wrong aliases (".NET Core" as an alias of ".NET") and categories (JWT, Node.js) were fixed. One invented term ("Figma", not in the 2025 survey) was rejected automatically. Result: 61/100 nodes have survey terms.
+
+### Stage 2 method and results (D7)
+
+- 32,292 of 49,191 respondents answered at least one technology question that maps to our nodes; the rest are ignored.
+- **Role profile:** for each role, `support` = share of its respondents who use the skill, `lift` = support / share among all respondents. A skill is kept if `support ≥ 0.2 and lift ≥ 1.1`, or `support ≥ 0.5` (universal skills such as Git).
+- **Bias of non-developer roles:** managers and analysts who answer a developer survey are coders more often than the real population, so for them the `support ≥ 0.5` shortcut is off (`specificOnly`). Otherwise a project manager "needs" HTML/CSS with lift < 1. Their survey profiles are small (n = 143–806) and are used as a cross-check next to O*NET.
+- **Related edges:** Jaccard ≥ 0.1 **and** pair lift ≥ 1.3, top 5 per node. Jaccard alone ranked "X — Git" first for every X just because Git is everywhere; the lift filter removes such pairs. Pairs linked by construction (a shared survey term, e.g. HTML–CSS) or by the taxonomy are excluded. Result: 204 edges over 59 nodes (e.g. RAG–LangChain lift 9.8, Laravel–Vue.js, Kotlin–Spring Boot).
 
 One survey term can map to several nodes (`HTML/CSS` → HTML, CSS), and names differ (`Go` → Golang). Stage 1 therefore records exact `surveyTerms` per node, separate from general `aliases`.
 
@@ -102,7 +109,7 @@ Checks on every build: all IDs exist, every edge has a `source`, `requires` has 
 |---|---|---|---|
 | 0 | Project skeleton, graph loader, overlay schema, LLM client with cache | 1 h | [x] |
 | 1 | Categories and aliases (LLM draft + review, matched to survey vocabulary) | 1 h | [x] |
-| 2 | SO survey: role profiles (developer + manager/analyst roles) and `related` edges | 2 h | [ ] |
+| 2 | SO survey: role profiles (developer + manager/analyst roles) and `related` edges | 2 h | [x] |
 | 2b | O\*NET: analyst and manager role profiles; new analyst nodes | 1–1.5 h | [ ] |
 | 3 | `requires` edges + cycle check (LLM + review), including new nodes | 1–1.5 h | [ ] |
 | 4 | Levels and hours (LLM, cached) | 1 h | [ ] |

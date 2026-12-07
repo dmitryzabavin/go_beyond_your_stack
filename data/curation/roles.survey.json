@@ -1,0 +1,1623 @@
+{
+  "source": {
+    "id": "so-survey-2025",
+    "name": "Stack Overflow Developer Survey 2025",
+    "url": "https://survey.stackoverflow.co/",
+    "license": "ODbL 1.0 (contents: DbCL 1.0)"
+  },
+  "respondentsWithSkills": 32292,
+  "thresholds": {
+    "minSupport": 0.2,
+    "minLift": 1.1,
+    "strongSupport": 0.5
+  },
+  "roles": [
+    {
+      "id": "fullstack-developer",
+      "name": "Full-stack developer",
+      "devTypes": [
+        "Developer, full-stack"
+      ],
+      "respondents": 9206,
+      "skills": [
+        {
+          "skillId": 7,
+          "support": 0.862,
+          "lift": 1.326,
+          "name": "JavaScript"
+        },
+        {
+          "skillId": 233,
+          "support": 0.834,
+          "lift": 1.016,
+          "name": "Git"
+        },
+        {
+          "skillId": 21,
+          "support": 0.818,
+          "lift": 1.34,
+          "name": "HTML"
+        },
+        {
+          "skillId": 22,
+          "support": 0.818,
+          "lift": 1.34,
+          "name": "CSS"
+        },
+        {
+          "skillId": 33,
+          "support": 0.749,
+          "lift": 1.375,
+          "name": "Node.js"
+        },
+        {
+          "skillId": 92,
+          "support": 0.717,
+          "lift": 1.242,
+          "name": "SQL"
+        },
+        {
+          "skillId": 26,
+          "support": 0.637,
+          "lift": 1.483,
+          "name": "TypeScript"
+        },
+        {
+          "skillId": 13,
+          "support": 0.606,
+          "lift": 1.124,
+          "name": "Docker"
+        },
+        {
+          "skillId": 505,
+          "support": 0.541,
+          "lift": 1.191,
+          "name": "NoSQL"
+        },
+        {
+          "skillId": 14,
+          "support": 0.537,
+          "lift": 1.195,
+          "name": "PostgreSQL"
+        },
+        {
+          "skillId": 75,
+          "support": 0.517,
+          "lift": 0.859,
+          "name": "Python"
+        },
+        {
+          "skillId": 9,
+          "support": 0.495,
+          "lift": 1.509,
+          "name": "React.js"
+        },
+        {
+          "skillId": 5,
+          "support": 0.474,
+          "lift": 1.247,
+          "name": "MySQL"
+        },
+        {
+          "skillId": 17,
+          "support": 0.384,
+          "lift": 1.12,
+          "name": "AWS"
+        },
+        {
+          "skillId": 91,
+          "support": 0.354,
+          "lift": 1.291,
+          "name": "C#"
+        },
+        {
+          "skillId": 277,
+          "support": 0.341,
+          "lift": 1.124,
+          "name": "SQLite"
+        },
+        {
+          "skillId": 68,
+          "support": 0.331,
+          "lift": 1.357,
+          "name": "MSSQL"
+        },
+        {
+          "skillId": 1159,
+          "support": 0.325,
+          "lift": 1.689,
+          "name": "Vite"
+        },
+        {
+          "skillId": 104,
+          "support": 0.308,
+          "lift": 1.398,
+          "name": ".NET"
+        },
+        {
+          "skillId": 1,
+          "support": 0.29,
+          "lift": 1.427,
+          "name": "PHP"
+        },
+        {
+          "skillId": 23,
+          "support": 0.284,
+          "lift": 1.654,
+          "name": "jQuery"
+        },
+        {
+          "skillId": 19,
+          "support": 0.283,
+          "lift": 1.248,
+          "name": "Redis"
+        },
+        {
+          "skillId": 156,
+          "support": 0.267,
+          "lift": 1.451,
+          "name": ".NET Core"
+        },
+        {
+          "skillId": 103,
+          "support": 0.244,
+          "lift": 1.185,
+          "name": "Azure"
+        },
+        {
+          "skillId": 12,
+          "support": 0.241,
+          "lift": 1.244,
+          "name": "MongoDB"
+        },
+        {
+          "skillId": 113,
+          "support": 0.238,
+          "lift": 1.558,
+          "name": "Next.js"
+        },
+        {
+          "skillId": 129,
+          "support": 0.236,
+          "lift": 1.64,
+          "name": "Tailwind"
+        },
+        {
+          "skillId": 49,
+          "support": 0.229,
+          "lift": 1.573,
+          "name": "Express.js"
+        },
+        {
+          "skillId": 181,
+          "support": 0.217,
+          "lift": 1.622,
+          "name": "Angular"
+        },
+        {
+          "skillId": 10,
+          "support": 0.204,
+          "lift": 1.584,
+          "name": "Vue.js"
+        }
+      ]
+    },
+    {
+      "id": "backend-developer",
+      "name": "Back-end developer",
+      "devTypes": [
+        "Developer, back-end"
+      ],
+      "respondents": 4787,
+      "skills": [
+        {
+          "skillId": 233,
+          "support": 0.824,
+          "lift": 1.003,
+          "name": "Git"
+        },
+        {
+          "skillId": 13,
+          "support": 0.692,
+          "lift": 1.283,
+          "name": "Docker"
+        },
+        {
+          "skillId": 92,
+          "support": 0.626,
+          "lift": 1.085,
+          "name": "SQL"
+        },
+        {
+          "skillId": 505,
+          "support": 0.619,
+          "lift": 1.362,
+          "name": "NoSQL"
+        },
+        {
+          "skillId": 14,
+          "support": 0.582,
+          "lift": 1.293,
+          "name": "PostgreSQL"
+        },
+        {
+          "skillId": 225,
+          "support": 0.582,
+          "lift": 1.344,
+          "name": "Jira"
+        },
+        {
+          "skillId": 75,
+          "support": 0.569,
+          "lift": 0.946,
+          "name": "Python"
+        },
+        {
+          "skillId": 7,
+          "support": 0.555,
+          "lift": 0.854,
+          "name": "JavaScript"
+        },
+        {
+          "skillId": 33,
+          "support": 0.505,
+          "lift": 0.926,
+          "name": "Node.js"
+        },
+        {
+          "skillId": 17,
+          "support": 0.464,
+          "lift": 1.352,
+          "name": "AWS"
+        },
+        {
+          "skillId": 56,
+          "support": 0.376,
+          "lift": 1.229,
+          "name": "Java"
+        },
+        {
+          "skillId": 19,
+          "support": 0.375,
+          "lift": 1.655,
+          "name": "Redis"
+        },
+        {
+          "skillId": 88,
+          "support": 0.372,
+          "lift": 1.718,
+          "name": "Kubernetes"
+        },
+        {
+          "skillId": 52,
+          "support": 0.239,
+          "lift": 1.477,
+          "name": "Golang"
+        },
+        {
+          "skillId": 12,
+          "support": 0.218,
+          "lift": 1.124,
+          "name": "MongoDB"
+        }
+      ]
+    },
+    {
+      "id": "frontend-developer",
+      "name": "Front-end developer",
+      "devTypes": [
+        "Developer, front-end"
+      ],
+      "respondents": 1423,
+      "skills": [
+        {
+          "skillId": 7,
+          "support": 0.912,
+          "lift": 1.402,
+          "name": "JavaScript"
+        },
+        {
+          "skillId": 21,
+          "support": 0.844,
+          "lift": 1.384,
+          "name": "HTML"
+        },
+        {
+          "skillId": 22,
+          "support": 0.844,
+          "lift": 1.384,
+          "name": "CSS"
+        },
+        {
+          "skillId": 233,
+          "support": 0.836,
+          "lift": 1.017,
+          "name": "Git"
+        },
+        {
+          "skillId": 26,
+          "support": 0.762,
+          "lift": 1.775,
+          "name": "TypeScript"
+        },
+        {
+          "skillId": 33,
+          "support": 0.76,
+          "lift": 1.396,
+          "name": "Node.js"
+        },
+        {
+          "skillId": 9,
+          "support": 0.658,
+          "lift": 2.007,
+          "name": "React.js"
+        },
+        {
+          "skillId": 225,
+          "support": 0.524,
+          "lift": 1.211,
+          "name": "Jira"
+        },
+        {
+          "skillId": 1159,
+          "support": 0.387,
+          "lift": 2.012,
+          "name": "Vite"
+        },
+        {
+          "skillId": 113,
+          "support": 0.363,
+          "lift": 2.378,
+          "name": "Next.js"
+        },
+        {
+          "skillId": 129,
+          "support": 0.31,
+          "lift": 2.153,
+          "name": "Tailwind"
+        },
+        {
+          "skillId": 49,
+          "support": 0.252,
+          "lift": 1.73,
+          "name": "Express.js"
+        },
+        {
+          "skillId": 181,
+          "support": 0.233,
+          "lift": 1.739,
+          "name": "Angular"
+        },
+        {
+          "skillId": 10,
+          "support": 0.214,
+          "lift": 1.663,
+          "name": "Vue.js"
+        }
+      ]
+    },
+    {
+      "id": "mobile-developer",
+      "name": "Mobile developer",
+      "devTypes": [
+        "Developer, mobile"
+      ],
+      "respondents": 970,
+      "skills": [
+        {
+          "skillId": 233,
+          "support": 0.839,
+          "lift": 1.022,
+          "name": "Git"
+        },
+        {
+          "skillId": 225,
+          "support": 0.565,
+          "lift": 1.305,
+          "name": "Jira"
+        },
+        {
+          "skillId": 111,
+          "support": 0.547,
+          "lift": 6.513,
+          "name": "iOS"
+        },
+        {
+          "skillId": 110,
+          "support": 0.545,
+          "lift": 4.497,
+          "name": "Android"
+        },
+        {
+          "skillId": 124,
+          "support": 0.543,
+          "lift": 5.13,
+          "name": "Kotlin"
+        },
+        {
+          "skillId": 139,
+          "support": 0.431,
+          "lift": 3.571,
+          "name": "Firebase"
+        },
+        {
+          "skillId": 56,
+          "support": 0.415,
+          "lift": 1.359,
+          "name": "Java"
+        },
+        {
+          "skillId": 277,
+          "support": 0.363,
+          "lift": 1.196,
+          "name": "SQLite"
+        },
+        {
+          "skillId": 186,
+          "support": 0.294,
+          "lift": 5.033,
+          "name": "Dart"
+        },
+        {
+          "skillId": 133,
+          "support": 0.232,
+          "lift": 1.155,
+          "name": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "devops-engineer",
+      "name": "DevOps engineer",
+      "devTypes": [
+        "DevOps engineer or professional"
+      ],
+      "respondents": 819,
+      "skills": [
+        {
+          "skillId": 233,
+          "support": 0.868,
+          "lift": 1.057,
+          "name": "Git"
+        },
+        {
+          "skillId": 13,
+          "support": 0.852,
+          "lift": 1.58,
+          "name": "Docker"
+        },
+        {
+          "skillId": 75,
+          "support": 0.821,
+          "lift": 1.364,
+          "name": "Python"
+        },
+        {
+          "skillId": 97,
+          "support": 0.773,
+          "lift": 1.61,
+          "name": "Bash"
+        },
+        {
+          "skillId": 225,
+          "support": 0.63,
+          "lift": 1.456,
+          "name": "Jira"
+        },
+        {
+          "skillId": 505,
+          "support": 0.63,
+          "lift": 1.386,
+          "name": "NoSQL"
+        },
+        {
+          "skillId": 14,
+          "support": 0.613,
+          "lift": 1.362,
+          "name": "PostgreSQL"
+        },
+        {
+          "skillId": 33,
+          "support": 0.606,
+          "lift": 1.112,
+          "name": "Node.js"
+        },
+        {
+          "skillId": 88,
+          "support": 0.6,
+          "lift": 2.768,
+          "name": "Kubernetes"
+        },
+        {
+          "skillId": 92,
+          "support": 0.591,
+          "lift": 1.024,
+          "name": "SQL"
+        },
+        {
+          "skillId": 17,
+          "support": 0.553,
+          "lift": 1.612,
+          "name": "AWS"
+        },
+        {
+          "skillId": 152,
+          "support": 0.543,
+          "lift": 4.034,
+          "name": "Terraform"
+        },
+        {
+          "skillId": 7,
+          "support": 0.525,
+          "lift": 0.807,
+          "name": "JavaScript"
+        },
+        {
+          "skillId": 21,
+          "support": 0.505,
+          "lift": 0.829,
+          "name": "HTML"
+        },
+        {
+          "skillId": 22,
+          "support": 0.505,
+          "lift": 0.829,
+          "name": "CSS"
+        },
+        {
+          "skillId": 5,
+          "support": 0.464,
+          "lift": 1.22,
+          "name": "MySQL"
+        },
+        {
+          "skillId": 1285,
+          "support": 0.462,
+          "lift": 1.391,
+          "name": "GitLab"
+        },
+        {
+          "skillId": 52,
+          "support": 0.405,
+          "lift": 2.508,
+          "name": "Golang"
+        },
+        {
+          "skillId": 204,
+          "support": 0.399,
+          "lift": 2.249,
+          "name": "Linux"
+        },
+        {
+          "skillId": 19,
+          "support": 0.382,
+          "lift": 1.687,
+          "name": "Redis"
+        },
+        {
+          "skillId": 56,
+          "support": 0.341,
+          "lift": 1.114,
+          "name": "Java"
+        },
+        {
+          "skillId": 103,
+          "support": 0.321,
+          "lift": 1.56,
+          "name": "Azure"
+        },
+        {
+          "skillId": 133,
+          "support": 0.266,
+          "lift": 1.326,
+          "name": "Google Cloud"
+        },
+        {
+          "skillId": 12,
+          "support": 0.236,
+          "lift": 1.214,
+          "name": "MongoDB"
+        },
+        {
+          "skillId": 1,
+          "support": 0.231,
+          "lift": 1.134,
+          "name": "PHP"
+        }
+      ]
+    },
+    {
+      "id": "cloud-engineer",
+      "name": "Cloud infrastructure engineer",
+      "devTypes": [
+        "Cloud infrastructure engineer"
+      ],
+      "respondents": 304,
+      "skills": [
+        {
+          "skillId": 233,
+          "support": 0.868,
+          "lift": 1.057,
+          "name": "Git"
+        },
+        {
+          "skillId": 13,
+          "support": 0.822,
+          "lift": 1.525,
+          "name": "Docker"
+        },
+        {
+          "skillId": 75,
+          "support": 0.793,
+          "lift": 1.318,
+          "name": "Python"
+        },
+        {
+          "skillId": 97,
+          "support": 0.757,
+          "lift": 1.576,
+          "name": "Bash"
+        },
+        {
+          "skillId": 88,
+          "support": 0.651,
+          "lift": 3.008,
+          "name": "Kubernetes"
+        },
+        {
+          "skillId": 505,
+          "support": 0.638,
+          "lift": 1.404,
+          "name": "NoSQL"
+        },
+        {
+          "skillId": 14,
+          "support": 0.622,
+          "lift": 1.382,
+          "name": "PostgreSQL"
+        },
+        {
+          "skillId": 152,
+          "support": 0.618,
+          "lift": 4.592,
+          "name": "Terraform"
+        },
+        {
+          "skillId": 17,
+          "support": 0.605,
+          "lift": 1.764,
+          "name": "AWS"
+        },
+        {
+          "skillId": 225,
+          "support": 0.595,
+          "lift": 1.376,
+          "name": "Jira"
+        },
+        {
+          "skillId": 33,
+          "support": 0.523,
+          "lift": 0.96,
+          "name": "Node.js"
+        },
+        {
+          "skillId": 7,
+          "support": 0.516,
+          "lift": 0.794,
+          "name": "JavaScript"
+        },
+        {
+          "skillId": 52,
+          "support": 0.51,
+          "lift": 3.155,
+          "name": "Golang"
+        },
+        {
+          "skillId": 1285,
+          "support": 0.391,
+          "lift": 1.18,
+          "name": "GitLab"
+        },
+        {
+          "skillId": 204,
+          "support": 0.385,
+          "lift": 2.168,
+          "name": "Linux"
+        },
+        {
+          "skillId": 19,
+          "support": 0.375,
+          "lift": 1.655,
+          "name": "Redis"
+        },
+        {
+          "skillId": 133,
+          "support": 0.375,
+          "lift": 1.868,
+          "name": "Google Cloud"
+        },
+        {
+          "skillId": 103,
+          "support": 0.345,
+          "lift": 1.677,
+          "name": "Azure"
+        },
+        {
+          "skillId": 1574,
+          "support": 0.28,
+          "lift": 1.209,
+          "name": "AI Engineering"
+        },
+        {
+          "skillId": 1336,
+          "support": 0.237,
+          "lift": 1.297,
+          "name": "AI"
+        },
+        {
+          "skillId": 1491,
+          "support": 0.204,
+          "lift": 1.316,
+          "name": "Azure DevOps"
+        }
+      ]
+    },
+    {
+      "id": "data-engineer",
+      "name": "Data engineer",
+      "devTypes": [
+        "Data engineer"
+      ],
+      "respondents": 576,
+      "skills": [
+        {
+          "skillId": 75,
+          "support": 0.915,
+          "lift": 1.521,
+          "name": "Python"
+        },
+        {
+          "skillId": 233,
+          "support": 0.819,
+          "lift": 0.998,
+          "name": "Git"
+        },
+        {
+          "skillId": 92,
+          "support": 0.809,
+          "lift": 1.402,
+          "name": "SQL"
+        },
+        {
+          "skillId": 13,
+          "support": 0.602,
+          "lift": 1.117,
+          "name": "Docker"
+        },
+        {
+          "skillId": 14,
+          "support": 0.585,
+          "lift": 1.3,
+          "name": "PostgreSQL"
+        },
+        {
+          "skillId": 97,
+          "support": 0.559,
+          "lift": 1.164,
+          "name": "Bash"
+        },
+        {
+          "skillId": 225,
+          "support": 0.528,
+          "lift": 1.219,
+          "name": "Jira"
+        },
+        {
+          "skillId": 17,
+          "support": 0.5,
+          "lift": 1.457,
+          "name": "AWS"
+        },
+        {
+          "skillId": 68,
+          "support": 0.373,
+          "lift": 1.531,
+          "name": "MSSQL"
+        },
+        {
+          "skillId": 179,
+          "support": 0.34,
+          "lift": 6.359,
+          "name": "Data Engineering"
+        },
+        {
+          "skillId": 103,
+          "support": 0.323,
+          "lift": 1.568,
+          "name": "Azure"
+        },
+        {
+          "skillId": 133,
+          "support": 0.316,
+          "lift": 1.574,
+          "name": "Google Cloud"
+        },
+        {
+          "skillId": 1574,
+          "support": 0.293,
+          "lift": 1.269,
+          "name": "AI Engineering"
+        },
+        {
+          "skillId": 152,
+          "support": 0.283,
+          "lift": 2.101,
+          "name": "Terraform"
+        },
+        {
+          "skillId": 88,
+          "support": 0.28,
+          "lift": 1.291,
+          "name": "Kubernetes"
+        },
+        {
+          "skillId": 1336,
+          "support": 0.259,
+          "lift": 1.416,
+          "name": "AI"
+        },
+        {
+          "skillId": 1491,
+          "support": 0.238,
+          "lift": 1.535,
+          "name": "Azure DevOps"
+        },
+        {
+          "skillId": 430,
+          "support": 0.234,
+          "lift": 2.16,
+          "name": "FastAPI"
+        }
+      ]
+    },
+    {
+      "id": "data-scientist",
+      "name": "Data scientist",
+      "devTypes": [
+        "Data scientist"
+      ],
+      "respondents": 441,
+      "skills": [
+        {
+          "skillId": 75,
+          "support": 0.905,
+          "lift": 1.504,
+          "name": "Python"
+        },
+        {
+          "skillId": 233,
+          "support": 0.846,
+          "lift": 1.03,
+          "name": "Git"
+        },
+        {
+          "skillId": 92,
+          "support": 0.653,
+          "lift": 1.132,
+          "name": "SQL"
+        },
+        {
+          "skillId": 1574,
+          "support": 0.41,
+          "lift": 1.774,
+          "name": "AI Engineering"
+        },
+        {
+          "skillId": 1336,
+          "support": 0.354,
+          "lift": 1.937,
+          "name": "AI"
+        },
+        {
+          "skillId": 103,
+          "support": 0.277,
+          "lift": 1.344,
+          "name": "Azure"
+        },
+        {
+          "skillId": 68,
+          "support": 0.274,
+          "lift": 1.126,
+          "name": "MSSQL"
+        },
+        {
+          "skillId": 133,
+          "support": 0.272,
+          "lift": 1.355,
+          "name": "Google Cloud"
+        },
+        {
+          "skillId": 179,
+          "support": 0.22,
+          "lift": 4.11,
+          "name": "Data Engineering"
+        },
+        {
+          "skillId": 1319,
+          "support": 0.211,
+          "lift": 3.019,
+          "name": "RAG"
+        }
+      ]
+    },
+    {
+      "id": "ai-ml-engineer",
+      "name": "AI/ML engineer",
+      "devTypes": [
+        "AI/ML engineer",
+        "Developer, AI apps or physical AI"
+      ],
+      "respondents": 608,
+      "skills": [
+        {
+          "skillId": 75,
+          "support": 0.882,
+          "lift": 1.466,
+          "name": "Python"
+        },
+        {
+          "skillId": 233,
+          "support": 0.819,
+          "lift": 0.997,
+          "name": "Git"
+        },
+        {
+          "skillId": 13,
+          "support": 0.651,
+          "lift": 1.208,
+          "name": "Docker"
+        },
+        {
+          "skillId": 1574,
+          "support": 0.576,
+          "lift": 2.489,
+          "name": "AI Engineering"
+        },
+        {
+          "skillId": 92,
+          "support": 0.553,
+          "lift": 0.958,
+          "name": "SQL"
+        },
+        {
+          "skillId": 505,
+          "support": 0.539,
+          "lift": 1.187,
+          "name": "NoSQL"
+        },
+        {
+          "skillId": 7,
+          "support": 0.505,
+          "lift": 0.776,
+          "name": "JavaScript"
+        },
+        {
+          "skillId": 97,
+          "support": 0.505,
+          "lift": 1.052,
+          "name": "Bash"
+        },
+        {
+          "skillId": 14,
+          "support": 0.503,
+          "lift": 1.119,
+          "name": "PostgreSQL"
+        },
+        {
+          "skillId": 1336,
+          "support": 0.502,
+          "lift": 2.747,
+          "name": "AI"
+        },
+        {
+          "skillId": 17,
+          "support": 0.465,
+          "lift": 1.357,
+          "name": "AWS"
+        },
+        {
+          "skillId": 1319,
+          "support": 0.377,
+          "lift": 5.391,
+          "name": "RAG"
+        },
+        {
+          "skillId": 430,
+          "support": 0.367,
+          "lift": 3.38,
+          "name": "FastAPI"
+        },
+        {
+          "skillId": 133,
+          "support": 0.342,
+          "lift": 1.704,
+          "name": "Google Cloud"
+        },
+        {
+          "skillId": 277,
+          "support": 0.337,
+          "lift": 1.111,
+          "name": "SQLite"
+        },
+        {
+          "skillId": 90,
+          "support": 0.289,
+          "lift": 1.229,
+          "name": "C++"
+        },
+        {
+          "skillId": 88,
+          "support": 0.283,
+          "lift": 1.306,
+          "name": "Kubernetes"
+        },
+        {
+          "skillId": 12,
+          "support": 0.258,
+          "lift": 1.331,
+          "name": "MongoDB"
+        },
+        {
+          "skillId": 19,
+          "support": 0.255,
+          "lift": 1.125,
+          "name": "Redis"
+        },
+        {
+          "skillId": 103,
+          "support": 0.234,
+          "lift": 1.134,
+          "name": "Azure"
+        },
+        {
+          "skillId": 58,
+          "support": 0.212,
+          "lift": 2.012,
+          "name": "Flask"
+        }
+      ]
+    },
+    {
+      "id": "qa-engineer",
+      "name": "QA / test engineer",
+      "devTypes": [
+        "Developer, QA or test"
+      ],
+      "respondents": 254,
+      "skills": [
+        {
+          "skillId": 233,
+          "support": 0.807,
+          "lift": 0.983,
+          "name": "Git"
+        },
+        {
+          "skillId": 225,
+          "support": 0.693,
+          "lift": 1.601,
+          "name": "Jira"
+        },
+        {
+          "skillId": 75,
+          "support": 0.661,
+          "lift": 1.1,
+          "name": "Python"
+        },
+        {
+          "skillId": 7,
+          "support": 0.618,
+          "lift": 0.95,
+          "name": "JavaScript"
+        },
+        {
+          "skillId": 13,
+          "support": 0.516,
+          "lift": 0.956,
+          "name": "Docker"
+        },
+        {
+          "skillId": 97,
+          "support": 0.512,
+          "lift": 1.066,
+          "name": "Bash"
+        },
+        {
+          "skillId": 1285,
+          "support": 0.39,
+          "lift": 1.175,
+          "name": "GitLab"
+        },
+        {
+          "skillId": 56,
+          "support": 0.366,
+          "lift": 1.198,
+          "name": "Java"
+        },
+        {
+          "skillId": 68,
+          "support": 0.287,
+          "lift": 1.179,
+          "name": "MSSQL"
+        }
+      ]
+    },
+    {
+      "id": "software-architect",
+      "name": "Software architect",
+      "devTypes": [
+        "Architect, software or solutions"
+      ],
+      "respondents": 2072,
+      "skills": [
+        {
+          "skillId": 233,
+          "support": 0.822,
+          "lift": 1.001,
+          "name": "Git"
+        },
+        {
+          "skillId": 7,
+          "support": 0.682,
+          "lift": 1.048,
+          "name": "JavaScript"
+        },
+        {
+          "skillId": 13,
+          "support": 0.655,
+          "lift": 1.214,
+          "name": "Docker"
+        },
+        {
+          "skillId": 92,
+          "support": 0.653,
+          "lift": 1.132,
+          "name": "SQL"
+        },
+        {
+          "skillId": 21,
+          "support": 0.605,
+          "lift": 0.992,
+          "name": "HTML"
+        },
+        {
+          "skillId": 22,
+          "support": 0.605,
+          "lift": 0.992,
+          "name": "CSS"
+        },
+        {
+          "skillId": 33,
+          "support": 0.598,
+          "lift": 1.098,
+          "name": "Node.js"
+        },
+        {
+          "skillId": 75,
+          "support": 0.595,
+          "lift": 0.989,
+          "name": "Python"
+        },
+        {
+          "skillId": 505,
+          "support": 0.587,
+          "lift": 1.291,
+          "name": "NoSQL"
+        },
+        {
+          "skillId": 14,
+          "support": 0.548,
+          "lift": 1.219,
+          "name": "PostgreSQL"
+        },
+        {
+          "skillId": 225,
+          "support": 0.517,
+          "lift": 1.195,
+          "name": "Jira"
+        },
+        {
+          "skillId": 97,
+          "support": 0.504,
+          "lift": 1.051,
+          "name": "Bash"
+        },
+        {
+          "skillId": 26,
+          "support": 0.486,
+          "lift": 1.132,
+          "name": "TypeScript"
+        },
+        {
+          "skillId": 17,
+          "support": 0.43,
+          "lift": 1.252,
+          "name": "AWS"
+        },
+        {
+          "skillId": 91,
+          "support": 0.387,
+          "lift": 1.41,
+          "name": "C#"
+        },
+        {
+          "skillId": 68,
+          "support": 0.367,
+          "lift": 1.505,
+          "name": "MSSQL"
+        },
+        {
+          "skillId": 56,
+          "support": 0.36,
+          "lift": 1.176,
+          "name": "Java"
+        },
+        {
+          "skillId": 103,
+          "support": 0.348,
+          "lift": 1.69,
+          "name": "Azure"
+        },
+        {
+          "skillId": 104,
+          "support": 0.34,
+          "lift": 1.54,
+          "name": ".NET"
+        },
+        {
+          "skillId": 277,
+          "support": 0.338,
+          "lift": 1.115,
+          "name": "SQLite"
+        },
+        {
+          "skillId": 88,
+          "support": 0.336,
+          "lift": 1.553,
+          "name": "Kubernetes"
+        },
+        {
+          "skillId": 19,
+          "support": 0.314,
+          "lift": 1.387,
+          "name": "Redis"
+        },
+        {
+          "skillId": 156,
+          "support": 0.298,
+          "lift": 1.619,
+          "name": ".NET Core"
+        },
+        {
+          "skillId": 1574,
+          "support": 0.292,
+          "lift": 1.262,
+          "name": "AI Engineering"
+        },
+        {
+          "skillId": 1491,
+          "support": 0.264,
+          "lift": 1.704,
+          "name": "Azure DevOps"
+        },
+        {
+          "skillId": 133,
+          "support": 0.238,
+          "lift": 1.185,
+          "name": "Google Cloud"
+        },
+        {
+          "skillId": 1336,
+          "support": 0.235,
+          "lift": 1.287,
+          "name": "AI"
+        },
+        {
+          "skillId": 12,
+          "support": 0.226,
+          "lift": 1.166,
+          "name": "MongoDB"
+        },
+        {
+          "skillId": 152,
+          "support": 0.209,
+          "lift": 1.555,
+          "name": "Terraform"
+        },
+        {
+          "skillId": 23,
+          "support": 0.204,
+          "lift": 1.187,
+          "name": "jQuery"
+        },
+        {
+          "skillId": 181,
+          "support": 0.203,
+          "lift": 1.519,
+          "name": "Angular"
+        }
+      ]
+    },
+    {
+      "id": "engineering-manager",
+      "name": "Engineering manager",
+      "devTypes": [
+        "Engineering manager"
+      ],
+      "respondents": 806,
+      "skills": [
+        {
+          "skillId": 13,
+          "support": 0.644,
+          "lift": 1.194,
+          "name": "Docker"
+        },
+        {
+          "skillId": 33,
+          "support": 0.604,
+          "lift": 1.109,
+          "name": "Node.js"
+        },
+        {
+          "skillId": 225,
+          "support": 0.593,
+          "lift": 1.37,
+          "name": "Jira"
+        },
+        {
+          "skillId": 505,
+          "support": 0.588,
+          "lift": 1.294,
+          "name": "NoSQL"
+        },
+        {
+          "skillId": 14,
+          "support": 0.542,
+          "lift": 1.205,
+          "name": "PostgreSQL"
+        },
+        {
+          "skillId": 17,
+          "support": 0.527,
+          "lift": 1.537,
+          "name": "AWS"
+        },
+        {
+          "skillId": 26,
+          "support": 0.499,
+          "lift": 1.162,
+          "name": "TypeScript"
+        },
+        {
+          "skillId": 9,
+          "support": 0.39,
+          "lift": 1.187,
+          "name": "React.js"
+        },
+        {
+          "skillId": 19,
+          "support": 0.359,
+          "lift": 1.583,
+          "name": "Redis"
+        },
+        {
+          "skillId": 88,
+          "support": 0.337,
+          "lift": 1.558,
+          "name": "Kubernetes"
+        },
+        {
+          "skillId": 1574,
+          "support": 0.328,
+          "lift": 1.416,
+          "name": "AI Engineering"
+        },
+        {
+          "skillId": 133,
+          "support": 0.3,
+          "lift": 1.495,
+          "name": "Google Cloud"
+        },
+        {
+          "skillId": 152,
+          "support": 0.272,
+          "lift": 2.018,
+          "name": "Terraform"
+        },
+        {
+          "skillId": 1336,
+          "support": 0.27,
+          "lift": 1.481,
+          "name": "AI"
+        },
+        {
+          "skillId": 103,
+          "support": 0.259,
+          "lift": 1.259,
+          "name": "Azure"
+        }
+      ]
+    },
+    {
+      "id": "project-manager",
+      "name": "Project manager",
+      "devTypes": [
+        "Project manager"
+      ],
+      "respondents": 214,
+      "skills": [
+        {
+          "skillId": 5,
+          "support": 0.425,
+          "lift": 1.118,
+          "name": "MySQL"
+        },
+        {
+          "skillId": 68,
+          "support": 0.332,
+          "lift": 1.361,
+          "name": "MSSQL"
+        },
+        {
+          "skillId": 1,
+          "support": 0.266,
+          "lift": 1.309,
+          "name": "PHP"
+        },
+        {
+          "skillId": 103,
+          "support": 0.266,
+          "lift": 1.294,
+          "name": "Azure"
+        },
+        {
+          "skillId": 133,
+          "support": 0.266,
+          "lift": 1.327,
+          "name": "Google Cloud"
+        },
+        {
+          "skillId": 23,
+          "support": 0.215,
+          "lift": 1.253,
+          "name": "jQuery"
+        },
+        {
+          "skillId": 1491,
+          "support": 0.201,
+          "lift": 1.297,
+          "name": "Azure DevOps"
+        }
+      ]
+    },
+    {
+      "id": "product-manager",
+      "name": "Product manager",
+      "devTypes": [
+        "Product manager"
+      ],
+      "respondents": 143,
+      "skills": [
+        {
+          "skillId": 225,
+          "support": 0.483,
+          "lift": 1.115,
+          "name": "Jira"
+        },
+        {
+          "skillId": 17,
+          "support": 0.434,
+          "lift": 1.264,
+          "name": "AWS"
+        },
+        {
+          "skillId": 1574,
+          "support": 0.357,
+          "lift": 1.542,
+          "name": "AI Engineering"
+        },
+        {
+          "skillId": 103,
+          "support": 0.329,
+          "lift": 1.596,
+          "name": "Azure"
+        },
+        {
+          "skillId": 1336,
+          "support": 0.287,
+          "lift": 1.57,
+          "name": "AI"
+        },
+        {
+          "skillId": 133,
+          "support": 0.245,
+          "lift": 1.219,
+          "name": "Google Cloud"
+        },
+        {
+          "skillId": 1491,
+          "support": 0.217,
+          "lift": 1.399,
+          "name": "Azure DevOps"
+        }
+      ]
+    },
+    {
+      "id": "business-analyst",
+      "name": "Business analyst",
+      "devTypes": [
+        "Data or business analyst"
+      ],
+      "respondents": 244,
+      "skills": [
+        {
+          "skillId": 75,
+          "support": 0.73,
+          "lift": 1.213,
+          "name": "Python"
+        },
+        {
+          "skillId": 92,
+          "support": 0.73,
+          "lift": 1.264,
+          "name": "SQL"
+        },
+        {
+          "skillId": 68,
+          "support": 0.471,
+          "lift": 1.934,
+          "name": "MSSQL"
+        },
+        {
+          "skillId": 133,
+          "support": 0.266,
+          "lift": 1.327,
+          "name": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "bi-analyst",
+      "name": "BI analyst",
+      "devTypes": [
+        "Data or business analyst"
+      ],
+      "respondents": 244,
+      "skills": [
+        {
+          "skillId": 75,
+          "support": 0.73,
+          "lift": 1.213,
+          "name": "Python"
+        },
+        {
+          "skillId": 92,
+          "support": 0.73,
+          "lift": 1.264,
+          "name": "SQL"
+        },
+        {
+          "skillId": 68,
+          "support": 0.471,
+          "lift": 1.934,
+          "name": "MSSQL"
+        },
+        {
+          "skillId": 133,
+          "support": 0.266,
+          "lift": 1.327,
+          "name": "Google Cloud"
+        }
+      ]
+    }
+  ]
+}
