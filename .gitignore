@@ -12,3 +12,6 @@ data/raw/
 
 # runtime user data
 data/db.json
+
+# personal Russian copy of the demo script
+docs/demo-notes.ru.md

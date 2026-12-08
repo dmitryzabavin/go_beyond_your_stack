@@ -29,6 +29,8 @@ Development mode with hot reload, in two terminals: `npm run dev:api` (API on :3
 
 Profiles are stored in `data/db.json` (git-ignored). The server keeps them in memory while it runs, so stop it before running `npm run seed`.
 
+What every button does: [docs/user-guide.md](docs/user-guide.md).
+
 ## The five capabilities
 
 | Capability | Where in the UI | How it works |
@@ -101,6 +103,7 @@ LLM responses are cached in `data/cache/llm/`, so the whole enrichment rebuilds 
 
 - Decision log: [.worklog/README.md](.worklog/README.md). Commits carry `Decision: Dn` trailers (`git log --grep "Decision: D11"`).
 - Agent files: [CLAUDE.md](CLAUDE.md) (rules the agent follows) and [agent-logs/](agent-logs/) (sanitized Claude Code session transcript and the agent's memory notes).
+- User guide (every control explained): [docs/user-guide.md](docs/user-guide.md).
 - Demo script and talking points: [docs/demo-notes.md](docs/demo-notes.md).
 
 ## Data sources and licenses

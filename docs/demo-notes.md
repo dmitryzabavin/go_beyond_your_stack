@@ -49,7 +49,7 @@ One persona, one goal change. This keeps the video short and shows replanning.
 - **The LLM over-reached once:** it added Business Process Modeling as an "extra" skill nobody asked for; tightening the prompt fixed it. Extras are always filtered against the role's own skills.
 - **Learning content you can trust (D12).** Every step has links, a task for the target grade, questions and a quiz. All 320 links were requested over HTTP; 14 dead ones were dropped (show one 404 in `docs/reports/content-review.md`). The LLM coach never writes links: they come only from the verified graph content.
 - **LLM bias caught in data:** the model put the right quiz answer second 71% of the time; answers are re-positioned deterministically. Nice 5-second "we check the LLM's output statistically" moment.
-- **Quiz is optional.** A self-check score is stored on the step; it never blocks "Mark done".
+- **Quiz is optional.** A self-check score is stored on the step; it never blocks *Done*.
 - **Any LLM provider.** `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`: switch providers without code changes.
 
 ## To prepare before recording
