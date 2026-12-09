@@ -58,9 +58,15 @@ export class AgentService {
     );
   }
 
-  async coach(profile: Profile, step: Step): Promise<AgentResult<CoachNote>> {
-    const key = `${profile.id}:${step.skillId}:${step.targetGrade}:${profile.experienceYears}`;
-    const cached = this.#mode === "llm" ? this.#coachCache.get(key) : undefined;
+  /**
+   * LLM notes are cached per profile and step, keyed by everything the prompt
+   * depends on, so a changed skill or grade gets a new note. `fresh` skips the
+   * cache ("Ask again") and stores the new answer.
+   */
+  async coach(profile: Profile, step: Step, { fresh = false }: { fresh?: boolean } = {}): Promise<AgentResult<CoachNote>> {
+    const skills = profile.skills.map((s) => `${s.skillId}=${s.grade}`).sort();
+    const key = JSON.stringify([profile.id, step.skillId, step.targetGrade, step.reasons, profile.experienceYears, skills]);
+    const cached = this.#mode === "llm" && !fresh ? this.#coachCache.get(key) : undefined;
     if (cached) return { data: cached, source: "llm" };
     const result = await this.#run(
       "coach",

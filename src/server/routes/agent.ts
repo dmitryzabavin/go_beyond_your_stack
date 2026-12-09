@@ -20,12 +20,18 @@ export const agentRoutes: FastifyPluginAsyncZod<{
 
   app.get(
     "/profiles/:id/path/steps/:skillId/coach",
-    { schema: { params: IdParams.extend({ skillId: z.coerce.number().int().positive() }) } },
+    {
+      schema: {
+        params: IdParams.extend({ skillId: z.coerce.number().int().positive() }),
+        // ?fresh=true: "Ask again", bypass the cached LLM note
+        querystring: z.object({ fresh: z.stringbool().default(false) }),
+      },
+    },
     async (req) => {
       const profile = await profiles.get(req.params.id);
       const step = profile.path?.steps.find((s) => s.skillId === req.params.skillId);
       if (!step) throw new StepNotFoundError(`skill ${req.params.skillId} is not a step of the path`);
-      return agent.coach(profile, step);
+      return agent.coach(profile, step, { fresh: req.query.fresh });
     },
   );
 

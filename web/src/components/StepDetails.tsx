@@ -26,7 +26,8 @@ export function StepDetails({ profileId, step, onClose, onView }: {
   const askCoach = async () => {
     setCoaching(true);
     try {
-      setCoach(await api.coach(profileId, step.skillId));
+      // "Ask again" (a note is already shown) asks the model for a new answer
+      setCoach(await api.coach(profileId, step.skillId, coach !== null));
     } finally {
       setCoaching(false);
     }

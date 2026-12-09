@@ -78,7 +78,8 @@ export const api = {
   agentStatus: () => call<AgentStatus>("GET", "/agent/status"),
   setMode: (mode: LlmMode) => call<AgentStatus>("PUT", "/agent/mode", { mode }),
   interpretGoal: (text: string) => call<AgentResult<GoalInterpretation>>("POST", "/agent/interpret-goal", { text }),
-  coach: (id: string, skillId: number) => call<AgentResult<CoachNote>>("GET", `${profile(id)}/path/steps/${skillId}/coach`),
+  coach: (id: string, skillId: number, fresh = false) =>
+    call<AgentResult<CoachNote>>("GET", `${profile(id)}/path/steps/${skillId}/coach${fresh ? "?fresh=true" : ""}`),
   explain: (id: string, changeId: string) =>
     call<AgentResult<string>>("POST", `${profile(id)}/history/${encodeURIComponent(changeId)}/explain`),
 };

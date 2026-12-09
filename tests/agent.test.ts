@@ -57,6 +57,18 @@ describe("coach and explain", () => {
     expect(llm.calls).toHaveLength(1);
   });
 
+  it("coach asks the LLM again when asked for a fresh note or when the profile's skills change", async () => {
+    let n = 0;
+    const llm = new FakeLlm(() => ({ summary: `note ${++n}`, learn: ["a", "b"], miniProject: "m", checkQuestion: "q" }));
+    const agent = new AgentService(g, llm);
+    expect((await agent.coach(p, step)).data.summary).toBe("note 1");
+    expect((await agent.coach(p, step, { fresh: true })).data.summary).toBe("note 2");
+    expect((await agent.coach(p, step)).data.summary).toBe("note 2"); // the fresh answer replaced the cached one
+    const learnedTs = { ...p, skills: [...p.skills, { skillId: TS, grade: "junior" as const }] };
+    expect((await agent.coach(learnedTs, step)).data.summary).toBe("note 3");
+    expect(llm.calls).toHaveLength(3);
+  });
+
   it("coach fallback explains the step from graph data", async () => {
     const r = await new AgentService(g, timingOutLlm).coach(p, step);
     expect(r.source).toBe("fallback");

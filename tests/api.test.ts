@@ -116,6 +116,14 @@ describe("agent API", () => {
     expect(stored.profile.history[0]?.explanation?.source).toBe("fallback");
   });
 
+  it("coaches a step; ?fresh=true is accepted, other values are rejected", async () => {
+    const { profile } = await create();
+    const url = `/api/profiles/${profile.id}/path/steps/${profile.path!.steps[0]!.skillId}/coach`;
+    expect((await app.inject({ method: "GET", url })).json().source).toBe("fallback");
+    expect((await app.inject({ method: "GET", url: `${url}?fresh=true` })).statusCode).toBe(200);
+    expect((await app.inject({ method: "GET", url: `${url}?fresh=maybe` })).statusCode).toBe(400);
+  });
+
   it("switches between LLM and fallback", async () => {
     const res = await app.inject({ method: "PUT", url: "/api/agent/mode", payload: { mode: "fallback" } });
     expect(res.json().mode).toBe("fallback");
