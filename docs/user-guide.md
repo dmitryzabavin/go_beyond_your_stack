@@ -31,7 +31,8 @@ The screen has four numbered panels: **1 Profile**, **2 Gaps**, **3 Learning pat
 |---|---|
 | **Describe your goal** tab | Lets you write the goal in your own words, e.g. *"I'm a backend developer and want to move into systems analysis, also Tableau"*. |
 | **Interpret** | Sends the text to the goal interpreter (AI feature). It proposes a goal (a role, stack or project, with a target grade) and an **Also learn** list of extra skills you named. The explanation underneath says how the text was understood. Nothing changes until you apply the goal. |
-| **Apply goal** | Sets the proposed goal and adds the extra skills as gaps. |
+| Grade selector on the proposal | The proposed target grade: what the text names (e.g. "senior"), middle if it names none. Change it before applying if the proposal got it wrong. |
+| **Apply goal** | Sets the proposed goal with the selected grade and adds the extra skills as gaps. |
 | **Pick a role** tab | Lets you choose a goal by hand: a role from the list and a target grade. |
 | **Set goal** | Sets that role as the goal. |
 

@@ -50,6 +50,7 @@ One persona, one goal change. This keeps the video short and shows replanning.
 - **Learning content you can trust (D12).** Every step has links, a task for the target grade, questions and a quiz. All 320 links were requested over HTTP; 14 dead ones were dropped (show one 404 in `docs/reports/content-review.md`). The LLM coach never writes links: they come only from the verified graph content.
 - **LLM bias caught in data:** the model put the right quiz answer second 71% of the time; answers are re-positioned deterministically. Nice 5-second "we check the LLM's output statistically" moment.
 - **Quiz is optional.** A self-check score is stored on the step; it never blocks *Done*.
+- **The model proposes, the person corrects.** The proposal card has a target-grade selector filled with the interpreter's grade (middle unless the text names one); the user can change it before *Apply goal*.
 - **Any LLM provider.** `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`: switch providers without code changes.
 
 ## To prepare before recording

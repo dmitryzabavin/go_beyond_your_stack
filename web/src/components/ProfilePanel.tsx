@@ -74,11 +74,15 @@ function GoalEditor({ profile, run }: { profile: Profile; run: Run }) {
   const [proposal, setProposal] = useState<AgentResult<GoalInterpretation> | null>(null);
   const [roleId, setRoleId] = useState(profile.goal?.kind === "role" ? profile.goal.roleId : [...catalog.roles.keys()][0] ?? "");
   const [grade, setGrade] = useState<Grade>(profile.goal?.targetGrade ?? "middle");
+  /** the interpreter's target grade, which the user may correct before applying */
+  const [proposalGrade, setProposalGrade] = useState<Grade>("middle");
 
   const interpret = async () => {
     setBusy(true);
     try {
-      setProposal(await api.interpretGoal(text));
+      const result = await api.interpretGoal(text);
+      setProposalGrade(result.data.goal?.targetGrade ?? "middle");
+      setProposal(result);
     } finally {
       setBusy(false);
     }
@@ -115,7 +119,7 @@ function GoalEditor({ profile, run }: { profile: Profile; run: Run }) {
           {proposal && (
             <div className="card proposal">
               <div className="card-head">
-                <strong>{catalog.describeGoal(proposal.data.goal)}</strong>
+                <strong>{catalog.describeGoal(proposal.data.goal && { ...proposal.data.goal, targetGrade: proposalGrade })}</strong>
                 <SourceBadge result={proposal} />
               </div>
               {proposal.data.extraSkillIds.length > 0 && (
@@ -130,9 +134,12 @@ function GoalEditor({ profile, run }: { profile: Profile; run: Run }) {
               )}
               <p className="muted">{proposal.data.explanation}</p>
               {proposal.data.goal && (
-                <button type="button" onClick={() => apply(proposal.data.goal!, proposal.data.extraSkillIds)}>
-                  Apply goal
-                </button>
+                <div className="row">
+                  <GradeSelect label="Target grade" value={proposalGrade} grades={TARGET_GRADES} onChange={setProposalGrade} />
+                  <button type="button" onClick={() => apply({ ...proposal.data.goal!, targetGrade: proposalGrade }, proposal.data.extraSkillIds)}>
+                    Apply goal
+                  </button>
+                </div>
               )}
             </div>
           )}

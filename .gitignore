@@ -13,5 +13,6 @@ data/raw/
 # runtime user data
 data/db.json
 
-# personal Russian copy of the demo script
+# personal Russian copies of docs
 docs/demo-notes.ru.md
+docs/graph-enrichment.ru.md
