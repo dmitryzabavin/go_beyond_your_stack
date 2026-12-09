@@ -72,7 +72,7 @@ scripts/      offline graph enrichment (npm run enrich:*) and the seed
 tests/        Vitest: domain, DAG, statistics, storage, agent (fake and failing LLMs), API via app.inject()
 ```
 
-`npm run typecheck` checks the server and the UI. `npm test` runs 72 tests. No network or API key is needed.
+`npm run typecheck` checks the server and the UI. `npm test` runs 74 tests. No network or API key is needed.
 
 ### The skill graph
 
