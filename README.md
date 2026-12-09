@@ -56,6 +56,14 @@ Three LLM features, each with a deterministic fallback built from the skill grap
 - Links shown to the user never come from the model at request time. They are part of the graph, and every one was checked over HTTP at build time.
 - The core (gaps, path, progress) never depends on the LLM.
 
+**Why the fallback is almost as good.** The enriched graph does the heavy lifting, and the LLM adds language on top:
+
+- Aliases and survey terms let the dictionary interpreter recognise the same roles and skills the model would. Goals stated with explicit role or skill names give the same result in both modes.
+- Role profiles, `requires` edges and the gap and path logic are the same in both modes.
+- Every node has reviewed content: a task per grade, questions and verified links. The fallback coach therefore gives real learning material, not a template.
+
+What the LLM adds: it understands free phrasing, tailors advice to the person's experience, and explains changes more smoothly.
+
 ## How it is built
 
 ```

@@ -51,6 +51,7 @@ One persona, one goal change. This keeps the video short and shows replanning.
 - **LLM bias caught in data:** the model put the right quiz answer second 71% of the time; answers are re-positioned deterministically. Nice 5-second "we check the LLM's output statistically" moment.
 - **Quiz is optional.** A self-check score is stored on the step; it never blocks *Done*.
 - **The model proposes, the person corrects.** The proposal card has a target-grade selector filled with the interpreter's grade (middle unless the text names one); the user can change it before *Apply goal*.
+- **The fallback is close to the LLM because the graph carries the knowledge.** Aliases, role profiles, prerequisites and per-node content are shared by both modes. The LLM adds free-text understanding and personal tailoring. Say it in the fallback scene.
 - **Any LLM provider.** `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`: switch providers without code changes.
 
 ## To prepare before recording
